@@ -219,8 +219,8 @@ def calculate_juiced_probabilities_or_quarantine(
     if (
         not math.isfinite(first_decimal)
         or not math.isfinite(second_decimal)
-        or first_decimal <= 1
-        or second_decimal <= 1
+        or first_decimal <= 0
+        or second_decimal <= 0
     ):
         reason = "bad_juiced_decimal"
         quarantine_row(

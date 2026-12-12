@@ -356,7 +356,11 @@ def split_pair(
     value: str,
     *,
     strip: bool = False,
+    optional: bool = False,
 ) -> tuple[str, str]:
+    if optional and not str(value).strip():
+        return "", ""
+
     parts = str(value).split("\n")
     first, second = parts[0], parts[1]
 
@@ -375,11 +379,11 @@ def parse_nhl(row):
             date_time = convert_utc_to_et(row[0].replace("\n", " "))
             team1, team2 = split_pair(row[1], strip=True)
             wp1, wp2 = split_pair(row[3])
-            ml1, ml2 = split_pair(row[4])
-            sp1, sp2 = split_pair(row[5])
+            ml1, ml2 = split_pair(row[4], optional=True)
+            sp1, sp2 = split_pair(row[5], optional=True)
             proj1, proj2 = split_pair(row[6])
             total = row[7]
-            over_line, under_line = split_pair(row[8])
+            over_line, under_line = split_pair(row[8], optional=True)
 
             return {
                 "sport": "NHL",
@@ -406,8 +410,8 @@ def parse_nhl(row):
             date_time = convert_utc_to_et(row[0].replace("\n", " "))
             team1, team2 = split_pair(row[1], strip=True)
             wp1, wp2 = split_pair(row[2])
-            ml1, ml2 = split_pair(row[3])
-            sp1, sp2 = split_pair(row[4])
+            ml1, ml2 = split_pair(row[3], optional=True)
+            sp1, sp2 = split_pair(row[4], optional=True)
             score1, score2 = split_pair(row[5], strip=True)
 
             return {

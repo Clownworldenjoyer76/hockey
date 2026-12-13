@@ -2529,3 +2529,214 @@ WAR TEAM | VAN | WAR=-11.99257261
 WAR TEAM | VGK | WAR=+5.39050592
 WAR TEAM | WPG | WAR=-1.26607890
 WAR TEAM | WSH | WAR=+2.73351133
+PLAYER-STRENGTH COMPLETE | teams=32 | metrics=192 | seconds=2716.9
+ARCHIVE=G:\hockey\docs\win\hockey\nhl\sdv\lineup-strength\player_strength_snapshots\20261213T160122290976Z_team_player_strength.csv
+LATEST=G:\hockey\docs\win\hockey\nhl\sdv\lineup-strength\latest_team_player_strength.csv
+[2026-12-13T11:01:22] OK 00_intake\pull_nhl_player_strength.py
+[2026-12-13T11:01:22] START 00_intake\pull_nhl_starting_goalies.py
+CSV unchanged: G:\hockey\docs\win\hockey\nhl\00_intake\lineups\goalies\2026-12-13_goalies.csv
+[2026-12-13T11:01:25] OK 00_intake\pull_nhl_starting_goalies.py
+[2026-12-13T11:01:25] START 00_intake\pull_sdv.py
+SDV NHL current pull | date=2026-12-13 | season=2026 | categories=['fatigue', 'goalie', 'lineup-strength', 'schedule', 'sdv_predictions', 'team-strength']
+SDV TIMING | stage/schedule | 0.46s | ok
+SDV TIMING | stage/team_strength | 2.98s | ok
+SDV LOAD | pbp | loader_year=2027
+SDV LOAD | shifts | loader_year=2027
+SDV TIMING | stage/season_context | 2.02s | ok
+SDV TIMING | stage/save_season_context | 0.00s | ok
+SDV TIMING | stage/lineup_strength_snapshot_read | 0.60s | ok
+SDV TIMING | stage/goalie_feature_calculation | 141.09s | ok
+SDV FATIGUE VERIFIED | date=2026-12-13 | teams=8 | rows=8
+SDV TIMING | stage/fatigue | 1.45s | ok
+SDV TIMING | stage/sdv_predictions | 0.04s | ok
+SDV NHL pull complete.
+SDV TIMING | total | 148.74s
+SDV TIMING SUMMARY | stage/goalie_feature_calculation | 141.09s | calls=1
+SDV TIMING SUMMARY | request/goalie/game_goalie_features_asof | 141.09s | calls=1
+SDV TIMING SUMMARY | stage/team_strength | 2.98s | calls=1
+SDV TIMING SUMMARY | request/team-strength/nhl_team_ratings | 2.91s | calls=1
+SDV TIMING SUMMARY | stage/season_context | 2.02s | calls=1
+SDV TIMING SUMMARY | stage/fatigue | 1.45s | calls=1
+SDV TIMING SUMMARY | request/season-context/pbp | 1.17s | calls=1
+SDV TIMING SUMMARY | request/fatigue/BOS_club_schedule_attempt_1 | 0.95s | calls=1
+SDV TIMING SUMMARY | request/season-context/shifts | 0.85s | calls=1
+SDV TIMING SUMMARY | request/fatigue/CAR_club_schedule_attempt_1 | 0.69s | calls=1
+SDV TIMING SUMMARY | stage/lineup_strength_snapshot_read | 0.60s | calls=1
+SDV TIMING SUMMARY | request/fatigue/ANA_club_schedule_attempt_1 | 0.46s | calls=1
+SDV TIMING SUMMARY | stage/schedule | 0.46s | calls=1
+SDV TIMING SUMMARY | request/schedule/nhl_web_schedule | 0.41s | calls=1
+SDV TIMING SUMMARY | request/fatigue/NYR_club_schedule_attempt_1 | 0.38s | calls=1
+SDV TIMING REPORT | docs\win\hockey\nhl\errors\00_intake\pull_sdv_timing.json
+[2026-12-13T11:03:57] OK 00_intake\pull_sdv.py
+[2026-12-13T11:03:57] START 01_merge\restore_nhl_sdv_history.py
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\fatigue\2026_08_20T183742_ET_fatigue.csv
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\fatigue\2026_08_21T094543_ET_fatigue.csv
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\fatigue\2026_08_24T102212_ET_fatigue.csv
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\fatigue\2026_08_31T053627_ET_fatigue.csv
+SDV snapshot selection fatigue 2026_10_05: 2026_10_05T043742_ET_fatigue.csv (8 rows, 3 candidates)
+SDV snapshot selection fatigue 2026_10_06: 2026_10_06T100030_ET_fatigue.csv (18 rows, 4 candidates)
+SDV snapshot selection fatigue 2026_10_23: 2026_10_23T043707_ET_fatigue.csv (4 rows, 3 candidates)
+SDV snapshot selection fatigue 2026_10_24: 2026_10_24T043553_ET_fatigue.csv (24 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_10_26: 2026_10_26T044815_ET_fatigue.csv (6 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_10_30: 2026_10_30T043937_ET_fatigue.csv (6 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_02: 2026_11_02T044418_ET_fatigue.csv (8 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_04: 2026_11_04T030331_ET_fatigue.csv (8 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_05: 2026_11_05T030341_ET_fatigue.csv (22 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_07: 2026_11_07T084557_ET_fatigue.csv (24 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_08: 2026_11_08T063714_ET_fatigue.csv (12 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_10: 2026_11_10T063234_ET_fatigue.csv (14 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_11: 2026_11_11T115549_ET_fatigue.csv (12 rows, 3 candidates)
+SDV snapshot selection fatigue 2026_11_12: 2026_11_12T030357_ET_fatigue.csv (22 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_16: 2026_11_16T151708_ET_fatigue.csv (4 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_17: 2026_11_17T030316_ET_fatigue.csv (22 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_18: 2026_11_18T030539_ET_fatigue.csv (6 rows, 3 candidates)
+SDV snapshot selection fatigue 2026_11_21: 2026_11_21T062345_ET_fatigue.csv (28 rows, 4 candidates)
+SDV snapshot selection fatigue 2026_11_22: 2026_11_22T030333_ET_fatigue.csv (10 rows, 4 candidates)
+SDV snapshot selection fatigue 2026_11_23: 2026_11_23T030338_ET_fatigue.csv (14 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_24: 2026_11_24T061020_ET_fatigue.csv (2 rows, 4 candidates)
+SDV snapshot selection fatigue 2026_11_25: 2026_11_25T040126_ET_fatigue.csv (28 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_27: 2026_11_27T110105_ET_fatigue.csv (30 rows, 3 candidates)
+SDV snapshot selection fatigue 2026_11_28: 2026_11_28T043242_ET_fatigue.csv (26 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_29: 2026_11_29T033349_ET_fatigue.csv (4 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_12_03: 2026_12_03T033850_ET_fatigue.csv (24 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_12_04: 2026_12_04T050345_ET_fatigue.csv (8 rows, 2 candidates)
+SDV history fatigue: 984 historical rows => docs\win\hockey\nhl\sdv\fatigue\season_2026_fatigue.csv
+SDV history fatigue: 69 dates, 27 dates with multiple snapshots, latest dates excluded: ['2026_12_13']
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\team-strength\2026_08_31T053627_ET_team_ratings_asof.csv
+SDV snapshot selection team-strength 2026_10_05: 2026_10_05T043742_ET_team_ratings_asof.csv (8 rows, 3 candidates)
+SDV snapshot selection team-strength 2026_10_06: 2026_10_06T043716_ET_team_ratings_asof.csv (18 rows, 4 candidates)
+SDV snapshot selection team-strength 2026_10_23: 2026_10_23T043707_ET_team_ratings_asof.csv (4 rows, 3 candidates)
+SDV snapshot selection team-strength 2026_10_24: 2026_10_24T043553_ET_team_ratings_asof.csv (24 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_10_26: 2026_10_26T044815_ET_team_ratings_asof.csv (6 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_10_30: 2026_10_30T043937_ET_team_ratings_asof.csv (6 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_02: 2026_11_02T044418_ET_team_ratings_asof.csv (8 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_04: 2026_11_04T030331_ET_team_ratings_asof.csv (8 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_05: 2026_11_05T030341_ET_team_ratings_asof.csv (22 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_07: 2026_11_07T084557_ET_team_ratings_asof.csv (24 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_08: 2026_11_08T063714_ET_team_ratings_asof.csv (12 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_10: 2026_11_10T063234_ET_team_ratings_asof.csv (14 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_11: 2026_11_11T115549_ET_team_ratings_asof.csv (12 rows, 3 candidates)
+SDV snapshot selection team-strength 2026_11_12: 2026_11_12T030357_ET_team_ratings_asof.csv (22 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_16: 2026_11_16T151708_ET_team_ratings_asof.csv (4 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_17: 2026_11_17T030316_ET_team_ratings_asof.csv (22 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_18: 2026_11_18T030539_ET_team_ratings_asof.csv (6 rows, 3 candidates)
+SDV snapshot selection team-strength 2026_11_21: 2026_11_21T062345_ET_team_ratings_asof.csv (28 rows, 4 candidates)
+SDV snapshot selection team-strength 2026_11_22: 2026_11_22T030333_ET_team_ratings_asof.csv (10 rows, 4 candidates)
+SDV snapshot selection team-strength 2026_11_23: 2026_11_23T030338_ET_team_ratings_asof.csv (14 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_24: 2026_11_24T061020_ET_team_ratings_asof.csv (2 rows, 4 candidates)
+SDV snapshot selection team-strength 2026_11_25: 2026_11_25T040126_ET_team_ratings_asof.csv (28 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_27: 2026_11_27T110105_ET_team_ratings_asof.csv (30 rows, 3 candidates)
+SDV snapshot selection team-strength 2026_11_28: 2026_11_28T043242_ET_team_ratings_asof.csv (26 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_29: 2026_11_29T033349_ET_team_ratings_asof.csv (4 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_12_03: 2026_12_03T033850_ET_team_ratings_asof.csv (24 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_12_04: 2026_12_04T050345_ET_team_ratings_asof.csv (8 rows, 2 candidates)
+SDV history team-strength: 984 historical rows => docs\win\hockey\nhl\sdv\team-strength\season_2026_team_ratings_asof.csv
+SDV history team-strength: 69 dates, 27 dates with multiple snapshots, latest dates excluded: ['2026_12_13']
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\goalie\2026_08_31T053627_ET_game_goalie_features_asof.csv
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\goalie\2026_10_05T183541_ET_game_goalie_features_asof.csv
+SDV history goalie: 492 historical rows => docs\win\hockey\nhl\sdv\goalie\season_2026_game_goalie_features_asof.csv
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\lineup-strength\2026_08_31T053627_ET_game_lineup_features_asof.csv
+SDV snapshot selection lineup-strength 2026_10_05: 2026_10_05T043742_ET_game_lineup_features_asof.csv (4 rows, 3 candidates)
+SDV snapshot selection lineup-strength 2026_10_06: 2026_10_06T043716_ET_game_lineup_features_asof.csv (9 rows, 4 candidates)
+SDV snapshot selection lineup-strength 2026_10_23: 2026_10_23T043707_ET_game_lineup_features_asof.csv (2 rows, 3 candidates)
+SDV snapshot selection lineup-strength 2026_10_24: 2026_10_24T043553_ET_game_lineup_features_asof.csv (12 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_10_26: 2026_10_26T044815_ET_game_lineup_features_asof.csv (3 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_10_30: 2026_10_30T043937_ET_game_lineup_features_asof.csv (3 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_02: 2026_11_02T044418_ET_game_lineup_features_asof.csv (4 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_04: 2026_11_04T030331_ET_game_lineup_features_asof.csv (4 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_05: 2026_11_05T030341_ET_game_lineup_features_asof.csv (11 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_07: 2026_11_07T084557_ET_game_lineup_features_asof.csv (12 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_08: 2026_11_08T063714_ET_game_lineup_features_asof.csv (6 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_10: 2026_11_10T063234_ET_game_lineup_features_asof.csv (7 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_11: 2026_11_11T115549_ET_game_lineup_features_asof.csv (6 rows, 3 candidates)
+SDV snapshot selection lineup-strength 2026_11_12: 2026_11_12T030357_ET_game_lineup_features_asof.csv (11 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_16: 2026_11_16T151708_ET_game_lineup_features_asof.csv (2 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_17: 2026_11_17T030316_ET_game_lineup_features_asof.csv (11 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_18: 2026_11_18T030539_ET_game_lineup_features_asof.csv (3 rows, 3 candidates)
+SDV snapshot selection lineup-strength 2026_11_21: 2026_11_21T062345_ET_game_lineup_features_asof.csv (14 rows, 4 candidates)
+SDV snapshot selection lineup-strength 2026_11_22: 2026_11_22T030333_ET_game_lineup_features_asof.csv (5 rows, 4 candidates)
+SDV snapshot selection lineup-strength 2026_11_23: 2026_11_23T030338_ET_game_lineup_features_asof.csv (7 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_24: 2026_11_24T061020_ET_game_lineup_features_asof.csv (1 rows, 4 candidates)
+SDV snapshot selection lineup-strength 2026_11_25: 2026_11_25T040126_ET_game_lineup_features_asof.csv (14 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_27: 2026_11_27T110105_ET_game_lineup_features_asof.csv (15 rows, 3 candidates)
+SDV snapshot selection lineup-strength 2026_11_28: 2026_11_28T043242_ET_game_lineup_features_asof.csv (13 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_29: 2026_11_29T033349_ET_game_lineup_features_asof.csv (2 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_12_03: 2026_12_03T033850_ET_game_lineup_features_asof.csv (12 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_12_04: 2026_12_04T050345_ET_game_lineup_features_asof.csv (4 rows, 2 candidates)
+SDV history lineup-strength: 492 historical rows => docs\win\hockey\nhl\sdv\lineup-strength\season_2026_game_lineup_features_asof.csv
+SDV history lineup-strength: 69 dates, 27 dates with multiple snapshots, latest dates excluded: ['2026_12_13']
+NHL historical SDV feature action prepare: PASS
+[2026-12-13T11:04:02] OK 01_merge\restore_nhl_sdv_history.py
+[2026-12-13T11:04:02] START 01_merge\merge_intake.py
+STAGE 01 MERGE PASSED
+dates_processed=71
+rows_merged=502
+games_missing_sources=0
+dates_with_missing_sources=0
+rejected_sportsbook_rows=0
+rejected_prediction_rows=0
+[2026-12-13T11:04:04] OK 01_merge\merge_intake.py
+[2026-12-13T11:04:04] START 01_merge\restore_nhl_sdv_history.py
+SDV feature coverage fatigue: COMPLETE=496, SOURCE_MISSING=6, MERGE_DATA_LOSS=0
+SDV feature coverage team-strength: COMPLETE=496, SOURCE_MISSING=6, MERGE_DATA_LOSS=0
+SDV feature coverage goalie: COMPLETE=496, SOURCE_MISSING=6, MERGE_DATA_LOSS=0
+SDV feature coverage lineup-strength: COMPLETE=462, SOURCE_MISSING=40, MERGE_DATA_LOSS=0
+Full per-game coverage audit: docs\win\hockey\nhl\01_merge\audit\sdv_feature_coverage.csv
+NHL historical SDV feature action audit: PASS
+[2026-12-13T11:04:04] OK 01_merge\restore_nhl_sdv_history.py
+[2026-12-13T11:04:04] START 01_merge\build_juice_files.py
+[2026-12-13T11:04:11] OK 01_merge\build_juice_files.py
+[2026-12-13T11:04:11] START 02_juice\validate_juice_config.py
+NHL Stage 02 calibration validation complete: 0 errors, 64 warning(s).
+[2026-12-13T11:04:15] OK 02_juice\validate_juice_config.py
+[2026-12-13T11:04:15] START 02_juice\apply_moneyline_juice.py
+apply_moneyline_juice complete.
+[2026-12-13T11:04:18] OK 02_juice\apply_moneyline_juice.py
+[2026-12-13T11:04:18] START 02_juice\apply_puck_line_juice.py
+apply_puck_line_juice complete.
+[2026-12-13T11:04:22] OK 02_juice\apply_puck_line_juice.py
+[2026-12-13T11:04:22] START 02_juice\apply_total_juice.py
+apply_total_juice complete.
+[2026-12-13T11:04:26] OK 02_juice\apply_total_juice.py
+[2026-12-13T11:04:26] START 03_edges\compute_edges.py
+compute_edges complete.
+[2026-12-13T11:04:32] OK 03_edges\compute_edges.py
+[2026-12-13T11:04:32] START 03_edges\compute_ev_kelly.py
+G:\hockey\docs\win\hockey\nhl\scripts\03_edges\compute_ev_kelly.py:354: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["away_kelly_puck_line"] = (
+G:\hockey\docs\win\hockey\nhl\scripts\03_edges\compute_ev_kelly.py:357: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["home_kelly_puck_line"] = (
+G:\hockey\docs\win\hockey\nhl\scripts\03_edges\compute_ev_kelly.py:422: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["over_kelly_total"] = (
+G:\hockey\docs\win\hockey\nhl\scripts\03_edges\compute_ev_kelly.py:425: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["under_kelly_total"] = (
+compute_ev_kelly complete.
+[2026-12-13T11:04:38] OK 03_edges\compute_ev_kelly.py
+[2026-12-13T11:04:38] START 03_edges\build_secondary_model_signals.py
+NHL secondary model signals complete: signal_rows=502 files_written=213
+[2026-12-13T11:04:47] OK 03_edges\build_secondary_model_signals.py
+[2026-12-13T11:04:47] START research\build_sdv_history.py
+BUILD_SDV_HISTORY_VERSION | SDV-P5-2026-08-30-v4
+SPORTSDATAVERSE_VERSION | 0.0.75
+SEASON_CONVENTION | CLI=NHL_START_YEAR | SDV=END_YEAR
+SEASON 2026 | SDV 2027
+  schedules: written
+  pregame_index: written (1344 games)
+  play_by_play: written
+DONE | docs/win/hockey/nhl/research/sdv_history
+[2026-12-13T11:04:53] OK research\build_sdv_history.py
+[2026-12-13T11:04:53] START 01_merge\predict_my_probability_v5_extended.py
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:191: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["drat_home_win_prob"] = cur["home_prob_moneyline"]
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:192: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["drat_exp_margin"] = pd.to_numeric(cur["home_projected_goals"], errors="coerce") - pd.to_numeric(cur["away_projected_goals"], errors="coerce")
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:193: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["drat_exp_total"] = cur["total_projected_goals"]
+ERROR: Missing odds pull timestamp; cannot validate pregame sportsbook prices
+ERROR: FAILED: 01_merge\predict_my_probability_v5_extended.py (exit 1)
+[2026-12-13T11:04:55] START pipeline_health.py
+NHL pipeline health: failed
+output: docs\win\hockey\nhl\pipeline_health.json
+frontend: frontend\data\pipeline_health\nhl.json
+FATAL: NHL workflow status is FAILURE
+ERROR: FAILED: pipeline_health.py (exit 1)

@@ -406,8 +406,8 @@ def parse_nhl(row):
             date_time = convert_utc_to_et(row[0].replace("\n", " "))
             team1, team2 = split_pair(row[1], strip=True)
             wp1, wp2 = split_pair(row[2])
-            ml1, ml2 = split_pair(row[3])
-            sp1, sp2 = split_pair(row[4])
+            ml1, ml2 = split_pair(row[3]) if row[3].strip() else ("", "")
+            sp1, sp2 = split_pair(row[4]) if row[4].strip() else ("", "")
             score1, score2 = split_pair(row[5], strip=True)
 
             return {

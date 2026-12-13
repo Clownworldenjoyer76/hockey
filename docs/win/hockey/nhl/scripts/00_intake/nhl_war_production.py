@@ -952,7 +952,7 @@ def compute_all_32_war(prior_pbp, prior_shifts):
                 expected={'home':hc,'away':ac} if hc in (3,4,5) and ac in (3,4,5) and hc!=ac and hi!=0 and ai!=0 else None
                 pp_side=('home' if hc>ac else 'away') if expected else None
             if pp_side not in ('home','away'):
-                if event is None and expected is None:
+                if event is None and expected is None and hi!=0 and ai!=0:
                     intervals=official['shifts']
                     for t in (sec-1,sec,sec+1):
                         hs={p for st,en,p in intervals['home'] if st<=t<en}

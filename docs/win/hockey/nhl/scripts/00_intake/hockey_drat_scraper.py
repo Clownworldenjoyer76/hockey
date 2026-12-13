@@ -356,11 +356,7 @@ def split_pair(
     value: str,
     *,
     strip: bool = False,
-    optional: bool = False,
 ) -> tuple[str, str]:
-    if optional and not str(value).strip():
-        return "", ""
-
     parts = str(value).split("\n")
     first, second = parts[0], parts[1]
 
@@ -379,11 +375,11 @@ def parse_nhl(row):
             date_time = convert_utc_to_et(row[0].replace("\n", " "))
             team1, team2 = split_pair(row[1], strip=True)
             wp1, wp2 = split_pair(row[3])
-            ml1, ml2 = split_pair(row[4], optional=True)
-            sp1, sp2 = split_pair(row[5], optional=True)
+            ml1, ml2 = split_pair(row[4])
+            sp1, sp2 = split_pair(row[5])
             proj1, proj2 = split_pair(row[6])
             total = row[7]
-            over_line, under_line = split_pair(row[8], optional=True)
+            over_line, under_line = split_pair(row[8])
 
             return {
                 "sport": "NHL",
@@ -406,23 +402,12 @@ def parse_nhl(row):
                 "game_status": "upcoming",
             }
 
-        if len(row) == 9:
-            date_time = convert_utc_to_et(row[0].replace("\n", " "))
-            team1, team2 = split_pair(row[1], strip=True)
-            return {
-                "sport": "NHL",
-                "date_time": date_time,
-                "team1": team1,
-                "team2": team2,
-                "game_status": "live",
-            }
-
         if len(row) == 8:
             date_time = convert_utc_to_et(row[0].replace("\n", " "))
             team1, team2 = split_pair(row[1], strip=True)
             wp1, wp2 = split_pair(row[2])
-            ml1, ml2 = split_pair(row[3], optional=True)
-            sp1, sp2 = split_pair(row[4], optional=True)
+            ml1, ml2 = split_pair(row[3])
+            sp1, sp2 = split_pair(row[4])
             score1, score2 = split_pair(row[5], strip=True)
 
             return {
@@ -548,35 +533,26 @@ def main():
                     f"{len(completed)}"
                 )
 
-                # Keep previously captured pregame rows for games no longer upcoming.
-                upcoming_keys = {
-                    matchup_key_from_dratings(g, team_map) for g in upcoming
-                }
-                preserved = []
                 if scraper_path.exists():
-                    previous = pd.read_csv(scraper_path, dtype=str, keep_default_na=False)
-                    for game in previous.to_dict("records"):
-                        key = matchup_key_from_dratings(game, team_map)
-                        if (
-                            key in expected_schedule
-                            and key not in upcoming_keys
-                            and game.get("game_status") == "upcoming"
-                        ):
-                            preserved.append(game)
+                    scraper_path.unlink()
+                    log(
+                        "Removed existing scraper output before rewrite: "
+                        f"{scraper_path}"
+                    )
 
-                output_games = upcoming + preserved
-                log(f"Preserved pregame predictions for started games: {len(preserved)}")
-                log(f"Live games ignored: {sum(g['game_status'] == 'live' for g in games)}")
-
-                if output_games:
-                    df_up = pd.DataFrame(output_games)
-                    temp_path = scraper_path.with_suffix(".tmp")
-                    df_up.to_csv(temp_path, index=False)
-                    temp_path.replace(scraper_path)
+                if upcoming:
+                    df_up = pd.DataFrame(upcoming)
+                    df_up.to_csv(scraper_path, index=False)
                     files_written.append((str(scraper_path), len(df_up)))
-                    log(f"WROTE validated pregame scraper copy -> {scraper_path} ({len(df_up)} rows)")
+                    log(
+                        f"WROTE validated upcoming scraper copy -> "
+                        f"{scraper_path} ({len(df_up)} rows)"
+                    )
                 else:
-                    log("No available pregame predictions for the intake date.")
+                    log(
+                        "No upcoming regular-season or playoff predictions "
+                        "for the intake date."
+                    )
 
             finally:
                 browser.close()

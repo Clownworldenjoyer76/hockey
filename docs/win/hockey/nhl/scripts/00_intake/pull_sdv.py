@@ -947,9 +947,7 @@ def as_pandas(obj: Any) -> pd.DataFrame:
         return obj.copy()
 
     if is_polars_frame(obj):
-        return pd.DataFrame(
-            obj.to_dicts()
-        )
+        return obj.to_pandas()
 
     raise TypeError(
         f"Not a DataFrame: {type(obj).__name__}"
@@ -3091,7 +3089,20 @@ def frame_strictly_before_game(
     if frame_empty(frame):
         return pl.DataFrame()
 
-    pdf = as_pandas(frame)
+    if is_polars_frame(frame):
+        gid_col = next((c for c in ("game_id", "id", "event_id") if c in frame.columns), None)
+        if gid_col is not None and prior_game_ids:
+            return frame.filter(pl.col(gid_col).cast(pl.String).str.strip_chars().is_in(sorted(prior_game_ids)))
+        date_col = next((c for c in ("game_date", "schedule_date", "date", "start_date", "game_datetime", "date_time") if c in frame.columns), None)
+        if date_col is None:
+            return pl.DataFrame()
+        # Parse only the date column using the existing Pandas semantics.
+        # Never convert the full season frame merely to construct a mask.
+        parsed = pd.to_datetime(frame.get_column(date_col).to_pandas(), errors="coerce", utc=False)
+        mask = parsed.notna() & (parsed.dt.date < target_day)
+        return frame.filter(pl.Series(mask.to_numpy(dtype=bool)))
+
+    pdf = frame if is_pandas_frame(frame) else as_pandas(frame)
 
     gid_col = first_col(
         pdf,

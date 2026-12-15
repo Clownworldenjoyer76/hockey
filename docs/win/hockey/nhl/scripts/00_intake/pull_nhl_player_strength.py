@@ -154,6 +154,8 @@ def main() -> int:
             "snapshot NOT published"
         )
 
+    del pbp, shifts, source
+
     # Normalize game IDs to Int64 (the documented SDV join type). Null and
     # unparseable IDs are excluded from joining, not sorted or joined as data.
     prior_pbp = prior_pbp.with_columns(

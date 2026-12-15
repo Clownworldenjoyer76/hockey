@@ -1,0 +1,1364 @@
+﻿RUN DATE 2026_12_15
+[2026-12-15T03:00:31] START pip install 3.11
+Requirement already satisfied: pandas==3.0.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (3.0.5)
+Requirement already satisfied: numpy==1.26.4 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 2)) (1.26.4)
+Requirement already satisfied: scipy==1.12.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 3)) (1.12.0)
+Requirement already satisfied: pyyaml==6.0.3 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 4)) (6.0.3)
+Requirement already satisfied: playwright==1.62.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (1.62.0)
+Requirement already satisfied: pytz==2026.3.post1 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 6)) (2026.3.post1)
+Requirement already satisfied: requests==2.34.2 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (2.34.2)
+Requirement already satisfied: openpyxl==3.1.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 8)) (3.1.5)
+Requirement already satisfied: sportsdataverse==0.0.75 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.0.75)
+Requirement already satisfied: polars==1.44.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 10)) (1.44.1)
+Requirement already satisfied: pyarrow==25.0.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 11)) (25.0.1)
+Requirement already satisfied: pytest==9.1.1 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (9.1.1)
+Requirement already satisfied: python-dateutil>=2.8.2 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from pandas==3.0.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (2.9.0.post0)
+Requirement already satisfied: tzdata in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pandas==3.0.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (2026.5)
+Requirement already satisfied: pyee<14,>=13 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from playwright==1.62.0->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (13.0.1)
+Requirement already satisfied: greenlet<4.0.0,>=3.1.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from playwright==1.62.0->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (3.5.6)
+Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (3.5.1)
+Requirement already satisfied: idna<4,>=2.5 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (3.19)
+Requirement already satisfied: urllib3<3,>=1.26 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (2.7.0)
+Requirement already satisfied: certifi>=2023.5.7 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (2026.7.22)
+Requirement already satisfied: et-xmlfile in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from openpyxl==3.1.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 8)) (2.0.0)
+Requirement already satisfied: attrs>=20.3.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (26.1.0)
+Requirement already satisfied: beautifulsoup4>=4.11.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (4.15.0)
+Requirement already satisfied: inflection>=0.5.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.5.1)
+Requirement already satisfied: lxml>=4.9.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (6.1.3)
+Requirement already satisfied: matplotlib>=3.5.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.11.2)
+Requirement already satisfied: pyjanitor>=0.23.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.32.75)
+Requirement already satisfied: tqdm>=4.50.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (4.70.1)
+Requirement already satisfied: scikit-learn>=1.0.0 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.4.2)
+Requirement already satisfied: xgboost>=2.0.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.2.0)
+Requirement already satisfied: rapidfuzz>=3.13.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.14.6)
+Requirement already satisfied: polars-runtime-32==1.44.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from polars==1.44.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 10)) (1.44.1)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (26.3)
+Requirement already satisfied: pluggy<2,>=1.5 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (2.21.0)
+Requirement already satisfied: typing-extensions in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pyee<14,>=13->playwright==1.62.0->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (4.16.0)
+Requirement already satisfied: soupsieve>=1.6.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from beautifulsoup4>=4.11.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.0.4)
+Requirement already satisfied: contourpy>=1.0.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.3.3)
+Requirement already satisfied: cycler>=0.10 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.12.1)
+Requirement already satisfied: fonttools>=4.28.2 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (4.68.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.5.1)
+Requirement already satisfied: pillow>=9 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (13.0.0)
+Requirement already satisfied: pyparsing>=3 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.3.3)
+Requirement already satisfied: natsort<9,>=8.4.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (8.4.0)
+Requirement already satisfied: pandas-flavor<0.9,>=0.8.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.8.1)
+Requirement already satisfied: multipledispatch in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.0.0)
+Requirement already satisfied: janitor-rs==0.6.8 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.6.8)
+Requirement already satisfied: xarray in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pandas-flavor<0.9,>=0.8.1->pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (2026.9.0)
+Requirement already satisfied: six>=1.5 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from python-dateutil>=2.8.2->pandas==3.0.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (1.17.0)
+Requirement already satisfied: joblib>=1.2.0 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from scikit-learn>=1.0.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.5.3)
+Requirement already satisfied: threadpoolctl>=2.0.0 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from scikit-learn>=1.0.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.6.0)
+[2026-12-15T03:00:35] OK pip install 3.11
+[2026-12-15T03:00:35] START tests\validate_pipeline.py
+PASS | Required directories present: 18
+PASS | Required files present: 9
+PASS | Workflow Python references resolve: 33
+PASS | team_map_nhl.csv schema and official NHL mappings
+PASS | sportsdataverse version matches requirements.txt: 0.0.75
+NHL Stage 02 calibration validation complete: 0 errors, 64 warning(s).
+PASS | Configuration/schema validator passed: docs/win/hockey/nhl/scripts/02_juice/validate_juice_config.py
+NHL markets config validation complete: 0 errors.
+PASS | Configuration/schema validator passed: docs/win/hockey/nhl/scripts/04_select/validate_markets_config.py
+NHL pre-run pipeline validation PASSED.
+[2026-12-15T03:00:42] OK tests\validate_pipeline.py
+[2026-12-15T03:00:42] START pip install 3.12
+Requirement already satisfied: pandas==3.0.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (3.0.5)
+Requirement already satisfied: numpy==1.26.4 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 2)) (1.26.4)
+Requirement already satisfied: scipy==1.12.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 3)) (1.12.0)
+Requirement already satisfied: pyyaml==6.0.3 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 4)) (6.0.3)
+Requirement already satisfied: playwright==1.62.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (1.62.0)
+Requirement already satisfied: pytz==2026.3.post1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 6)) (2026.3.post1)
+Requirement already satisfied: requests==2.34.2 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (2.34.2)
+Requirement already satisfied: openpyxl==3.1.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 8)) (3.1.5)
+Requirement already satisfied: sportsdataverse==0.0.75 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.0.75)
+Requirement already satisfied: polars==1.44.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 10)) (1.44.1)
+Requirement already satisfied: pyarrow==25.0.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 11)) (25.0.1)
+Requirement already satisfied: pytest==9.1.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (9.1.1)
+Requirement already satisfied: python-dateutil>=2.8.2 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pandas==3.0.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (2.9.0.post0)
+Requirement already satisfied: tzdata in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pandas==3.0.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (2026.3)
+Requirement already satisfied: pyee<14,>=13 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from playwright==1.62.0->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (13.0.1)
+Requirement already satisfied: greenlet<4.0.0,>=3.1.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from playwright==1.62.0->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (3.5.6)
+Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (3.5.1)
+Requirement already satisfied: idna<4,>=2.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (3.19)
+Requirement already satisfied: urllib3<3,>=1.26 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (2.7.0)
+Requirement already satisfied: certifi>=2023.5.7 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (2026.7.22)
+Requirement already satisfied: et-xmlfile in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from openpyxl==3.1.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 8)) (2.0.0)
+Requirement already satisfied: attrs>=20.3.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (26.1.0)
+Requirement already satisfied: beautifulsoup4>=4.11.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (4.15.0)
+Requirement already satisfied: inflection>=0.5.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.5.1)
+Requirement already satisfied: lxml>=4.9.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (6.1.3)
+Requirement already satisfied: matplotlib>=3.5.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.11.1)
+Requirement already satisfied: pyjanitor>=0.23.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.32.27)
+Requirement already satisfied: tqdm>=4.50.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (4.70.0)
+Requirement already satisfied: scikit-learn>=1.0.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.9.1)
+Requirement already satisfied: xgboost>=2.0.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.2.0)
+Requirement already satisfied: rapidfuzz>=3.13.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.14.6)
+Requirement already satisfied: polars-runtime-32==1.44.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from polars==1.44.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 10)) (1.44.1)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (26.3)
+Requirement already satisfied: pluggy<2,>=1.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (2.21.0)
+Requirement already satisfied: typing-extensions in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pyee<14,>=13->playwright==1.62.0->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (4.16.0)
+Requirement already satisfied: soupsieve>=1.6.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from beautifulsoup4>=4.11.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (2.9.2)
+Requirement already satisfied: contourpy>=1.0.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.3.3)
+Requirement already satisfied: cycler>=0.10 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.12.1)
+Requirement already satisfied: fonttools>=4.28.2 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (4.64.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.5.1)
+Requirement already satisfied: pillow>=9 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (12.3.0)
+Requirement already satisfied: pyparsing>=3 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.3.2)
+Requirement already satisfied: natsort<9,>=8.4.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (8.4.0)
+Requirement already satisfied: pandas-flavor<0.9,>=0.8.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.8.1)
+Requirement already satisfied: multipledispatch in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.0.0)
+Requirement already satisfied: janitor-rs<0.7,>=0.6.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.6.1)
+Requirement already satisfied: xarray in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pandas-flavor<0.9,>=0.8.1->pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (2026.7.0)
+Requirement already satisfied: six>=1.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from python-dateutil>=2.8.2->pandas==3.0.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (1.17.0)
+Requirement already satisfied: joblib>=1.4.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from scikit-learn>=1.0.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.6.0)
+Requirement already satisfied: narwhals>=2.0.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from scikit-learn>=1.0.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (2.25.0)
+Requirement already satisfied: threadpoolctl>=3.5.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from scikit-learn>=1.0.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.6.0)
+Requirement already satisfied: cloudpickle>=3.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from joblib>=1.4.0->scikit-learn>=1.0.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.1.2)
+System.Management.Automation.RemoteException
+[notice] A new release of pip is available: 26.2.1 -> 26.3
+[notice] To update, run: C:\Users\Mat\AppData\Local\Programs\Python\Python312\python.exe -m pip install --upgrade pip
+[2026-12-15T03:00:49] OK pip install 3.12
+START pytest (3.12)
+OK pytest (3.12)
+[2026-12-15T03:01:17] START playwright install chromium
+[2026-12-15T03:01:18] OK playwright install chromium
+[2026-12-15T03:01:18] START compile 00_intake\nhl_odds_pull.py
+[2026-12-15T03:01:18] OK compile 00_intake\nhl_odds_pull.py
+[2026-12-15T03:01:18] START compile 00_intake\transform_hockey_odds.py
+[2026-12-15T03:01:18] OK compile 00_intake\transform_hockey_odds.py
+[2026-12-15T03:01:18] START compile 00_intake\transform_hockey.py
+[2026-12-15T03:01:18] OK compile 00_intake\transform_hockey.py
+[2026-12-15T03:01:18] START compile 00_intake\pull_nhl_schedule.py
+[2026-12-15T03:01:18] OK compile 00_intake\pull_nhl_schedule.py
+[2026-12-15T03:01:18] START compile 00_intake\reconcile_game_ids.py
+[2026-12-15T03:01:19] OK compile 00_intake\reconcile_game_ids.py
+[2026-12-15T03:01:19] START compile 00_intake\build_games.py
+[2026-12-15T03:01:19] OK compile 00_intake\build_games.py
+[2026-12-15T03:01:19] START compile 00_intake\pull_nhl_starting_goalies.py
+[2026-12-15T03:01:19] OK compile 00_intake\pull_nhl_starting_goalies.py
+[2026-12-15T03:01:19] START compile tests\test_game_id_reconciliation.py
+[2026-12-15T03:01:19] OK compile tests\test_game_id_reconciliation.py
+[2026-12-15T03:01:19] START compile 03_edges\build_secondary_model_signals.py
+[2026-12-15T03:01:19] OK compile 03_edges\build_secondary_model_signals.py
+[2026-12-15T03:01:19] START compile 04_select\hockey_select_bets.py
+[2026-12-15T03:01:19] OK compile 04_select\hockey_select_bets.py
+[2026-12-15T03:01:19] START compile 04_select\validate_markets_config.py
+[2026-12-15T03:01:19] OK compile 04_select\validate_markets_config.py
+[2026-12-15T03:01:19] START compile 05_final_scores\01_nhl_results_grade.py
+[2026-12-15T03:01:20] OK compile 05_final_scores\01_nhl_results_grade.py
+[2026-12-15T03:01:20] START tests\test_game_id_reconciliation.py
+NHL odds transform complete.
+
+Done.
+NHL official schedule pull complete.
+NHL game ID reconciliation complete.
+NHL build_games.py summary
+Started: 2026-12-15 03:01:28
+Input directory: docs\win\hockey\nhl\00_intake\reconciled
+Output directory: docs\win\hockey\nhl\00_intake\games
+Log path: docs\win\hockey\nhl\errors\00_intake\build_games.txt
+Canonical game_id source: official NHL schedule via reconcile_game_ids.py
+Historical games files are retained independently of the currently available reconciled/sportsbook input files.
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2025_10_08.csv
+Date: 2025_10_08
+Rows written: 1
+Output file: docs\win\hockey\nhl\00_intake\games\2025_10_08_nhl_games.csv
+System.Management.Automation.RemoteException
+Completed successfully.
+Reconciled files processed: 1
+Games files written: 1
+Total official NHL game rows written: 1
+Historical games files deleted: 0
+Finished: 2026-12-15 03:01:28
+NHL odds transform complete.
+
+Done.
+NHL official schedule pull complete.
+NHL game ID reconciliation complete.
+NHL build_games.py summary
+Started: 2026-12-15 03:01:36
+Input directory: docs\win\hockey\nhl\00_intake\reconciled
+Output directory: docs\win\hockey\nhl\00_intake\games
+Log path: docs\win\hockey\nhl\errors\00_intake\build_games.txt
+Canonical game_id source: official NHL schedule via reconcile_game_ids.py
+Historical games files are retained independently of the currently available reconciled/sportsbook input files.
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_09_29.csv
+Date: 2026_09_29
+Rows written: 1
+Output file: docs\win\hockey\nhl\00_intake\games\2026_09_29_nhl_games.csv
+System.Management.Automation.RemoteException
+Completed successfully.
+Reconciled files processed: 1
+Games files written: 1
+Total official NHL game rows written: 1
+Historical games files deleted: 0
+Finished: 2026-12-15 03:01:36
+Fixture test dates: 2025_10_08, 2026_09_29
+Fixture test date: 2025_10_08
+Fixture date passed: 2025_10_08
+official_game_id=2025020004
+sportsbook_event_id=fixture_sb_20251008_001
+output_dir=G:\hockey\docs\win\hockey\nhl\test_output\game_id_reconciliation\2025_10_08
+Fixture test date: 2026_09_29
+Fixture date passed: 2026_09_29
+official_game_id=2026020002
+sportsbook_event_id=fixture_sb_20260929_001
+output_dir=G:\hockey\docs\win\hockey\nhl\test_output\game_id_reconciliation\2026_09_29
+NHL GAME ID RECONCILIATION TEST PASSED
+fixture_dates_tested=2
+[2026-12-15T03:01:36] OK tests\test_game_id_reconciliation.py
+[2026-12-15T03:01:36] START 00_intake\pull_nhl_schedule.py
+NHL official schedule pull complete.
+[2026-12-15T03:01:37] OK 00_intake\pull_nhl_schedule.py
+eligible_game_rows=11
+[2026-12-15T03:01:37] START 00_intake\hockey_drat_scraper.py
+
+Done.
+[2026-12-15T03:01:45] OK 00_intake\hockey_drat_scraper.py
+[2026-12-15T03:01:45] START 00_intake\transform_hockey.py
+
+Done.
+[2026-12-15T03:01:51] OK 00_intake\transform_hockey.py
+[2026-12-15T03:01:51] START 00_intake\pred_name_normalization.py
+NHL prediction name normalization complete.
+[2026-12-15T03:01:52] OK 00_intake\pred_name_normalization.py
+[2026-12-15T03:01:52] START 00_intake\nhl_odds_pull.py
+ESPN NHL events=11 provider_rows=11 warnings=0
+WROTE LATEST docs\win\hockey\nhl\odds\2026_12_15.json
+WROTE SNAPSHOT docs\win\hockey\nhl\odds\snapshots\2026_12_15\2026_12_15_03_02_03_774117_ET.json
+[2026-12-15T03:02:06] OK 00_intake\nhl_odds_pull.py
+[2026-12-15T03:02:06] START 00_intake\transform_hockey_odds.py
+NHL odds transform complete.
+[2026-12-15T03:02:14] OK 00_intake\transform_hockey_odds.py
+[2026-12-15T03:02:14] START 00_intake\odds_name_normalization.py
+NHL odds name normalization complete.
+[2026-12-15T03:02:15] OK 00_intake\odds_name_normalization.py
+[2026-12-15T03:02:15] START 00_intake\reconcile_game_ids.py
+NHL game ID reconciliation complete.
+[2026-12-15T03:02:18] OK 00_intake\reconcile_game_ids.py
+[2026-12-15T03:02:18] START 00_intake\build_games.py
+NHL build_games.py summary
+Started: 2026-12-15 03:02:18
+Input directory: docs\win\hockey\nhl\00_intake\reconciled
+Output directory: docs\win\hockey\nhl\00_intake\games
+Log path: docs\win\hockey\nhl\errors\00_intake\build_games.txt
+Canonical game_id source: official NHL schedule via reconcile_game_ids.py
+Historical games files are retained independently of the currently available reconciled/sportsbook input files.
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_09_29.csv
+Date: 2026_09_29
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_09_29_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_09_30.csv
+Date: 2026_09_30
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_09_30_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_01.csv
+Date: 2026_10_01
+Rows written: 8
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_01_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_02.csv
+Date: 2026_10_02
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_02_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_03.csv
+Date: 2026_10_03
+Rows written: 13
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_03_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_04.csv
+Date: 2026_10_04
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_04_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_05.csv
+Date: 2026_10_05
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_05_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_06.csv
+Date: 2026_10_06
+Rows written: 9
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_06_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_07.csv
+Date: 2026_10_07
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_07_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_08.csv
+Date: 2026_10_08
+Rows written: 10
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_08_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_09.csv
+Date: 2026_10_09
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_09_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_10.csv
+Date: 2026_10_10
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_10_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_11.csv
+Date: 2026_10_11
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_11_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_12.csv
+Date: 2026_10_12
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_12_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_13.csv
+Date: 2026_10_13
+Rows written: 16
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_13_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_14.csv
+Date: 2026_10_14
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_14_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_15.csv
+Date: 2026_10_15
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_15_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_16.csv
+Date: 2026_10_16
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_16_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_17.csv
+Date: 2026_10_17
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_17_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_18.csv
+Date: 2026_10_18
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_18_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_19.csv
+Date: 2026_10_19
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_19_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_20.csv
+Date: 2026_10_20
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_20_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_21.csv
+Date: 2026_10_21
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_21_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_22.csv
+Date: 2026_10_22
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_22_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_23.csv
+Date: 2026_10_23
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_23_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_24.csv
+Date: 2026_10_24
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_24_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_25.csv
+Date: 2026_10_25
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_25_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_26.csv
+Date: 2026_10_26
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_26_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_27.csv
+Date: 2026_10_27
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_27_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_28.csv
+Date: 2026_10_28
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_28_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_29.csv
+Date: 2026_10_29
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_29_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_30.csv
+Date: 2026_10_30
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_30_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_31.csv
+Date: 2026_10_31
+Rows written: 10
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_31_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_01.csv
+Date: 2026_11_01
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_01_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_02.csv
+Date: 2026_11_02
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_02_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_03.csv
+Date: 2026_11_03
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_03_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_04.csv
+Date: 2026_11_04
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_04_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_05.csv
+Date: 2026_11_05
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_05_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_06.csv
+Date: 2026_11_06
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_06_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_07.csv
+Date: 2026_11_07
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_07_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_08.csv
+Date: 2026_11_08
+Rows written: 6
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_08_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_09.csv
+Date: 2026_11_09
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_09_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_10.csv
+Date: 2026_11_10
+Rows written: 7
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_10_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_11.csv
+Date: 2026_11_11
+Rows written: 6
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_11_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_12.csv
+Date: 2026_11_12
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_12_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_13.csv
+Date: 2026_11_13
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_13_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_14.csv
+Date: 2026_11_14
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_14_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_15.csv
+Date: 2026_11_15
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_15_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_16.csv
+Date: 2026_11_16
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_16_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_17.csv
+Date: 2026_11_17
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_17_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_18.csv
+Date: 2026_11_18
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_18_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_19.csv
+Date: 2026_11_19
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_19_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_21.csv
+Date: 2026_11_21
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_21_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_22.csv
+Date: 2026_11_22
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_22_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_23.csv
+Date: 2026_11_23
+Rows written: 7
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_23_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_24.csv
+Date: 2026_11_24
+Rows written: 1
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_24_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_25.csv
+Date: 2026_11_25
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_25_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_27.csv
+Date: 2026_11_27
+Rows written: 15
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_27_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_28.csv
+Date: 2026_11_28
+Rows written: 13
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_28_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_29.csv
+Date: 2026_11_29
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_29_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_30.csv
+Date: 2026_11_30
+Rows written: 6
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_30_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_01.csv
+Date: 2026_12_01
+Rows written: 9
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_01_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_02.csv
+Date: 2026_12_02
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_02_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_03.csv
+Date: 2026_12_03
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_03_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_04.csv
+Date: 2026_12_04
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_04_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_05.csv
+Date: 2026_12_05
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_05_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_06.csv
+Date: 2026_12_06
+Rows written: 6
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_06_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_07.csv
+Date: 2026_12_07
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_07_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_08.csv
+Date: 2026_12_08
+Rows written: 10
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_08_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_09.csv
+Date: 2026_12_09
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_09_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_13.csv
+Date: 2026_12_13
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_13_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_14.csv
+Date: 2026_12_14
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_14_nhl_games.csv
+System.Management.Automation.RemoteException
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_15.csv
+Date: 2026_12_15
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_15_nhl_games.csv
+System.Management.Automation.RemoteException
+Completed successfully.
+Reconciled files processed: 73
+Games files written: 73
+Total official NHL game rows written: 518
+Historical games files deleted: 0
+Finished: 2026-12-15 03:02:19
+[2026-12-15T03:02:19] OK 00_intake\build_games.py
+[2026-12-15T03:02:19] START 00_intake\pull_nhl_player_strength.py
+PLAYER-STRENGTH START | day=2026-12-15 | pipeline_season=2026 | SDV_end_season=2027
+SDV LOAD | pbp | loader_year=2027
+SDV LOAD | shifts | loader_year=2027
+Traceback (most recent call last):
+  File "G:\hockey\docs\win\hockey\nhl\scripts\00_intake\pull_nhl_player_strength.py", line 247, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "G:\hockey\docs\win\hockey\nhl\scripts\00_intake\pull_nhl_player_strength.py", line 138, in main
+    prior_pbp = sdv.frame_strictly_before_game(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\hockey\docs\win\hockey\nhl\scripts\00_intake\pull_sdv.py", line 3094, in frame_strictly_before_game
+    pdf = as_pandas(frame)
+          ^^^^^^^^^^^^^^^^
+  File "G:\hockey\docs\win\hockey\nhl\scripts\00_intake\pull_sdv.py", line 950, in as_pandas
+    return pd.DataFrame(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\frame.py", line 859, in __init__
+    mgr = arrays_to_mgr(
+          ^^^^^^^^^^^^^^
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\internals\construction.py", line 152, in arrays_to_mgr
+    return create_block_manager_from_column_arrays(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\internals\managers.py", line 2144, in create_block_manager_from_column_arrays
+    mgr._consolidate_inplace()
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\internals\managers.py", line 1788, in _consolidate_inplace
+    self.blocks = _consolidate(self.blocks)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\internals\managers.py", line 2269, in _consolidate
+    merged_blocks, _ = _merge_blocks(
+                       ^^^^^^^^^^^^^^
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\internals\managers.py", line 2294, in _merge_blocks
+    new_values = np.vstack([b.values for b in blocks])  # type: ignore[misc]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\shape_base.py", line 289, in vstack
+    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy.core._exceptions._ArrayMemoryError: Unable to allocate 158. MiB for an array with shape (50, 415051) and data type object
+ERROR: FAILED: 00_intake\pull_nhl_player_strength.py (exit 1)
+[2026-12-15T03:02:42] START pipeline_health.py
+NHL pipeline health: failed
+output: docs\win\hockey\nhl\pipeline_health.json
+frontend: frontend\data\pipeline_health\nhl.json
+FATAL: NHL workflow status is FAILURE
+ERROR: FAILED: pipeline_health.py (exit 1)
+RUN DATE 2026_12_15
+[2026-12-15T04:00:03] START pip install 3.11
+Collecting pandas==3.0.5 (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1))
+  Using cached pandas-3.0.5-cp311-cp311-win_amd64.whl.metadata (19 kB)
+Requirement already satisfied: numpy==1.26.4 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 2)) (1.26.4)
+Requirement already satisfied: scipy==1.12.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 3)) (1.12.0)
+Collecting pyyaml==6.0.3 (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 4))
+  Using cached pyyaml-6.0.3-cp311-cp311-win_amd64.whl.metadata (2.4 kB)
+Requirement already satisfied: playwright==1.62.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (1.62.0)
+Requirement already satisfied: pytz==2026.3.post1 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 6)) (2026.3.post1)
+Requirement already satisfied: requests==2.34.2 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (2.34.2)
+Requirement already satisfied: openpyxl==3.1.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 8)) (3.1.5)
+Requirement already satisfied: sportsdataverse==0.0.75 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.0.75)
+Requirement already satisfied: polars==1.44.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 10)) (1.44.1)
+Requirement already satisfied: pyarrow==25.0.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 11)) (25.0.1)
+Requirement already satisfied: pytest==9.1.1 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (9.1.1)
+Requirement already satisfied: python-dateutil>=2.8.2 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from pandas==3.0.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (2.9.0.post0)
+Requirement already satisfied: tzdata in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pandas==3.0.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (2026.5)
+Requirement already satisfied: pyee<14,>=13 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from playwright==1.62.0->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (13.0.1)
+Requirement already satisfied: greenlet<4.0.0,>=3.1.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from playwright==1.62.0->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (3.5.6)
+Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (3.5.1)
+Requirement already satisfied: idna<4,>=2.5 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (3.19)
+Requirement already satisfied: urllib3<3,>=1.26 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (2.7.0)
+Requirement already satisfied: certifi>=2023.5.7 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (2026.7.22)
+Requirement already satisfied: et-xmlfile in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from openpyxl==3.1.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 8)) (2.0.0)
+Requirement already satisfied: attrs>=20.3.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (26.1.0)
+Requirement already satisfied: beautifulsoup4>=4.11.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (4.15.0)
+Requirement already satisfied: inflection>=0.5.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.5.1)
+Requirement already satisfied: lxml>=4.9.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (6.1.3)
+Requirement already satisfied: matplotlib>=3.5.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.11.2)
+Requirement already satisfied: pyjanitor>=0.23.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.32.75)
+Requirement already satisfied: tqdm>=4.50.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (4.70.1)
+Requirement already satisfied: scikit-learn>=1.0.0 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.4.2)
+Requirement already satisfied: xgboost>=2.0.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.2.0)
+Requirement already satisfied: rapidfuzz>=3.13.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.14.6)
+Requirement already satisfied: polars-runtime-32==1.44.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from polars==1.44.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 10)) (1.44.1)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (26.3)
+Requirement already satisfied: pluggy<2,>=1.5 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (2.21.0)
+Requirement already satisfied: typing-extensions in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pyee<14,>=13->playwright==1.62.0->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (4.16.0)
+Requirement already satisfied: soupsieve>=1.6.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from beautifulsoup4>=4.11.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.0.4)
+Requirement already satisfied: contourpy>=1.0.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.3.3)
+Requirement already satisfied: cycler>=0.10 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.12.1)
+Requirement already satisfied: fonttools>=4.28.2 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (4.68.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.5.1)
+Requirement already satisfied: pillow>=9 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (13.0.0)
+Requirement already satisfied: pyparsing>=3 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.3.3)
+Requirement already satisfied: natsort<9,>=8.4.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (8.4.0)
+Requirement already satisfied: pandas-flavor<0.9,>=0.8.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.8.1)
+Requirement already satisfied: multipledispatch in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.0.0)
+Requirement already satisfied: janitor-rs==0.6.8 in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.6.8)
+Requirement already satisfied: xarray in C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages (from pandas-flavor<0.9,>=0.8.1->pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (2026.9.0)
+Requirement already satisfied: six>=1.5 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from python-dateutil>=2.8.2->pandas==3.0.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (1.17.0)
+Requirement already satisfied: joblib>=1.2.0 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from scikit-learn>=1.0.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.5.3)
+Requirement already satisfied: threadpoolctl>=2.0.0 in C:\Users\Mat\AppData\Roaming\Python\Python311\site-packages (from scikit-learn>=1.0.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.6.0)
+Using cached pandas-3.0.5-cp311-cp311-win_amd64.whl (10.0 MB)
+Using cached pyyaml-6.0.3-cp311-cp311-win_amd64.whl (158 kB)
+Installing collected packages: pyyaml, pandas
+  Attempting uninstall: pyyaml
+    Found existing installation: PyYAML 6.0.2
+    Uninstalling PyYAML-6.0.2:
+      Successfully uninstalled PyYAML-6.0.2
+  Attempting uninstall: pandas
+  WARNING: Failed to remove contents in a temporary directory 'C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\~-%l'.
+  You can safely remove it manually.
+    Found existing installation: pandas 2.2.3
+    Uninstalling pandas-2.2.3:
+      Successfully uninstalled pandas-2.2.3
+
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+nfl-data-py 0.3.3 requires pandas<2.0,>=1.0, but you have pandas 3.0.5 which is incompatible.
+Successfully installed pandas-3.0.5 pyyaml-6.0.3
+[2026-12-15T04:00:29] OK pip install 3.11
+[2026-12-15T04:00:29] START tests\validate_pipeline.py
+PASS | Required directories present: 18
+PASS | Required files present: 9
+PASS | Workflow Python references resolve: 33
+PASS | team_map_nhl.csv schema and official NHL mappings
+PASS | sportsdataverse version matches requirements.txt: 0.0.75
+NHL Stage 02 calibration validation complete: 0 errors, 64 warning(s).
+PASS | Configuration/schema validator passed: docs/win/hockey/nhl/scripts/02_juice/validate_juice_config.py
+NHL markets config validation complete: 0 errors.
+PASS | Configuration/schema validator passed: docs/win/hockey/nhl/scripts/04_select/validate_markets_config.py
+NHL pre-run pipeline validation PASSED.
+[2026-12-15T04:00:41] OK tests\validate_pipeline.py
+[2026-12-15T04:00:41] START pip install 3.12
+Requirement already satisfied: pandas==3.0.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (3.0.5)
+Requirement already satisfied: numpy==1.26.4 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 2)) (1.26.4)
+Requirement already satisfied: scipy==1.12.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 3)) (1.12.0)
+Requirement already satisfied: pyyaml==6.0.3 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 4)) (6.0.3)
+Requirement already satisfied: playwright==1.62.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (1.62.0)
+Requirement already satisfied: pytz==2026.3.post1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 6)) (2026.3.post1)
+Requirement already satisfied: requests==2.34.2 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (2.34.2)
+Requirement already satisfied: openpyxl==3.1.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 8)) (3.1.5)
+Requirement already satisfied: sportsdataverse==0.0.75 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.0.75)
+Requirement already satisfied: polars==1.44.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 10)) (1.44.1)
+Requirement already satisfied: pyarrow==25.0.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 11)) (25.0.1)
+Requirement already satisfied: pytest==9.1.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from -r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (9.1.1)
+Requirement already satisfied: python-dateutil>=2.8.2 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pandas==3.0.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (2.9.0.post0)
+Requirement already satisfied: tzdata in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pandas==3.0.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (2026.3)
+Requirement already satisfied: pyee<14,>=13 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from playwright==1.62.0->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (13.0.1)
+Requirement already satisfied: greenlet<4.0.0,>=3.1.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from playwright==1.62.0->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (3.5.6)
+Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (3.5.1)
+Requirement already satisfied: idna<4,>=2.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (3.19)
+Requirement already satisfied: urllib3<3,>=1.26 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (2.7.0)
+Requirement already satisfied: certifi>=2023.5.7 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from requests==2.34.2->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 7)) (2026.7.22)
+Requirement already satisfied: et-xmlfile in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from openpyxl==3.1.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 8)) (2.0.0)
+Requirement already satisfied: attrs>=20.3.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (26.1.0)
+Requirement already satisfied: beautifulsoup4>=4.11.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (4.15.0)
+Requirement already satisfied: inflection>=0.5.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.5.1)
+Requirement already satisfied: lxml>=4.9.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (6.1.3)
+Requirement already satisfied: matplotlib>=3.5.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.11.1)
+Requirement already satisfied: pyjanitor>=0.23.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.32.27)
+Requirement already satisfied: tqdm>=4.50.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (4.70.0)
+Requirement already satisfied: scikit-learn>=1.0.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.9.1)
+Requirement already satisfied: xgboost>=2.0.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.2.0)
+Requirement already satisfied: rapidfuzz>=3.13.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.14.6)
+Requirement already satisfied: polars-runtime-32==1.44.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from polars==1.44.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 10)) (1.44.1)
+Requirement already satisfied: colorama>=0.4 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (0.4.6)
+Requirement already satisfied: iniconfig>=1.0.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (2.3.0)
+Requirement already satisfied: packaging>=22 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (26.3)
+Requirement already satisfied: pluggy<2,>=1.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pytest==9.1.1->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 12)) (2.21.0)
+Requirement already satisfied: typing-extensions in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pyee<14,>=13->playwright==1.62.0->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 5)) (4.16.0)
+Requirement already satisfied: soupsieve>=1.6.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from beautifulsoup4>=4.11.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (2.9.2)
+Requirement already satisfied: contourpy>=1.0.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.3.3)
+Requirement already satisfied: cycler>=0.10 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.12.1)
+Requirement already satisfied: fonttools>=4.28.2 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (4.64.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.5.1)
+Requirement already satisfied: pillow>=9 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (12.3.0)
+Requirement already satisfied: pyparsing>=3 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from matplotlib>=3.5.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.3.2)
+Requirement already satisfied: natsort<9,>=8.4.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (8.4.0)
+Requirement already satisfied: pandas-flavor<0.9,>=0.8.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.8.1)
+Requirement already satisfied: multipledispatch in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.0.0)
+Requirement already satisfied: janitor-rs<0.7,>=0.6.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (0.6.1)
+Requirement already satisfied: xarray in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from pandas-flavor<0.9,>=0.8.1->pyjanitor>=0.23.1->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (2026.7.0)
+Requirement already satisfied: six>=1.5 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from python-dateutil>=2.8.2->pandas==3.0.5->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 1)) (1.17.0)
+Requirement already satisfied: joblib>=1.4.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from scikit-learn>=1.0.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (1.6.0)
+Requirement already satisfied: narwhals>=2.0.1 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from scikit-learn>=1.0.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (2.25.0)
+Requirement already satisfied: threadpoolctl>=3.5.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from scikit-learn>=1.0.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.6.0)
+Requirement already satisfied: cloudpickle>=3.0 in C:\Users\Mat\AppData\Local\Programs\Python\Python312\Lib\site-packages (from joblib>=1.4.0->scikit-learn>=1.0.0->sportsdataverse==0.0.75->-r G:\hockey\docs\win\hockey\nhl\requirements.txt (line 9)) (3.1.2)
+
+[notice] A new release of pip is available: 26.2.1 -> 26.3
+[notice] To update, run: C:\Users\Mat\AppData\Local\Programs\Python\Python312\python.exe -m pip install --upgrade pip
+[2026-12-15T04:00:46] OK pip install 3.12
+START pytest (3.12)
+OK pytest (3.12)
+[2026-12-15T04:01:29] START playwright install chromium
+[2026-12-15T04:01:29] OK playwright install chromium
+[2026-12-15T04:01:29] START compile 00_intake\nhl_odds_pull.py
+[2026-12-15T04:01:30] OK compile 00_intake\nhl_odds_pull.py
+[2026-12-15T04:01:30] START compile 00_intake\transform_hockey_odds.py
+[2026-12-15T04:01:30] OK compile 00_intake\transform_hockey_odds.py
+[2026-12-15T04:01:30] START compile 00_intake\transform_hockey.py
+[2026-12-15T04:01:30] OK compile 00_intake\transform_hockey.py
+[2026-12-15T04:01:30] START compile 00_intake\pull_nhl_schedule.py
+[2026-12-15T04:01:30] OK compile 00_intake\pull_nhl_schedule.py
+[2026-12-15T04:01:30] START compile 00_intake\reconcile_game_ids.py
+[2026-12-15T04:01:30] OK compile 00_intake\reconcile_game_ids.py
+[2026-12-15T04:01:30] START compile 00_intake\build_games.py
+[2026-12-15T04:01:30] OK compile 00_intake\build_games.py
+[2026-12-15T04:01:30] START compile 00_intake\pull_nhl_starting_goalies.py
+[2026-12-15T04:01:30] OK compile 00_intake\pull_nhl_starting_goalies.py
+[2026-12-15T04:01:30] START compile tests\test_game_id_reconciliation.py
+[2026-12-15T04:01:34] OK compile tests\test_game_id_reconciliation.py
+[2026-12-15T04:01:34] START compile 03_edges\build_secondary_model_signals.py
+[2026-12-15T04:01:34] OK compile 03_edges\build_secondary_model_signals.py
+[2026-12-15T04:01:34] START compile 04_select\hockey_select_bets.py
+[2026-12-15T04:01:34] OK compile 04_select\hockey_select_bets.py
+[2026-12-15T04:01:34] START compile 04_select\validate_markets_config.py
+[2026-12-15T04:01:34] OK compile 04_select\validate_markets_config.py
+[2026-12-15T04:01:34] START compile 05_final_scores\01_nhl_results_grade.py
+[2026-12-15T04:01:37] OK compile 05_final_scores\01_nhl_results_grade.py
+[2026-12-15T04:01:39] START tests\test_game_id_reconciliation.py
+NHL odds transform complete.
+
+Done.
+NHL official schedule pull complete.
+NHL game ID reconciliation complete.
+NHL build_games.py summary
+Started: 2026-12-15 04:01:47
+Input directory: docs\win\hockey\nhl\00_intake\reconciled
+Output directory: docs\win\hockey\nhl\00_intake\games
+Log path: docs\win\hockey\nhl\errors\00_intake\build_games.txt
+Canonical game_id source: official NHL schedule via reconcile_game_ids.py
+Historical games files are retained independently of the currently available reconciled/sportsbook input files.
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2025_10_08.csv
+Date: 2025_10_08
+Rows written: 1
+Output file: docs\win\hockey\nhl\00_intake\games\2025_10_08_nhl_games.csv
+
+Completed successfully.
+Reconciled files processed: 1
+Games files written: 1
+Total official NHL game rows written: 1
+Historical games files deleted: 0
+Finished: 2026-12-15 04:01:47
+NHL odds transform complete.
+
+Done.
+NHL official schedule pull complete.
+NHL game ID reconciliation complete.
+NHL build_games.py summary
+Started: 2026-12-15 04:01:54
+Input directory: docs\win\hockey\nhl\00_intake\reconciled
+Output directory: docs\win\hockey\nhl\00_intake\games
+Log path: docs\win\hockey\nhl\errors\00_intake\build_games.txt
+Canonical game_id source: official NHL schedule via reconcile_game_ids.py
+Historical games files are retained independently of the currently available reconciled/sportsbook input files.
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_09_29.csv
+Date: 2026_09_29
+Rows written: 1
+Output file: docs\win\hockey\nhl\00_intake\games\2026_09_29_nhl_games.csv
+
+Completed successfully.
+Reconciled files processed: 1
+Games files written: 1
+Total official NHL game rows written: 1
+Historical games files deleted: 0
+Finished: 2026-12-15 04:01:54
+Fixture test dates: 2025_10_08, 2026_09_29
+Fixture test date: 2025_10_08
+Fixture date passed: 2025_10_08
+official_game_id=2025020004
+sportsbook_event_id=fixture_sb_20251008_001
+output_dir=G:\hockey\docs\win\hockey\nhl\test_output\game_id_reconciliation\2025_10_08
+Fixture test date: 2026_09_29
+Fixture date passed: 2026_09_29
+official_game_id=2026020002
+sportsbook_event_id=fixture_sb_20260929_001
+output_dir=G:\hockey\docs\win\hockey\nhl\test_output\game_id_reconciliation\2026_09_29
+NHL GAME ID RECONCILIATION TEST PASSED
+fixture_dates_tested=2
+[2026-12-15T04:02:01] OK tests\test_game_id_reconciliation.py
+[2026-12-15T04:02:01] START 00_intake\pull_nhl_schedule.py
+NHL official schedule pull complete.
+[2026-12-15T04:02:02] OK 00_intake\pull_nhl_schedule.py
+eligible_game_rows=11
+[2026-12-15T04:02:02] START 00_intake\hockey_drat_scraper.py
+
+Done.
+[2026-12-15T04:02:08] OK 00_intake\hockey_drat_scraper.py
+[2026-12-15T04:02:08] START 00_intake\transform_hockey.py
+
+Done.
+[2026-12-15T04:03:58] OK 00_intake\transform_hockey.py
+[2026-12-15T04:03:58] START 00_intake\pred_name_normalization.py
+NHL prediction name normalization complete.
+[2026-12-15T04:03:58] OK 00_intake\pred_name_normalization.py
+[2026-12-15T04:03:58] START 00_intake\nhl_odds_pull.py
+ESPN NHL events=11 provider_rows=11 warnings=0
+WROTE LATEST docs\win\hockey\nhl\odds\2026_12_15.json
+WROTE SNAPSHOT docs\win\hockey\nhl\odds\snapshots\2026_12_15\2026_12_15_04_04_01_815522_ET.json
+[2026-12-15T04:04:04] OK 00_intake\nhl_odds_pull.py
+[2026-12-15T04:04:04] START 00_intake\transform_hockey_odds.py
+NHL odds transform complete.
+[2026-12-15T04:05:22] OK 00_intake\transform_hockey_odds.py
+[2026-12-15T04:05:22] START 00_intake\odds_name_normalization.py
+NHL odds name normalization complete.
+[2026-12-15T04:05:34] OK 00_intake\odds_name_normalization.py
+[2026-12-15T04:05:34] START 00_intake\reconcile_game_ids.py
+NHL game ID reconciliation complete.
+[2026-12-15T04:05:59] OK 00_intake\reconcile_game_ids.py
+[2026-12-15T04:05:59] START 00_intake\build_games.py
+NHL build_games.py summary
+Started: 2026-12-15 04:05:59
+Input directory: docs\win\hockey\nhl\00_intake\reconciled
+Output directory: docs\win\hockey\nhl\00_intake\games
+Log path: docs\win\hockey\nhl\errors\00_intake\build_games.txt
+Canonical game_id source: official NHL schedule via reconcile_game_ids.py
+Historical games files are retained independently of the currently available reconciled/sportsbook input files.
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_09_29.csv
+Date: 2026_09_29
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_09_29_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_09_30.csv
+Date: 2026_09_30
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_09_30_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_01.csv
+Date: 2026_10_01
+Rows written: 8
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_01_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_02.csv
+Date: 2026_10_02
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_02_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_03.csv
+Date: 2026_10_03
+Rows written: 13
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_03_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_04.csv
+Date: 2026_10_04
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_04_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_05.csv
+Date: 2026_10_05
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_05_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_06.csv
+Date: 2026_10_06
+Rows written: 9
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_06_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_07.csv
+Date: 2026_10_07
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_07_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_08.csv
+Date: 2026_10_08
+Rows written: 10
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_08_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_09.csv
+Date: 2026_10_09
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_09_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_10.csv
+Date: 2026_10_10
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_10_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_11.csv
+Date: 2026_10_11
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_11_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_12.csv
+Date: 2026_10_12
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_12_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_13.csv
+Date: 2026_10_13
+Rows written: 16
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_13_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_14.csv
+Date: 2026_10_14
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_14_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_15.csv
+Date: 2026_10_15
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_15_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_16.csv
+Date: 2026_10_16
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_16_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_17.csv
+Date: 2026_10_17
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_17_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_18.csv
+Date: 2026_10_18
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_18_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_19.csv
+Date: 2026_10_19
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_19_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_20.csv
+Date: 2026_10_20
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_20_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_21.csv
+Date: 2026_10_21
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_21_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_22.csv
+Date: 2026_10_22
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_22_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_23.csv
+Date: 2026_10_23
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_23_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_24.csv
+Date: 2026_10_24
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_24_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_25.csv
+Date: 2026_10_25
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_25_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_26.csv
+Date: 2026_10_26
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_26_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_27.csv
+Date: 2026_10_27
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_27_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_28.csv
+Date: 2026_10_28
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_28_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_29.csv
+Date: 2026_10_29
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_29_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_30.csv
+Date: 2026_10_30
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_30_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_31.csv
+Date: 2026_10_31
+Rows written: 10
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_31_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_01.csv
+Date: 2026_11_01
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_01_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_02.csv
+Date: 2026_11_02
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_02_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_03.csv
+Date: 2026_11_03
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_03_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_04.csv
+Date: 2026_11_04
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_04_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_05.csv
+Date: 2026_11_05
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_05_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_06.csv
+Date: 2026_11_06
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_06_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_07.csv
+Date: 2026_11_07
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_07_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_08.csv
+Date: 2026_11_08
+Rows written: 6
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_08_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_09.csv
+Date: 2026_11_09
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_09_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_10.csv
+Date: 2026_11_10
+Rows written: 7
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_10_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_11.csv
+Date: 2026_11_11
+Rows written: 6
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_11_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_12.csv
+Date: 2026_11_12
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_12_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_13.csv
+Date: 2026_11_13
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_13_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_14.csv
+Date: 2026_11_14
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_14_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_15.csv
+Date: 2026_11_15
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_15_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_16.csv
+Date: 2026_11_16
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_16_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_17.csv
+Date: 2026_11_17
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_17_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_18.csv
+Date: 2026_11_18
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_18_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_19.csv
+Date: 2026_11_19
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_19_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_21.csv
+Date: 2026_11_21
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_21_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_22.csv
+Date: 2026_11_22
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_22_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_23.csv
+Date: 2026_11_23
+Rows written: 7
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_23_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_24.csv
+Date: 2026_11_24
+Rows written: 1
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_24_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_25.csv
+Date: 2026_11_25
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_25_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_27.csv
+Date: 2026_11_27
+Rows written: 15
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_27_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_28.csv
+Date: 2026_11_28
+Rows written: 13
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_28_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_29.csv
+Date: 2026_11_29
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_29_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_30.csv
+Date: 2026_11_30
+Rows written: 6
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_30_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_01.csv
+Date: 2026_12_01
+Rows written: 9
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_01_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_02.csv
+Date: 2026_12_02
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_02_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_03.csv
+Date: 2026_12_03
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_03_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_04.csv
+Date: 2026_12_04
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_04_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_05.csv
+Date: 2026_12_05
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_05_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_06.csv
+Date: 2026_12_06
+Rows written: 6
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_06_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_07.csv
+Date: 2026_12_07
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_07_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_08.csv
+Date: 2026_12_08
+Rows written: 10
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_08_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_09.csv
+Date: 2026_12_09
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_09_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_13.csv
+Date: 2026_12_13
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_13_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_14.csv
+Date: 2026_12_14
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_14_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_15.csv
+Date: 2026_12_15
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_15_nhl_games.csv
+
+Completed successfully.
+Reconciled files processed: 73
+Games files written: 73
+Total official NHL game rows written: 518
+Historical games files deleted: 0
+Finished: 2026-12-15 04:05:59
+[2026-12-15T04:06:26] OK 00_intake\build_games.py
+[2026-12-15T04:06:26] START 00_intake\pull_nhl_player_strength.py
+PLAYER-STRENGTH START | day=2026-12-15 | pipeline_season=2026 | SDV_end_season=2027
+SDV LOAD | pbp | loader_year=2027
+SDV LOAD | shifts | loader_year=2027
+Traceback (most recent call last):
+  File "G:\hockey\docs\win\hockey\nhl\scripts\00_intake\pull_nhl_player_strength.py", line 247, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "G:\hockey\docs\win\hockey\nhl\scripts\00_intake\pull_nhl_player_strength.py", line 138, in main
+    prior_pbp = sdv.frame_strictly_before_game(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\hockey\docs\win\hockey\nhl\scripts\00_intake\pull_sdv.py", line 3094, in frame_strictly_before_game
+    pdf = as_pandas(frame)
+          ^^^^^^^^^^^^^^^^
+  File "G:\hockey\docs\win\hockey\nhl\scripts\00_intake\pull_sdv.py", line 950, in as_pandas
+    return pd.DataFrame(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\frame.py", line 845, in __init__
+    mgr = arrays_to_mgr(
+          ^^^^^^^^^^^^^^
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\internals\construction.py", line 150, in arrays_to_mgr
+    return create_block_manager_from_column_arrays(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\internals\managers.py", line 2355, in create_block_manager_from_column_arrays
+    mgr._consolidate_inplace()
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\internals\managers.py", line 1977, in _consolidate_inplace
+    self.blocks = _consolidate(self.blocks)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\internals\managers.py", line 2480, in _consolidate
+    merged_blocks, _ = _merge_blocks(
+                       ^^^^^^^^^^^^^^
+  File "C:\Users\Mat\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\internals\managers.py", line 2512, in _merge_blocks
+    new_values = new_values[argsort]
+                 ~~~~~~~~~~^^^^^^^^^
+numpy.core._exceptions._ArrayMemoryError: Unable to allocate 109. MiB for an array with shape (34, 419019) and data type float64
+ERROR: FAILED: 00_intake\pull_nhl_player_strength.py (exit 1)
+[2026-12-15T04:07:15] START pipeline_health.py
+NHL pipeline health: failed
+output: docs\win\hockey\nhl\pipeline_health.json
+frontend: frontend\data\pipeline_health\nhl.json
+FATAL: NHL workflow status is FAILURE
+ERROR: FAILED: pipeline_health.py (exit 1)

@@ -33,6 +33,7 @@ GPW = 6.596
 RIDGE_LAMBDA = 100.0
 # Most games that may fail to download and be skipped. One more stops the run.
 MAX_SKIPPED_GAMES = 1
+OFFICIAL_CACHE = Path.home() / '.cache' / 'nhl_war_official_v3'
 # Audited 2023-24 depth-skater calibration, weighted capped at 300 minutes.
 # These are model parameters, not precomputed player or team WAR.
 REPLACEMENT = {
@@ -409,7 +410,7 @@ def ridge(model,lam,keep=None):
 
 def _retrieve(url: str, filename: str) -> str:
     # Cache official *completed-game* documents outside the repository.
-    cache = Path.home() / '.cache' / 'nhl_war_official_v3'
+    cache = OFFICIAL_CACHE
     path = cache / filename
     if path.is_file() and path.stat().st_size >= 100:
         return path.read_text(encoding='utf-8-sig')
@@ -430,6 +431,9 @@ def _retrieve(url: str, filename: str) -> str:
             return body.decode('utf-8-sig', errors='replace')
         except (OSError, TimeoutError, urllib.error.URLError, DataFailure) as exc:
             exception=exc
+            # A rejected request must use a different official source, not repeat HTTP 400.
+            if isinstance(exc, urllib.error.HTTPError) and exc.code == 400:
+                break
             if attempt < 3: time.sleep(min(6, 2**attempt))
     raise DataFailure(f'Official NHL record unavailable: {url}; {exception}')
 
@@ -439,6 +443,233 @@ def _json(url, filename):
     try: return json.loads(raw)
     except json.JSONDecodeError as exc:
         raise DataFailure(f'Invalid official JSON {filename}: {exc}') from exc
+
+
+class EventSummaryTables(HTMLParser):
+    """Collect direct table cells; nested layout tables are kept separate."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stack = []
+        self.tables = []
+
+    def _finish_cell(self, table):
+        cell = table['cell']
+        if cell is not None:
+            table['row'].append((' '.join(' '.join(cell[0]).split()), cell[1], cell[2]))
+            table['cell'] = None
+
+    def _finish_row(self, table):
+        self._finish_cell(table)
+        if table['row'] is not None:
+            if table['row']:
+                table['rows'].append(table['row'])
+            table['row'] = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'table':
+            self.stack.append({'rows': [], 'row': None, 'cell': None})
+        elif self.stack and tag == 'tr':
+            table = self.stack[-1]
+            self._finish_row(table)
+            table['row'] = []
+        elif self.stack and tag in ('td', 'th'):
+            table = self.stack[-1]
+            if table['row'] is None:
+                return
+            self._finish_cell(table)
+            attr = dict(attrs)
+            try:
+                colspan = int(attr.get('colspan') or 1)
+                rowspan = int(attr.get('rowspan') or 1)
+            except ValueError:
+                raise DataFailure('Invalid NHL event summary table span')
+            require(1 <= colspan <= 100 and 1 <= rowspan <= 100,
+                    'Invalid NHL event summary table span')
+            table['cell'] = ([], colspan, rowspan)
+
+    def handle_data(self, data):
+        if self.stack and self.stack[-1]['cell'] is not None:
+            self.stack[-1]['cell'][0].append(data)
+
+    def handle_endtag(self, tag):
+        if not self.stack:
+            return
+        table = self.stack[-1]
+        if tag in ('td', 'th'):
+            self._finish_cell(table)
+        elif tag == 'tr':
+            self._finish_row(table)
+        elif tag == 'table':
+            self._finish_row(table)
+            self.tables.append(table['rows'])
+            self.stack.pop()
+
+
+def _event_summary_grid(rows):
+    """Expand NHL's multi-row headers (rowspan/colspan) to physical columns."""
+    pending = {}
+    for cells in rows:
+        occupied = {i: value for i, (value, _) in pending.items()}
+        pending = {i: (value, left - 1) for i, (value, left) in pending.items() if left > 1}
+        column = 0
+        for value, colspan, rowspan in cells:
+            while any(i in occupied for i in range(column, column + colspan)):
+                column += 1
+            for i in range(column, column + colspan):
+                occupied[i] = value
+                if rowspan > 1:
+                    pending[i] = (value, rowspan - 1)
+            column += colspan
+        if occupied:
+            yield [occupied.get(i, '') for i in range(max(occupied) + 1)]
+
+
+def _event_summary_time_rows(raw, gid):
+    parser = EventSummaryTables()
+    parser.feed(raw)
+    parser.close()
+    candidates = []
+    for table in parser.tables:
+        header = None
+        player_rows = {}
+        for row in _event_summary_grid(table):
+            normalized = [re.sub(r'[^A-Z0-9]', '', value.upper()) for value in row]
+            # Official ES TOI subcolumns: TOT, SHF, AVG, PP, SH, EV.
+            anchors = [i for i in range(3, len(normalized) - 2)
+                       if normalized[i - 3] in ('TOT', 'TOITOT', 'TOTAL')
+                       and normalized[i - 2:i + 3] == ['SHF', 'AVG', 'PP', 'SH', 'EV']]
+            # NHL can place both team sections in one physical HTML table.
+            # End a section at TEAM TOTALS, and at a repeated TOI header.
+            # Jersey uniqueness is scoped to each official team section.
+            if len(anchors) == 1:
+                if player_rows:
+                    candidates.append(player_rows)
+                    player_rows = {}
+                header = anchors[0]
+                continue
+            if normalized and normalized[0] == 'TEAMTOTALS':
+                if player_rows:
+                    candidates.append(player_rows)
+                    player_rows = {}
+                header = None
+                continue
+            if header is None or len(row) <= header + 2 or len(row) < 3:
+                continue
+            if not re.fullmatch(r'\d{1,2}', row[0]) or row[1].upper() not in (
+                    'C', 'L', 'R', 'D', 'F', 'LW', 'RW', 'LD', 'RD'):
+                continue
+            jersey = int(row[0])
+            require(jersey not in player_rows, f'Duplicate ES skater jersey {gid} #{jersey}')
+            fields = [row[header - 3], row[header], row[header + 1], row[header + 2]]
+            require(all(re.fullmatch(r'\d{1,3}:\d{2}', value) for value in fields),
+                    f'Missing or invalid official ES TOI {gid} #{jersey}: {fields}')
+            total, pp, pk, ev = (clock_seconds(value) for value in fields)
+            require(abs(total - (pp + pk + ev)) <= 2,
+                    f'Official ES TOI split does not reconcile {gid} #{jersey}')
+            player_rows[jersey] = (total, pp, pk)
+        if player_rows:
+            candidates.append(player_rows)
+    require(len(candidates) == 2,
+            f'Expected two NHL event-summary skater tables for {gid}; found {len(candidates)}')
+    return candidates
+
+
+def _event_summary_player_time(raw, gid, box, home, away):
+    """Map published PP/SH seconds to official boxscore IDs without guessing."""
+    tables = _event_summary_time_rows(raw, gid)
+    roster_by_side = {}
+    for side, team in (('homeTeam', home), ('awayTeam', away)):
+        roster = {}
+        groups = (box.get('playerByGameStats') or {}).get(side) or {}
+        for group in ('forwards', 'defense'):
+            for entry in groups.get(group) or []:
+                pid = asint(entry.get('playerId'))
+                jersey = asint(entry.get('sweaterNumber'))
+                total = clock_seconds(entry.get('toi'))
+                require(pid is not None and jersey is not None and total is not None and total >= 0,
+                        f'Incomplete official boxscore skater identity/TOI {gid} {side}')
+                require(jersey not in roster, f'Duplicate official boxscore jersey {gid} {side} #{jersey}')
+                roster[jersey] = (pid, total, team)
+        require(len(roster) >= 12, f'Incomplete official boxscore roster {gid} {side}')
+        roster_by_side[side] = roster
+
+    def compatible(rows, roster):
+        if not set(rows).issubset(roster):
+            return False
+        if any(total > 0 and jersey not in rows for jersey, (_, total, _) in roster.items()):
+            return False
+        return all(abs(values[0] - roster[jersey][1]) <= 1 for jersey, values in rows.items())
+
+    home_roster, away_roster = roster_by_side['homeTeam'], roster_by_side['awayTeam']
+    matches = []
+    for home_rows, away_rows in ((tables[0], tables[1]), (tables[1], tables[0])):
+        if compatible(home_rows, home_roster) and compatible(away_rows, away_roster):
+            matches.append(((home_rows, home_roster), (away_rows, away_roster)))
+    require(len(matches) == 1,
+            f'NHL event summary cannot be uniquely reconciled to official boxscore jerseys and TOI {gid}')
+    times = {}
+    for rows, roster in matches[0]:
+        for jersey, (_, pp, pk) in rows.items():
+            pid, _, team = roster[jersey]
+            require(pid not in times, f'Duplicate official event-summary player {gid}/{pid}')
+            times[pid] = {'pp': pp, 'pk': pk, 'team': team}
+    require(len(times) >= 30, f'NHL official player PP/PK time incomplete: {gid}: {len(times)}')
+    return times
+
+
+def _rest_player_time(stats, gid, home, away):
+    # The existing primary-source parsing and validation is retained.
+    player_time = {}
+    for r in stats.get('data') or []:
+        if int(r.get('gameId', gid)) != gid:
+            continue
+        pid = asint(r.get('playerId'))
+        if pid is None:
+            continue
+        pp = clock_seconds(r.get('ppTimeOnIce', r.get('powerPlayTimeOnIce')))
+        pk = clock_seconds(r.get('shTimeOnIce', r.get('shortHandedTimeOnIce')))
+        require(pp is not None and pk is not None,
+                f'Missing official PP/PK seconds {gid} player {pid}')
+        team = r.get('teamAbbrev') or r.get('teamAbbreviation') or r.get('teamAbbrevs')
+        if isinstance(team, dict):
+            team = team.get('default')
+        if isinstance(team, list):
+            team = team[0] if len(team) == 1 else None
+        team = str(team or '').strip().upper()
+        if team:
+            require(team in (home, away), f'Wrong official TOI team: {gid}/{pid}/{team}')
+        require(pid not in player_time, f'Duplicate official TOI player: {gid}/{pid}')
+        player_time[pid] = {'pp': pp, 'pk': pk, 'team': team}
+    require(len(player_time) >= 30, f'NHL official player PP/PK time incomplete: {gid}: {len(player_time)}')
+    return player_time
+
+
+def _fetch_player_time(gid, home, away, box):
+    """Read official PP/PK TOI; fail closed if every official source fails."""
+    errors = []
+    for limit, filename, source in (
+            (-1, f'skater_time_{gid}.json', 'NHL_REST_TIMEONICE'),
+            (100, f'skater_time_{gid}_limit100.json', 'NHL_REST_TIMEONICE_LIMIT100')):
+        url = 'https://api.nhle.com/stats/rest/en/skater/timeonice?' + urllib.parse.urlencode({
+            'isAggregate': 'false', 'isGame': 'true', 'start': 0, 'limit': limit,
+            'cayenneExp': f'gameId={gid}'})
+        try:
+            times = _rest_player_time(_json(url, filename), gid, home, away)
+            if errors:
+                print(f'WAR TOI FALLBACK | {gid} | {source} | prior={"; ".join(errors)}', flush=True)
+            return times, source
+        except (DataFailure, TypeError, ValueError, AttributeError) as exc:
+            errors.append(f'{source}: {exc}')
+    year = int(str(gid)[:4])
+    season = f'{year}{year + 1}'
+    url = f'https://www.nhl.com/scores/htmlreports/{season}/ES{gid % 1000000:06d}.HTM'
+    try:
+        times = _event_summary_player_time(_retrieve(url, f'ES{gid}.html'), gid, box, home, away)
+    except (DataFailure, TypeError, ValueError, AttributeError) as exc:
+        raise DataFailure(f'All official TOI sources failed {gid}: {"; ".join(errors)}; NHL_EVENT_SUMMARY: {exc}') from exc
+    print(f'WAR TOI FALLBACK | {gid} | NHL_EVENT_SUMMARY | prior={"; ".join(errors)}', flush=True)
+    return times, 'NHL_EVENT_SUMMARY'
 
 
 def _fetch_game(gid: int):
@@ -454,25 +685,7 @@ def _fetch_game(gid: int):
     report = _retrieve(f'https://www.nhl.com/scores/htmlreports/{season}/GS{gid%1000000:06d}.HTM',
                        f'GS{gid}.html')
     gs=parse_gs_html(report)
-    stats=_json('https://api.nhle.com/stats/rest/en/skater/timeonice?'+urllib.parse.urlencode({
-        'isAggregate':'false','isGame':'true','start':0,'limit':-1,
-        'cayenneExp':f'gameId={gid}'}), f'skater_time_{gid}.json')
-    player_time={}
-    for r in stats.get('data') or []:
-        if int(r.get('gameId',gid))!=gid:continue
-        pid=asint(r.get('playerId'))
-        if pid is None:continue
-        pp=clock_seconds(r.get('ppTimeOnIce',r.get('powerPlayTimeOnIce')))
-        pk=clock_seconds(r.get('shTimeOnIce',r.get('shortHandedTimeOnIce')))
-        require(pp is not None and pk is not None,
-                f'Missing official PP/PK seconds {gid} player {pid}')
-        team=r.get('teamAbbrev') or r.get('teamAbbreviation') or r.get('teamAbbrevs')
-        if isinstance(team,dict):team=team.get('default')
-        if isinstance(team,list):team=team[0] if len(team)==1 else None
-        team=str(team or '').strip().upper()
-        if team:require(team in (home,away),f'Wrong official TOI team: {gid}/{pid}/{team}')
-        player_time[pid]={'pp':pp,'pk':pk,'team':team}
-    require(len(player_time)>=30,f'NHL official player PP/PK time incomplete: {gid}: {len(player_time)}')
+    player_time,player_time_source=_fetch_player_time(gid,home,away,box)
     roles={}; goalie_ids=set(); roster_teams={}
     for side,team in (('homeTeam',home),('awayTeam',away)):
         b=((box.get('playerByGameStats') or {}).get(side) or {})
@@ -491,6 +704,7 @@ def _fetch_game(gid: int):
         lambda url,name: _retrieve(url,f'{gid}_{name}'))
     return {'gid':gid,'home':home,'away':away,'gs':gs,'player_time':player_time,
             'roles':roles,'goalies':goalie_ids,'roster_teams':roster_teams,
+            'player_time_source':player_time_source,
             'shifts':shift_intervals,'shift_source':shift_source,
             'plays':official_plays(pbp),'pbp':pbp}
 

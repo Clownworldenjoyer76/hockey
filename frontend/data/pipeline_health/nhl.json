@@ -2,23 +2,29 @@
   "counts": {
     "game_rows": 8,
     "graded_bets": 0,
-    "merged_games": 0,
+    "merged_games": 8,
     "prediction_games": 8,
     "scheduled_games": 8,
-    "selected_bets": 0,
+    "selected_bets": 5,
     "sportsbook_games": 8
   },
-  "fatal_errors": [
-    "NHL workflow status is FAILURE"
-  ],
+  "fatal_errors": [],
   "game_date_new_york": "2026_12_18",
-  "generated_at_utc": "2026-12-18T12:00:39.687824+00:00",
+  "generated_at_utc": "2026-12-18T15:42:30.136331+00:00",
   "paths": {
     "games": [
       "docs\\win\\hockey\\nhl\\00_intake\\games\\2026_12_18_nhl_games.csv"
     ],
     "graded": [],
-    "merged": [],
+    "merged": [
+      "docs\\win\\hockey\\nhl\\01_merge\\01_merguiced\\2026_12_18_NHL_moneyline.csv",
+      "docs\\win\\hockey\\nhl\\01_merge\\01_merguiced\\2026_12_18_NHL_puck_line.csv",
+      "docs\\win\\hockey\\nhl\\01_merge\\01_merguiced\\2026_12_18_NHL_total.csv",
+      "docs\\win\\hockey\\nhl\\01_merge\\2026_12_18_NHL_merged.csv",
+      "docs\\win\\hockey\\nhl\\01_merge\\audit\\2026_12_18_NHL_merge_audit.csv",
+      "docs\\win\\hockey\\nhl\\01_merge\\audit\\2026_12_18_NHL_rejected_predictions.csv",
+      "docs\\win\\hockey\\nhl\\01_merge\\audit\\2026_12_18_NHL_rejected_sportsbook.csv"
+    ],
     "predictions": [
       "docs\\win\\hockey\\nhl\\00_intake\\predictions\\hockey_2026_12_18.csv",
       "docs\\win\\hockey\\nhl\\00_intake\\predictions\\scraper\\2026_12_18_nhl_predictions.csv"
@@ -26,7 +32,9 @@
     "schedule": [
       "docs\\win\\hockey\\nhl\\00_intake\\nhl_schedule\\NHL_2026_12_18.csv"
     ],
-    "selected": [],
+    "selected": [
+      "docs\\win\\hockey\\nhl\\04_select\\2026_12_18_NHL.csv"
+    ],
     "sportsbook": [
       "docs\\win\\hockey\\nhl\\00_intake\\sportsbook\\NHL_2026_12_18.csv"
     ]
@@ -45,7 +53,7 @@
       "exists": true,
       "name": "Transform Final Scores",
       "path": "docs\\win\\hockey\\nhl\\errors\\05_final_scores\\transform_final_scores.txt",
-      "status": "2026-12-17T15:02:34.198103+00:00 | WROTE OFFICIAL NHL GAME STATUS: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/05_final_scores/intermediate/nhl_game_status.csv | rows=806"
+      "status": "2026-12-18T15:42:16.134377+00:00 | WROTE OFFICIAL NHL GAME STATUS: G:\\hockey\\docs\\win\\hockey\\nhl\\05_final_scores\\intermediate\\nhl_game_status.csv | rows=814"
     },
     {
       "exists": true,
@@ -85,39 +93,61 @@
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
-      "exists": false,
-      "matched_files": [],
+      "exists": true,
+      "matched_files": [
+        "docs\\win\\hockey\\nhl\\01_merge\\01_merguiced\\2026_12_18_NHL_moneyline.csv",
+        "docs\\win\\hockey\\nhl\\01_merge\\01_merguiced\\2026_12_18_NHL_puck_line.csv",
+        "docs\\win\\hockey\\nhl\\01_merge\\01_merguiced\\2026_12_18_NHL_total.csv",
+        "docs\\win\\hockey\\nhl\\01_merge\\2026_12_18_NHL_merged.csv",
+        "docs\\win\\hockey\\nhl\\01_merge\\audit\\2026_12_18_NHL_merge_audit.csv",
+        "docs\\win\\hockey\\nhl\\01_merge\\audit\\2026_12_18_NHL_rejected_predictions.csv",
+        "docs\\win\\hockey\\nhl\\01_merge\\audit\\2026_12_18_NHL_rejected_sportsbook.csv"
+      ],
       "name": "Merge",
       "path": "docs\\win\\hockey\\nhl\\01_merge\\**\\*2026_12_18*.csv",
-      "status": "STATUS: NO OUTPUT"
+      "status": "STATUS: OUTPUT PRESENT"
     },
     {
-      "exists": false,
-      "matched_files": [],
+      "exists": true,
+      "matched_files": [
+        "docs\\win\\hockey\\nhl\\02_juice\\2026_12_18_NHL_moneyline.csv",
+        "docs\\win\\hockey\\nhl\\02_juice\\2026_12_18_NHL_puck_line.csv",
+        "docs\\win\\hockey\\nhl\\02_juice\\2026_12_18_NHL_total.csv"
+      ],
       "name": "Juice",
       "path": "docs\\win\\hockey\\nhl\\02_juice\\**\\*2026_12_18*.csv",
-      "status": "STATUS: NO OUTPUT"
+      "status": "STATUS: OUTPUT PRESENT"
     },
     {
-      "exists": false,
-      "matched_files": [],
+      "exists": true,
+      "matched_files": [
+        "docs\\win\\hockey\\nhl\\03_edges\\ev_kelly\\2026_12_18_NHL_moneyline.csv",
+        "docs\\win\\hockey\\nhl\\03_edges\\ev_kelly\\2026_12_18_NHL_puck_line.csv",
+        "docs\\win\\hockey\\nhl\\03_edges\\ev_kelly\\2026_12_18_NHL_total.csv"
+      ],
       "name": "EV Kelly",
       "path": "docs\\win\\hockey\\nhl\\03_edges\\ev_kelly\\**\\*2026_12_18*.csv",
-      "status": "STATUS: NO OUTPUT"
+      "status": "STATUS: OUTPUT PRESENT"
     },
     {
-      "exists": false,
-      "matched_files": [],
+      "exists": true,
+      "matched_files": [
+        "docs\\win\\hockey\\nhl\\03_edges\\secondary_signals\\2026_12_18_NHL_moneyline.csv",
+        "docs\\win\\hockey\\nhl\\03_edges\\secondary_signals\\2026_12_18_NHL_puck_line.csv",
+        "docs\\win\\hockey\\nhl\\03_edges\\secondary_signals\\2026_12_18_NHL_total.csv"
+      ],
       "name": "Secondary Signals",
       "path": "docs\\win\\hockey\\nhl\\03_edges\\secondary_signals\\**\\*2026_12_18*.csv",
-      "status": "STATUS: NO OUTPUT"
+      "status": "STATUS: OUTPUT PRESENT"
     },
     {
-      "exists": false,
-      "matched_files": [],
+      "exists": true,
+      "matched_files": [
+        "docs\\win\\hockey\\nhl\\04_select\\2026_12_18_NHL.csv"
+      ],
       "name": "Select",
       "path": "docs\\win\\hockey\\nhl\\04_select\\*2026_12_18*.csv",
-      "status": "STATUS: NO OUTPUT"
+      "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": false,
@@ -134,7 +164,7 @@
       "status": "STATUS: NO OUTPUT"
     }
   ],
-  "status": "failed",
+  "status": "healthy",
   "warnings": [],
   "workflow": {
     "name": "NHL Pipeline",
@@ -142,6 +172,6 @@
     "run_attempt": "",
     "run_id": "",
     "sha": "",
-    "status": "failure"
+    "status": "success"
   }
 }

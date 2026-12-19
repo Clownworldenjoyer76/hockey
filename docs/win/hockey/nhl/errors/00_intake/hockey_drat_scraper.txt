@@ -1,34 +1,21 @@
-=== hockey_drat_scraper RUN 2026-12-19T03:03:47.238411-05:00 ===
-2026-12-19T03:03:47.238411-05:00 | Official NHL schedule gate loaded: date=2026_12_19 regular_or_playoff_games=9
-2026-12-19T03:03:47.238411-05:00 | D-Ratings date_time is interpreted as UTC and converted to ET.
-2026-12-19T03:04:25.252300-05:00 | FATAL ERROR: Page.wait_for_selector: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator("table") to be visible
-
-Traceback (most recent call last):
-  File "G:\hockey\docs\win\hockey\nhl\scripts\00_intake\hockey_drat_scraper.py", line 491, in main
-    raw = scrape_page(page, URLS["nhl"])
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "G:\hockey\docs\win\hockey\nhl\scripts\00_intake\hockey_drat_scraper.py", line 442, in scrape_page
-    page.wait_for_selector("table")
-  File "G:\hockey\installs\python311\Lib\site-packages\playwright\sync_api\_generated.py", line 9033, in wait_for_selector
-    self._sync(
-  File "G:\hockey\installs\python311\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
-    return task.result()
-           ^^^^^^^^^^^^^
-  File "G:\hockey\installs\python311\Lib\site-packages\playwright\_impl\_page.py", line 427, in wait_for_selector
-    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "G:\hockey\installs\python311\Lib\site-packages\playwright\_impl\_frame.py", line 394, in wait_for_selector
-    await self._channel.send(
-  File "G:\hockey\installs\python311\Lib\site-packages\playwright\_impl\_connection.py", line 76, in send
-    return await self._connection.wrap_api_call(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "G:\hockey\installs\python311\Lib\site-packages\playwright\_impl\_connection.py", line 632, in wrap_api_call
-    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator("table") to be visible
-
-
-2026-12-19T03:04:25.283184-05:00 | STATUS: FAILED
+=== hockey_drat_scraper RUN 2026-12-19T09:16:10.757267-05:00 ===
+2026-12-19T09:16:10.757267-05:00 | Official NHL schedule gate loaded: date=2026_12_19 regular_or_playoff_games=9
+2026-12-19T09:16:10.757267-05:00 | D-Ratings date_time is interpreted as UTC and converted to ET.
+2026-12-19T09:16:22.232751-05:00 | Column count distribution: {11: 41, 8: 16, 6: 3}
+2026-12-19T09:16:22.236097-05:00 | Ignored D-Ratings games outside intake date | date=2026_12_19 ignored_games=16
+2026-12-19T09:16:22.236470-05:00 | INTAKE GATE PASSED | date=2026_12_19 expected_games=9 dratings_games=9 upcoming_predictions=9
+2026-12-19T09:16:22.236806-05:00 | Upcoming games after intake gates: 9
+2026-12-19T09:16:22.236806-05:00 | Completed games retained in raw JSON only: 16
+2026-12-19T09:16:22.244728-05:00 | WROTE validated upcoming scraper copy -> docs\win\hockey\nhl\00_intake\predictions\scraper\2026_12_19_nhl_predictions.csv (9 rows)
+2026-12-19T09:16:22.412938-05:00 | --- SUMMARY ---
+2026-12-19T09:16:22.412938-05:00 | Raw rows scraped: 60
+2026-12-19T09:16:22.412938-05:00 | Games parsed: 25
+2026-12-19T09:16:22.412938-05:00 | Parse errors: 0
+2026-12-19T09:16:22.412938-05:00 | Expected regular-season/playoff NHL games: 9
+2026-12-19T09:16:22.412938-05:00 | Validated upcoming predictions: 9
+2026-12-19T09:16:22.412938-05:00 | Completed retained in raw JSON only: 16
+2026-12-19T09:16:22.412938-05:00 | Files written: 3
+2026-12-19T09:16:22.412938-05:00 |   FILE: docs\win\hockey\nhl\00_intake\drat_raw\rows\2026_12_19_nhl_raw_rows.json (60 rows)
+2026-12-19T09:16:22.412938-05:00 |   FILE: docs\win\hockey\nhl\00_intake\drat_raw\2026_12_19_nhl_raw.json (25 rows)
+2026-12-19T09:16:22.412938-05:00 |   FILE: docs\win\hockey\nhl\00_intake\predictions\scraper\2026_12_19_nhl_predictions.csv (9 rows)
+2026-12-19T09:16:22.412938-05:00 | STATUS: SUCCESS

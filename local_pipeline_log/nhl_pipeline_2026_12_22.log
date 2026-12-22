@@ -1,0 +1,1025 @@
+﻿RUN DATE 2026_12_22
+[2026-12-22T03:04:02] START pip check 3.11
+No broken requirements found.
+[2026-12-22T03:04:07] OK pip check 3.11
+[2026-12-22T03:04:07] START tests\validate_pipeline.py
+PASS | Required directories present: 18
+PASS | Required files present: 9
+PASS | Workflow Python references resolve: 33
+PASS | team_map_nhl.csv schema and official NHL mappings
+PASS | sportsdataverse version matches requirements.txt: 0.0.75
+NHL Stage 02 calibration validation complete: 0 errors, 64 warning(s).
+PASS | Configuration/schema validator passed: docs/win/hockey/nhl/scripts/02_juice/validate_juice_config.py
+NHL markets config validation complete: 0 errors.
+PASS | Configuration/schema validator passed: docs/win/hockey/nhl/scripts/04_select/validate_markets_config.py
+NHL pre-run pipeline validation PASSED.
+[2026-12-22T03:04:17] OK tests\validate_pipeline.py
+[2026-12-22T03:04:17] START pip check 3.12
+No broken requirements found.
+[2026-12-22T03:04:25] OK pip check 3.12
+START pytest (3.12)
+OK pytest (3.12)
+[2026-12-22T03:05:12] START compile 00_intake\pull_sdv.py
+[2026-12-22T03:05:13] OK compile 00_intake\pull_sdv.py
+[2026-12-22T03:05:13] START compile 00_intake\pull_nhl_player_strength.py
+[2026-12-22T03:05:13] OK compile 00_intake\pull_nhl_player_strength.py
+[2026-12-22T03:05:13] START compile 00_intake\nhl_odds_pull.py
+[2026-12-22T03:05:13] OK compile 00_intake\nhl_odds_pull.py
+[2026-12-22T03:05:13] START compile 00_intake\transform_hockey_odds.py
+[2026-12-22T03:05:13] OK compile 00_intake\transform_hockey_odds.py
+[2026-12-22T03:05:13] START compile 00_intake\transform_hockey.py
+[2026-12-22T03:05:13] OK compile 00_intake\transform_hockey.py
+[2026-12-22T03:05:13] START compile 00_intake\pull_nhl_schedule.py
+[2026-12-22T03:05:13] OK compile 00_intake\pull_nhl_schedule.py
+[2026-12-22T03:05:13] START compile 00_intake\reconcile_game_ids.py
+[2026-12-22T03:05:13] OK compile 00_intake\reconcile_game_ids.py
+[2026-12-22T03:05:13] START compile 00_intake\build_games.py
+[2026-12-22T03:05:13] OK compile 00_intake\build_games.py
+[2026-12-22T03:05:13] START compile 00_intake\pull_nhl_starting_goalies.py
+[2026-12-22T03:05:13] OK compile 00_intake\pull_nhl_starting_goalies.py
+[2026-12-22T03:05:13] START compile tests\test_game_id_reconciliation.py
+[2026-12-22T03:05:14] OK compile tests\test_game_id_reconciliation.py
+[2026-12-22T03:05:14] START compile 03_edges\build_secondary_model_signals.py
+[2026-12-22T03:05:14] OK compile 03_edges\build_secondary_model_signals.py
+[2026-12-22T03:05:14] START compile 04_select\hockey_select_bets.py
+[2026-12-22T03:05:14] OK compile 04_select\hockey_select_bets.py
+[2026-12-22T03:05:14] START compile 04_select\validate_markets_config.py
+[2026-12-22T03:05:14] OK compile 04_select\validate_markets_config.py
+[2026-12-22T03:05:14] START compile 05_final_scores\01_nhl_results_grade.py
+[2026-12-22T03:05:14] OK compile 05_final_scores\01_nhl_results_grade.py
+[2026-12-22T03:05:14] START tests\test_game_id_reconciliation.py
+NHL odds transform complete.
+
+Done.
+NHL official schedule pull complete.
+NHL game ID reconciliation complete.
+NHL build_games.py summary
+Started: 2026-12-22 03:05:18
+Input directory: docs\win\hockey\nhl\00_intake\reconciled
+Output directory: docs\win\hockey\nhl\00_intake\games
+Log path: docs\win\hockey\nhl\errors\00_intake\build_games.txt
+Canonical game_id source: official NHL schedule via reconcile_game_ids.py
+Historical games files are retained independently of the currently available reconciled/sportsbook input files.
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2025_10_08.csv
+Date: 2025_10_08
+Rows written: 1
+Output file: docs\win\hockey\nhl\00_intake\games\2025_10_08_nhl_games.csv
+
+Completed successfully.
+Reconciled files processed: 1
+Games files written: 1
+Total official NHL game rows written: 1
+Historical games files deleted: 0
+Finished: 2026-12-22 03:05:18
+NHL odds transform complete.
+
+Done.
+NHL official schedule pull complete.
+NHL game ID reconciliation complete.
+NHL build_games.py summary
+Started: 2026-12-22 03:05:20
+Input directory: docs\win\hockey\nhl\00_intake\reconciled
+Output directory: docs\win\hockey\nhl\00_intake\games
+Log path: docs\win\hockey\nhl\errors\00_intake\build_games.txt
+Canonical game_id source: official NHL schedule via reconcile_game_ids.py
+Historical games files are retained independently of the currently available reconciled/sportsbook input files.
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_09_29.csv
+Date: 2026_09_29
+Rows written: 1
+Output file: docs\win\hockey\nhl\00_intake\games\2026_09_29_nhl_games.csv
+
+Completed successfully.
+Reconciled files processed: 1
+Games files written: 1
+Total official NHL game rows written: 1
+Historical games files deleted: 0
+Finished: 2026-12-22 03:05:20
+Fixture test dates: 2025_10_08, 2026_09_29
+Fixture test date: 2025_10_08
+Fixture date passed: 2025_10_08
+official_game_id=2025020004
+sportsbook_event_id=fixture_sb_20251008_001
+output_dir=G:\hockey\docs\win\hockey\nhl\test_output\game_id_reconciliation\2025_10_08
+Fixture test date: 2026_09_29
+Fixture date passed: 2026_09_29
+official_game_id=2026020002
+sportsbook_event_id=fixture_sb_20260929_001
+output_dir=G:\hockey\docs\win\hockey\nhl\test_output\game_id_reconciliation\2026_09_29
+NHL GAME ID RECONCILIATION TEST PASSED
+fixture_dates_tested=2
+[2026-12-22T03:05:20] OK tests\test_game_id_reconciliation.py
+[2026-12-22T03:05:20] START 00_intake\pull_nhl_schedule.py
+NHL official schedule pull complete.
+[2026-12-22T03:05:21] OK 00_intake\pull_nhl_schedule.py
+eligible_game_rows=11
+[2026-12-22T03:05:21] START 00_intake\hockey_drat_scraper.py
+
+Done.
+[2026-12-22T03:05:36] OK 00_intake\hockey_drat_scraper.py
+[2026-12-22T03:05:36] START 00_intake\transform_hockey.py
+
+Done.
+[2026-12-22T03:05:39] OK 00_intake\transform_hockey.py
+[2026-12-22T03:05:39] START 00_intake\pred_name_normalization.py
+NHL prediction name normalization complete.
+[2026-12-22T03:05:39] OK 00_intake\pred_name_normalization.py
+[2026-12-22T03:05:39] START 00_intake\nhl_odds_pull.py
+ESPN NHL events=11 provider_rows=11 warnings=0
+WROTE LATEST docs\win\hockey\nhl\odds\2026_12_22.json
+WROTE SNAPSHOT docs\win\hockey\nhl\odds\snapshots\2026_12_22\2026_12_22_03_06_02_245738_ET.json
+[2026-12-22T03:06:04] OK 00_intake\nhl_odds_pull.py
+[2026-12-22T03:06:04] START 00_intake\transform_hockey_odds.py
+NHL odds transform complete.
+[2026-12-22T03:06:10] OK 00_intake\transform_hockey_odds.py
+[2026-12-22T03:06:10] START 00_intake\odds_name_normalization.py
+NHL odds name normalization complete.
+[2026-12-22T03:06:10] OK 00_intake\odds_name_normalization.py
+[2026-12-22T03:06:10] START 00_intake\reconcile_game_ids.py
+NHL game ID reconciliation complete.
+[2026-12-22T03:06:13] OK 00_intake\reconcile_game_ids.py
+[2026-12-22T03:06:13] START 00_intake\build_games.py
+NHL build_games.py summary
+Started: 2026-12-22 03:06:13
+Input directory: docs\win\hockey\nhl\00_intake\reconciled
+Output directory: docs\win\hockey\nhl\00_intake\games
+Log path: docs\win\hockey\nhl\errors\00_intake\build_games.txt
+Canonical game_id source: official NHL schedule via reconcile_game_ids.py
+Historical games files are retained independently of the currently available reconciled/sportsbook input files.
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_09_29.csv
+Date: 2026_09_29
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_09_29_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_09_30.csv
+Date: 2026_09_30
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_09_30_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_01.csv
+Date: 2026_10_01
+Rows written: 8
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_01_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_02.csv
+Date: 2026_10_02
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_02_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_03.csv
+Date: 2026_10_03
+Rows written: 13
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_03_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_04.csv
+Date: 2026_10_04
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_04_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_05.csv
+Date: 2026_10_05
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_05_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_06.csv
+Date: 2026_10_06
+Rows written: 9
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_06_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_07.csv
+Date: 2026_10_07
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_07_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_08.csv
+Date: 2026_10_08
+Rows written: 10
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_08_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_09.csv
+Date: 2026_10_09
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_09_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_10.csv
+Date: 2026_10_10
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_10_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_11.csv
+Date: 2026_10_11
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_11_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_12.csv
+Date: 2026_10_12
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_12_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_13.csv
+Date: 2026_10_13
+Rows written: 16
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_13_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_14.csv
+Date: 2026_10_14
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_14_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_15.csv
+Date: 2026_10_15
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_15_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_16.csv
+Date: 2026_10_16
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_16_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_17.csv
+Date: 2026_10_17
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_17_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_18.csv
+Date: 2026_10_18
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_18_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_19.csv
+Date: 2026_10_19
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_19_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_20.csv
+Date: 2026_10_20
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_20_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_21.csv
+Date: 2026_10_21
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_21_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_22.csv
+Date: 2026_10_22
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_22_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_23.csv
+Date: 2026_10_23
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_23_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_24.csv
+Date: 2026_10_24
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_24_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_25.csv
+Date: 2026_10_25
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_25_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_26.csv
+Date: 2026_10_26
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_26_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_27.csv
+Date: 2026_10_27
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_27_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_28.csv
+Date: 2026_10_28
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_28_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_29.csv
+Date: 2026_10_29
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_29_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_30.csv
+Date: 2026_10_30
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_30_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_10_31.csv
+Date: 2026_10_31
+Rows written: 10
+Output file: docs\win\hockey\nhl\00_intake\games\2026_10_31_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_01.csv
+Date: 2026_11_01
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_01_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_02.csv
+Date: 2026_11_02
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_02_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_03.csv
+Date: 2026_11_03
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_03_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_04.csv
+Date: 2026_11_04
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_04_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_05.csv
+Date: 2026_11_05
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_05_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_06.csv
+Date: 2026_11_06
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_06_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_07.csv
+Date: 2026_11_07
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_07_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_08.csv
+Date: 2026_11_08
+Rows written: 6
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_08_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_09.csv
+Date: 2026_11_09
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_09_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_10.csv
+Date: 2026_11_10
+Rows written: 7
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_10_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_11.csv
+Date: 2026_11_11
+Rows written: 6
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_11_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_12.csv
+Date: 2026_11_12
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_12_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_13.csv
+Date: 2026_11_13
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_13_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_14.csv
+Date: 2026_11_14
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_14_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_15.csv
+Date: 2026_11_15
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_15_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_16.csv
+Date: 2026_11_16
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_16_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_17.csv
+Date: 2026_11_17
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_17_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_18.csv
+Date: 2026_11_18
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_18_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_19.csv
+Date: 2026_11_19
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_19_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_21.csv
+Date: 2026_11_21
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_21_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_22.csv
+Date: 2026_11_22
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_22_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_23.csv
+Date: 2026_11_23
+Rows written: 7
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_23_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_24.csv
+Date: 2026_11_24
+Rows written: 1
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_24_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_25.csv
+Date: 2026_11_25
+Rows written: 14
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_25_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_27.csv
+Date: 2026_11_27
+Rows written: 15
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_27_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_28.csv
+Date: 2026_11_28
+Rows written: 13
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_28_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_29.csv
+Date: 2026_11_29
+Rows written: 2
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_29_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_11_30.csv
+Date: 2026_11_30
+Rows written: 6
+Output file: docs\win\hockey\nhl\00_intake\games\2026_11_30_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_01.csv
+Date: 2026_12_01
+Rows written: 9
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_01_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_02.csv
+Date: 2026_12_02
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_02_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_03.csv
+Date: 2026_12_03
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_03_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_04.csv
+Date: 2026_12_04
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_04_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_05.csv
+Date: 2026_12_05
+Rows written: 12
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_05_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_06.csv
+Date: 2026_12_06
+Rows written: 6
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_06_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_07.csv
+Date: 2026_12_07
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_07_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_08.csv
+Date: 2026_12_08
+Rows written: 10
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_08_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_09.csv
+Date: 2026_12_09
+Rows written: 3
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_09_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_13.csv
+Date: 2026_12_13
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_13_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_14.csv
+Date: 2026_12_14
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_14_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_15.csv
+Date: 2026_12_15
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_15_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_16.csv
+Date: 2026_12_16
+Rows written: 4
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_16_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_17.csv
+Date: 2026_12_17
+Rows written: 8
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_17_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_18.csv
+Date: 2026_12_18
+Rows written: 8
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_18_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_19.csv
+Date: 2026_12_19
+Rows written: 9
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_19_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_20.csv
+Date: 2026_12_20
+Rows written: 9
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_20_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_21.csv
+Date: 2026_12_21
+Rows written: 5
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_21_nhl_games.csv
+
+Processing reconciled file: docs\win\hockey\nhl\00_intake\reconciled\NHL_2026_12_22.csv
+Date: 2026_12_22
+Rows written: 11
+Output file: docs\win\hockey\nhl\00_intake\games\2026_12_22_nhl_games.csv
+
+Completed successfully.
+Reconciled files processed: 80
+Games files written: 80
+Total official NHL game rows written: 572
+Historical games files deleted: 0
+Finished: 2026-12-22 03:06:13
+[2026-12-22T03:06:14] OK 00_intake\build_games.py
+[2026-12-22T03:06:14] START 00_intake\pull_nhl_player_strength.py
+PLAYER-STRENGTH START | day=2026-12-22 | pipeline_season=2026 | SDV_end_season=2027
+SDV LOAD | pbp | loader_year=2027
+SDV LOAD | shifts | loader_year=2027
+PLAYER-STRENGTH FILTER | PBP=461691->461691 | shifts=271793->271793 | before=2026-12-22
+PLAYER-STRENGTH IDS | PBP=589 | shifts=584 | shared=584 | PBP_null_rows=199202 | shift_null_rows=0
+PLAYER-STRENGTH CALCULATE | prior_pbp=258604 prior_shifts=271793
+WAR SHIFT TEAM FIELD | event_team
+WAR GAME-TEAM COVERAGE PASS | pairs=1168 | shift_pairs=1168
+WAR OFFICIAL REBUILD | games=584 teams=32
+WAR OFFICIAL RECORDS | 40/584
+WAR OFFICIAL RECORDS | 80/584
+WAR OFFICIAL RECORDS | 120/584
+WAR OFFICIAL RECORDS | 160/584
+WAR OFFICIAL RECORDS | 200/584
+WAR OFFICIAL RECORDS | 240/584
+WAR OFFICIAL RECORDS | 280/584
+WAR OFFICIAL RECORDS | 320/584
+WAR OFFICIAL RECORDS | 360/584
+WAR OFFICIAL RECORDS | 400/584
+WAR OFFICIAL RECORDS | 440/584
+WAR OFFICIAL RECORDS | 480/584
+WAR OFFICIAL RECORDS | 520/584
+WAR TOI FALLBACK | 2026020547 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020547; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020547; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020548 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020548; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020548; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020550 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020550; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020550; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020549 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020549; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020549; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020551 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020551; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020551; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020552 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020552; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020552; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020553 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020553; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020553; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020554 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020554; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020554; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020555 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020555; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020555; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020557 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020557; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020557; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020556 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020556; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020556; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020558 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020558; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020558; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020560 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020560; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020560; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020559 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020559; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020559; HTTP Error 400: Bad Request
+WAR OFFICIAL RECORDS | 560/584
+WAR TOI FALLBACK | 2026020561 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020561; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020561; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020562 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020562; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020562; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020564 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020564; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020564; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020563 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020563; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020563; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020565 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020565; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020565; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020566 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020566; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020566; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020567 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020567; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020567; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020569 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020569; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020569; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020568 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020568; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020568; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020570 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020570; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020570; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020571 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020571; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020571; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020573 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020573; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020573; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020572 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020572; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020572; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020574 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020574; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020574; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020575 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020575; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020575; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020576 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020576; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020576; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020577 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020577; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020577; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020578 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020578; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020578; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020579 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020579; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020579; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020580 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020580; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020580; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020581 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020581; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020581; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020582 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020582; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020582; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020583 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020583; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020583; HTTP Error 400: Bad Request
+WAR TOI FALLBACK | 2026020584 | NHL_EVENT_SUMMARY | prior=NHL_REST_TIMEONICE: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=gameId%3D2026020584; HTTP Error 400: Bad Request; NHL_REST_TIMEONICE_LIMIT100: Official NHL record unavailable: https://api.nhle.com/stats/rest/en/skater/timeonice?isAggregate=false&isGame=true&start=0&limit=100&cayenneExp=gameId%3D2026020584; HTTP Error 400: Bad Request
+VERIFY EV 100 / 584
+VERIFY EV 200 / 584
+VERIFY EV 300 / 584
+VERIFY EV 400 / 584
+VERIFY EV 500 / 584
+WAR VERIFIED 5v5 SOURCE | {'source_modal_5v5_intervals': 97083, 'admitted_verified_5v5_intervals': 59986, 'excluded_source_wrong_skater_count': 951, 'excluded_source_mixed_strength': 920, 'excluded_official_pbp_non5v5_situation': 13, 'excluded_official_shift_personnel_disagreement': 28, 'excluded_missing_official_pbp_situation': 35185} | scores={'source_5v5_xg': 2719.8710230248544, 'admitted_scored_xg': 2464.000864142741, 'excluded_scored_xg': 255.87015888211317}
+WAR VERIFIED TEAM RAPM | clubs=32 verified_skater_seconds=11725210
+WAR VERIFIED | games=584 clubs=32 skaters=832 player_games=21023 verified_PP_shots=6887 EV_design_rows=119972 ridge_residual=6.3e-16
+WAR TEAM | ANA | WAR=+2.66944799
+WAR TEAM | BOS | WAR=-1.87231045
+WAR TEAM | BUF | WAR=-0.55419557
+WAR TEAM | CAR | WAR=+15.37237534
+WAR TEAM | CBJ | WAR=-2.09578333
+WAR TEAM | CGY | WAR=-3.73933806
+WAR TEAM | CHI | WAR=-3.75043190
+WAR TEAM | COL | WAR=+5.35909912
+WAR TEAM | DAL | WAR=+10.65241201
+WAR TEAM | DET | WAR=+2.69690804
+WAR TEAM | EDM | WAR=+6.71897625
+WAR TEAM | FLA | WAR=+5.74876401
+WAR TEAM | LAK | WAR=+5.32892079
+WAR TEAM | MIN | WAR=+7.22313128
+WAR TEAM | MTL | WAR=+2.84019843
+WAR TEAM | NJD | WAR=+8.78404032
+WAR TEAM | NSH | WAR=+2.39805747
+WAR TEAM | NYI | WAR=-3.10579340
+WAR TEAM | NYR | WAR=+2.78253410
+WAR TEAM | OTT | WAR=+1.71314468
+WAR TEAM | PHI | WAR=+2.74416334
+WAR TEAM | PIT | WAR=-3.15494559
+WAR TEAM | SEA | WAR=-5.04763333
+WAR TEAM | SJS | WAR=-7.48958923
+WAR TEAM | STL | WAR=-1.12060647
+WAR TEAM | TBL | WAR=+4.25614396
+WAR TEAM | TOR | WAR=+0.38636586
+WAR TEAM | UTA | WAR=+7.23717251
+WAR TEAM | VAN | WAR=-12.32367662
+WAR TEAM | VGK | WAR=+6.60258398
+WAR TEAM | WPG | WAR=-2.30998454
+WAR TEAM | WSH | WAR=+2.51393361
+PLAYER-STRENGTH COMPLETE | teams=32 | metrics=192 | seconds=3138.8
+ARCHIVE=G:\hockey\docs\win\hockey\nhl\sdv\lineup-strength\player_strength_snapshots\20261222T085834549420Z_team_player_strength.csv
+LATEST=G:\hockey\docs\win\hockey\nhl\sdv\lineup-strength\latest_team_player_strength.csv
+[2026-12-22T03:58:39] OK 00_intake\pull_nhl_player_strength.py
+[2026-12-22T03:58:39] START 00_intake\pull_nhl_starting_goalies.py
+WARNING: stale SDV goalie roster for NJD: 'Connor Hellebuyck' NHL_current_id=8476945 SDV_snapshot_id=missing; using official NHL roster
+WARNING: stale SDV goalie roster for DET: 'Michal Postava' NHL_current_id=8485545 SDV_snapshot_id=missing; using official NHL roster
+CSV: G:\hockey\docs\win\hockey\nhl\00_intake\lineups\goalies\2026-12-22_goalies.csv
+Games: 11 | Columns: 33 | New: 11 | Updated: 0 | Retained: 0
+[2026-12-22T03:58:46] OK 00_intake\pull_nhl_starting_goalies.py
+[2026-12-22T03:58:46] START 00_intake\pull_sdv.py
+SDV NHL current pull | date=2026-12-22 | season=2026 | categories=['fatigue', 'goalie', 'lineup-strength', 'schedule', 'sdv_predictions', 'team-strength']
+SDV TIMING | stage/schedule | 0.71s | ok
+SDV TIMING | stage/team_strength | 5.88s | ok
+SDV LOAD | pbp | loader_year=2027
+SDV LOAD | shifts | loader_year=2027
+SDV TIMING | stage/season_context | 1.84s | ok
+SDV TIMING | stage/save_season_context | 0.00s | ok
+SDV TIMING | stage/lineup_strength_snapshot_read | 1.25s | ok
+SDV TIMING | stage/goalie_feature_calculation | 44.19s | ok
+SDV FATIGUE VERIFIED | date=2026-12-22 | teams=22 | rows=22
+SDV TIMING | stage/fatigue | 3.13s | ok
+SDV TIMING | stage/sdv_predictions | 0.10s | ok
+SDV NHL pull complete.
+SDV TIMING | total | 57.43s
+SDV TIMING SUMMARY | stage/goalie_feature_calculation | 44.19s | calls=1
+SDV TIMING SUMMARY | request/goalie/game_goalie_features_asof | 44.19s | calls=1
+SDV TIMING SUMMARY | stage/team_strength | 5.88s | calls=1
+SDV TIMING SUMMARY | request/team-strength/nhl_team_ratings | 5.17s | calls=1
+SDV TIMING SUMMARY | stage/fatigue | 3.13s | calls=1
+SDV TIMING SUMMARY | stage/season_context | 1.84s | calls=1
+SDV TIMING SUMMARY | request/season-context/pbp | 1.27s | calls=1
+SDV TIMING SUMMARY | stage/lineup_strength_snapshot_read | 1.25s | calls=1
+SDV TIMING SUMMARY | stage/schedule | 0.71s | calls=1
+SDV TIMING SUMMARY | request/fatigue/BUF_club_schedule_attempt_1 | 0.70s | calls=1
+SDV TIMING SUMMARY | request/fatigue/BOS_club_schedule_attempt_1 | 0.62s | calls=1
+SDV TIMING SUMMARY | request/season-context/shifts | 0.57s | calls=1
+SDV TIMING SUMMARY | request/schedule/nhl_web_schedule | 0.46s | calls=1
+SDV TIMING SUMMARY | request/fatigue/SEA_club_schedule_attempt_1 | 0.46s | calls=1
+SDV TIMING SUMMARY | request/fatigue/STL_club_schedule_attempt_1 | 0.45s | calls=1
+SDV TIMING REPORT | docs\win\hockey\nhl\errors\00_intake\pull_sdv_timing.json
+[2026-12-22T04:00:06] OK 00_intake\pull_sdv.py
+[2026-12-22T04:00:06] START 01_merge\restore_nhl_sdv_history.py
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\fatigue\2026_08_20T183742_ET_fatigue.csv
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\fatigue\2026_08_21T094543_ET_fatigue.csv
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\fatigue\2026_08_24T102212_ET_fatigue.csv
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\fatigue\2026_08_31T053627_ET_fatigue.csv
+SDV snapshot selection fatigue 2026_10_05: 2026_10_05T043742_ET_fatigue.csv (8 rows, 3 candidates)
+SDV snapshot selection fatigue 2026_10_06: 2026_10_06T100030_ET_fatigue.csv (18 rows, 4 candidates)
+SDV snapshot selection fatigue 2026_10_23: 2026_10_23T043707_ET_fatigue.csv (4 rows, 3 candidates)
+SDV snapshot selection fatigue 2026_10_24: 2026_10_24T043553_ET_fatigue.csv (24 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_10_26: 2026_10_26T044815_ET_fatigue.csv (6 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_10_30: 2026_10_30T043937_ET_fatigue.csv (6 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_02: 2026_11_02T044418_ET_fatigue.csv (8 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_04: 2026_11_04T030331_ET_fatigue.csv (8 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_05: 2026_11_05T030341_ET_fatigue.csv (22 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_07: 2026_11_07T084557_ET_fatigue.csv (24 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_08: 2026_11_08T063714_ET_fatigue.csv (12 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_10: 2026_11_10T063234_ET_fatigue.csv (14 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_11: 2026_11_11T115549_ET_fatigue.csv (12 rows, 3 candidates)
+SDV snapshot selection fatigue 2026_11_12: 2026_11_12T030357_ET_fatigue.csv (22 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_16: 2026_11_16T151708_ET_fatigue.csv (4 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_17: 2026_11_17T030316_ET_fatigue.csv (22 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_18: 2026_11_18T030539_ET_fatigue.csv (6 rows, 3 candidates)
+SDV snapshot selection fatigue 2026_11_21: 2026_11_21T062345_ET_fatigue.csv (28 rows, 4 candidates)
+SDV snapshot selection fatigue 2026_11_22: 2026_11_22T030333_ET_fatigue.csv (10 rows, 4 candidates)
+SDV snapshot selection fatigue 2026_11_23: 2026_11_23T030338_ET_fatigue.csv (14 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_24: 2026_11_24T061020_ET_fatigue.csv (2 rows, 4 candidates)
+SDV snapshot selection fatigue 2026_11_25: 2026_11_25T040126_ET_fatigue.csv (28 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_27: 2026_11_27T110105_ET_fatigue.csv (30 rows, 3 candidates)
+SDV snapshot selection fatigue 2026_11_28: 2026_11_28T043242_ET_fatigue.csv (26 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_11_29: 2026_11_29T033349_ET_fatigue.csv (4 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_12_03: 2026_12_03T033850_ET_fatigue.csv (24 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_12_04: 2026_12_04T050345_ET_fatigue.csv (8 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_12_13: 2026_12_13T080036_ET_fatigue.csv (8 rows, 4 candidates)
+SDV snapshot selection fatigue 2026_12_14: 2026_12_14T042522_ET_fatigue.csv (10 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_12_15: 2026_12_15T080201_ET_fatigue.csv (22 rows, 2 candidates)
+SDV snapshot selection fatigue 2026_12_16: 2026_12_16T035905_ET_fatigue.csv (8 rows, 3 candidates)
+SDV history fatigue: 1110 historical rows => docs\win\hockey\nhl\sdv\fatigue\season_2026_fatigue.csv
+SDV history fatigue: 78 dates, 31 dates with multiple snapshots, latest dates excluded: ['2026_12_22']
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\team-strength\2026_08_31T053627_ET_team_ratings_asof.csv
+SDV snapshot selection team-strength 2026_10_05: 2026_10_05T043742_ET_team_ratings_asof.csv (8 rows, 3 candidates)
+SDV snapshot selection team-strength 2026_10_06: 2026_10_06T043716_ET_team_ratings_asof.csv (18 rows, 4 candidates)
+SDV snapshot selection team-strength 2026_10_23: 2026_10_23T043707_ET_team_ratings_asof.csv (4 rows, 3 candidates)
+SDV snapshot selection team-strength 2026_10_24: 2026_10_24T043553_ET_team_ratings_asof.csv (24 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_10_26: 2026_10_26T044815_ET_team_ratings_asof.csv (6 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_10_30: 2026_10_30T043937_ET_team_ratings_asof.csv (6 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_02: 2026_11_02T044418_ET_team_ratings_asof.csv (8 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_04: 2026_11_04T030331_ET_team_ratings_asof.csv (8 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_05: 2026_11_05T030341_ET_team_ratings_asof.csv (22 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_07: 2026_11_07T084557_ET_team_ratings_asof.csv (24 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_08: 2026_11_08T063714_ET_team_ratings_asof.csv (12 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_10: 2026_11_10T063234_ET_team_ratings_asof.csv (14 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_11: 2026_11_11T115549_ET_team_ratings_asof.csv (12 rows, 3 candidates)
+SDV snapshot selection team-strength 2026_11_12: 2026_11_12T030357_ET_team_ratings_asof.csv (22 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_16: 2026_11_16T151708_ET_team_ratings_asof.csv (4 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_17: 2026_11_17T030316_ET_team_ratings_asof.csv (22 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_18: 2026_11_18T030539_ET_team_ratings_asof.csv (6 rows, 3 candidates)
+SDV snapshot selection team-strength 2026_11_21: 2026_11_21T062345_ET_team_ratings_asof.csv (28 rows, 4 candidates)
+SDV snapshot selection team-strength 2026_11_22: 2026_11_22T030333_ET_team_ratings_asof.csv (10 rows, 4 candidates)
+SDV snapshot selection team-strength 2026_11_23: 2026_11_23T030338_ET_team_ratings_asof.csv (14 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_24: 2026_11_24T061020_ET_team_ratings_asof.csv (2 rows, 4 candidates)
+SDV snapshot selection team-strength 2026_11_25: 2026_11_25T040126_ET_team_ratings_asof.csv (28 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_27: 2026_11_27T110105_ET_team_ratings_asof.csv (30 rows, 3 candidates)
+SDV snapshot selection team-strength 2026_11_28: 2026_11_28T043242_ET_team_ratings_asof.csv (26 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_11_29: 2026_11_29T033349_ET_team_ratings_asof.csv (4 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_12_03: 2026_12_03T033850_ET_team_ratings_asof.csv (24 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_12_04: 2026_12_04T050345_ET_team_ratings_asof.csv (8 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_12_13: 2026_12_13T080036_ET_team_ratings_asof.csv (8 rows, 5 candidates)
+SDV snapshot selection team-strength 2026_12_14: 2026_12_14T042522_ET_team_ratings_asof.csv (10 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_12_15: 2026_12_15T080201_ET_team_ratings_asof.csv (22 rows, 2 candidates)
+SDV snapshot selection team-strength 2026_12_16: 2026_12_16T035905_ET_team_ratings_asof.csv (8 rows, 3 candidates)
+SDV history team-strength: 1110 historical rows => docs\win\hockey\nhl\sdv\team-strength\season_2026_team_ratings_asof.csv
+SDV history team-strength: 78 dates, 31 dates with multiple snapshots, latest dates excluded: ['2026_12_22']
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\goalie\2026_08_31T053627_ET_game_goalie_features_asof.csv
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\goalie\2026_10_05T183541_ET_game_goalie_features_asof.csv
+SDV history goalie: 555 historical rows => docs\win\hockey\nhl\sdv\goalie\season_2026_game_goalie_features_asof.csv
+SDV empty historical snapshot skipped: docs\win\hockey\nhl\sdv\lineup-strength\2026_08_31T053627_ET_game_lineup_features_asof.csv
+SDV snapshot selection lineup-strength 2026_10_05: 2026_10_05T043742_ET_game_lineup_features_asof.csv (4 rows, 3 candidates)
+SDV snapshot selection lineup-strength 2026_10_06: 2026_10_06T043716_ET_game_lineup_features_asof.csv (9 rows, 4 candidates)
+SDV snapshot selection lineup-strength 2026_10_23: 2026_10_23T043707_ET_game_lineup_features_asof.csv (2 rows, 3 candidates)
+SDV snapshot selection lineup-strength 2026_10_24: 2026_10_24T043553_ET_game_lineup_features_asof.csv (12 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_10_26: 2026_10_26T044815_ET_game_lineup_features_asof.csv (3 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_10_30: 2026_10_30T043937_ET_game_lineup_features_asof.csv (3 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_02: 2026_11_02T044418_ET_game_lineup_features_asof.csv (4 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_04: 2026_11_04T030331_ET_game_lineup_features_asof.csv (4 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_05: 2026_11_05T030341_ET_game_lineup_features_asof.csv (11 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_07: 2026_11_07T084557_ET_game_lineup_features_asof.csv (12 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_08: 2026_11_08T063714_ET_game_lineup_features_asof.csv (6 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_10: 2026_11_10T063234_ET_game_lineup_features_asof.csv (7 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_11: 2026_11_11T115549_ET_game_lineup_features_asof.csv (6 rows, 3 candidates)
+SDV snapshot selection lineup-strength 2026_11_12: 2026_11_12T030357_ET_game_lineup_features_asof.csv (11 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_16: 2026_11_16T151708_ET_game_lineup_features_asof.csv (2 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_17: 2026_11_17T030316_ET_game_lineup_features_asof.csv (11 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_18: 2026_11_18T030539_ET_game_lineup_features_asof.csv (3 rows, 3 candidates)
+SDV snapshot selection lineup-strength 2026_11_21: 2026_11_21T062345_ET_game_lineup_features_asof.csv (14 rows, 4 candidates)
+SDV snapshot selection lineup-strength 2026_11_22: 2026_11_22T030333_ET_game_lineup_features_asof.csv (5 rows, 4 candidates)
+SDV snapshot selection lineup-strength 2026_11_23: 2026_11_23T030338_ET_game_lineup_features_asof.csv (7 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_24: 2026_11_24T061020_ET_game_lineup_features_asof.csv (1 rows, 4 candidates)
+SDV snapshot selection lineup-strength 2026_11_25: 2026_11_25T040126_ET_game_lineup_features_asof.csv (14 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_27: 2026_11_27T110105_ET_game_lineup_features_asof.csv (15 rows, 3 candidates)
+SDV snapshot selection lineup-strength 2026_11_28: 2026_11_28T043242_ET_game_lineup_features_asof.csv (13 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_11_29: 2026_11_29T033349_ET_game_lineup_features_asof.csv (2 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_12_03: 2026_12_03T033850_ET_game_lineup_features_asof.csv (12 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_12_04: 2026_12_04T050345_ET_game_lineup_features_asof.csv (4 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_12_13: 2026_12_13T080036_ET_game_lineup_features_asof.csv (4 rows, 5 candidates)
+SDV snapshot selection lineup-strength 2026_12_14: 2026_12_14T042522_ET_game_lineup_features_asof.csv (5 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_12_15: 2026_12_15T080201_ET_game_lineup_features_asof.csv (11 rows, 2 candidates)
+SDV snapshot selection lineup-strength 2026_12_16: 2026_12_16T035905_ET_game_lineup_features_asof.csv (4 rows, 3 candidates)
+SDV history lineup-strength: 555 historical rows => docs\win\hockey\nhl\sdv\lineup-strength\season_2026_game_lineup_features_asof.csv
+SDV history lineup-strength: 78 dates, 31 dates with multiple snapshots, latest dates excluded: ['2026_12_22']
+NHL historical SDV feature action prepare: PASS
+[2026-12-22T04:00:14] OK 01_merge\restore_nhl_sdv_history.py
+[2026-12-22T04:00:14] START 01_merge\merge_intake.py
+STAGE 01 MERGE PASSED
+dates_processed=80
+rows_merged=572
+games_missing_sources=0
+dates_with_missing_sources=0
+rejected_sportsbook_rows=0
+rejected_prediction_rows=0
+[2026-12-22T04:00:19] OK 01_merge\merge_intake.py
+[2026-12-22T04:00:19] START 01_merge\restore_nhl_sdv_history.py
+SDV feature coverage fatigue: COMPLETE=566, SOURCE_MISSING=6, MERGE_DATA_LOSS=0
+SDV feature coverage team-strength: COMPLETE=566, SOURCE_MISSING=6, MERGE_DATA_LOSS=0
+SDV feature coverage goalie: COMPLETE=566, SOURCE_MISSING=6, MERGE_DATA_LOSS=0
+SDV feature coverage lineup-strength: COMPLETE=532, SOURCE_MISSING=40, MERGE_DATA_LOSS=0
+Full per-game coverage audit: docs\win\hockey\nhl\01_merge\audit\sdv_feature_coverage.csv
+NHL historical SDV feature action audit: PASS
+[2026-12-22T04:00:19] OK 01_merge\restore_nhl_sdv_history.py
+[2026-12-22T04:00:19] START 01_merge\build_juice_files.py
+[2026-12-22T04:00:34] OK 01_merge\build_juice_files.py
+[2026-12-22T04:00:34] START 02_juice\validate_juice_config.py
+NHL Stage 02 calibration validation complete: 0 errors, 64 warning(s).
+[2026-12-22T04:00:37] OK 02_juice\validate_juice_config.py
+[2026-12-22T04:00:37] START 02_juice\apply_moneyline_juice.py
+apply_moneyline_juice complete.
+[2026-12-22T04:00:42] OK 02_juice\apply_moneyline_juice.py
+[2026-12-22T04:00:42] START 02_juice\apply_puck_line_juice.py
+apply_puck_line_juice complete.
+[2026-12-22T04:00:46] OK 02_juice\apply_puck_line_juice.py
+[2026-12-22T04:00:46] START 02_juice\apply_total_juice.py
+apply_total_juice complete.
+[2026-12-22T04:00:51] OK 02_juice\apply_total_juice.py
+[2026-12-22T04:00:51] START 03_edges\compute_edges.py
+compute_edges complete.
+[2026-12-22T04:00:58] OK 03_edges\compute_edges.py
+[2026-12-22T04:00:58] START 03_edges\compute_ev_kelly.py
+G:\hockey\docs\win\hockey\nhl\scripts\03_edges\compute_ev_kelly.py:357: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["home_kelly_puck_line"] = (
+G:\hockey\docs\win\hockey\nhl\scripts\03_edges\compute_ev_kelly.py:425: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["under_kelly_total"] = (
+compute_ev_kelly complete.
+[2026-12-22T04:01:05] OK 03_edges\compute_ev_kelly.py
+[2026-12-22T04:01:05] START 03_edges\build_secondary_model_signals.py
+NHL secondary model signals complete: signal_rows=572 files_written=240
+[2026-12-22T04:01:17] OK 03_edges\build_secondary_model_signals.py
+[2026-12-22T04:01:17] START research\build_sdv_history.py
+BUILD_SDV_HISTORY_VERSION | SDV-P5-2026-08-30-v4
+SPORTSDATAVERSE_VERSION | 0.0.75
+SEASON_CONVENTION | CLI=NHL_START_YEAR | SDV=END_YEAR
+SEASON 2026 | SDV 2027
+  schedules: written
+  pregame_index: written (1344 games)
+  play_by_play: written
+DONE | docs/win/hockey/nhl/research/sdv_history
+[2026-12-22T04:01:33] OK research\build_sdv_history.py
+[2026-12-22T04:01:33] START 01_merge\predict_my_probability_v5_extended.py
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:191: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["drat_home_win_prob"] = cur["home_prob_moneyline"]
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:192: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["drat_exp_margin"] = pd.to_numeric(cur["home_projected_goals"], errors="coerce") - pd.to_numeric(cur["away_projected_goals"], errors="coerce")
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:193: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["drat_exp_total"] = cur["total_projected_goals"]
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:195: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["data_period"] = "2026_2027"
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:196: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["pregame_prices_verified"] = True  # Pulled_at checked against scheduled start.
+CHRONOLOGICAL 2025_2026: 45 game dates evaluated
+CHRONOLOGICAL 2025_2026: 90 game dates evaluated
+CHRONOLOGICAL 2025_2026: 135 game dates evaluated
+CHRONOLOGICAL 2026_2027: 45 game dates evaluated
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v5\reports\official_history_coverage.csv | rows=3
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v5\reports\model_selection_2024_validation.csv | rows=16
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v5\reports\selection_provenance.csv | rows=1
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v5\reports\chronological_2025_2026_evaluation.csv | rows=1847
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v5\reports\chronological_summary.csv | rows=8
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v5\predictions\2026_12_22_NHL_my_probability_independent_v5.csv | rows=11
+SELECTED (2024-25 ONLY): elo_form penalty 15.0
+TESTS (2025-26; 2026-27 HOLDOUT):
+   season           model  games    brier  log_loss  brier_minus_market_paired  paired_date_95ci_low  paired_date_95ci_high
+2025_2026  independent_v5   1291 0.247700  0.688595                   0.002944              0.000090               0.006167
+2025_2026 vig_free_market   1291 0.244756  0.682539                        NaN                   NaN                    NaN
+2025_2026       D_Ratings   1291 0.245648  0.684368                        NaN                   NaN                    NaN
+2025_2026 SportsDataverse   1291 0.245138  0.683259                        NaN                   NaN                    NaN
+2026_2027  independent_v5    556 0.235520  0.663512                   0.004115             -0.000302               0.008398
+2026_2027 vig_free_market    556 0.231404  0.654849                        NaN                   NaN                    NaN
+2026_2027       D_Ratings    556 0.233572  0.659297                        NaN                   NaN                    NaN
+2026_2027 SportsDataverse    550 0.240388  0.673415                        NaN                   NaN                    NaN
+NO BET SELECTION; no market fallback. Market is benchmark only.
+2025-26 market odds timestamps unverified. 2026 source timestamps not independently authenticated.
+[2026-12-22T04:01:43] OK 01_merge\predict_my_probability_v5_extended.py
+[2026-12-22T04:01:43] START 01_merge\ablate_my_probability_v8_xg.py
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:191: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["drat_home_win_prob"] = cur["home_prob_moneyline"]
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:192: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["drat_exp_margin"] = pd.to_numeric(cur["home_projected_goals"], errors="coerce") - pd.to_numeric(cur["away_projected_goals"], errors="coerce")
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:193: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["drat_exp_total"] = cur["total_projected_goals"]
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:195: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["data_period"] = "2026_2027"
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:196: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["pregame_prices_verified"] = True  # Pulled_at checked against scheduled start.
+CACHE HIT xG 2022_2023: 1312 games
+CACHE HIT xG 2023_2024: 1312 games
+CACHE HIT xG 2024_2025: 1312 games
+CACHE HIT xG 2025_2026: 1291 games
+BUILDING STRICT PRIOR xG 2026_2027: local schedules/PBP; no network
+xG 2026_2027: 45/80 target dates
+xG 2026_2027: matched 572/572 schedule IDs; features 551/572 (96.3%)
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v8_xg\xg_feature_cache\season_2026_prior_xg.csv | rows=572
+LOCKED 2024-25 VALIDATION: V5=0.238317; best xG=0.237165; xG penalty=60; gain=0.001152; paired 95% CI [-0.003533,+0.001230]
+ADOPTION GATE: REJECT xG candidate; keep V5 baseline
+HISTORICAL REPLAY 2025_2026: 45 target dates
+HISTORICAL REPLAY 2025_2026: 90 target dates
+HISTORICAL REPLAY 2025_2026: 135 target dates
+HISTORICAL REPLAY 2026_2027: 45 target dates
+BASELINE REPRODUCED: 1847 locked V5 predictions, max |delta|=0.00000000
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v8_xg\reports\p5_xg_coverage.csv | rows=5
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v8_xg\reports\2024_ablation_candidates.csv | rows=4
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v8_xg\reports\2024_ablation_predictions.csv | rows=1312
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v8_xg\reports\2025_2027_chronological_replay.csv | rows=1847
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v8_xg\reports\2025_2027_replay_summary.csv | rows=12
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\independent_v8_xg\predictions\2026_12_22_NHL_my_probability_independent_v8.csv | rows=11
+HISTORICAL REPLAY RESULTS (exploratory):
+   season           model  games     brier
+2025_2026     v5_baseline   1291  0.247700
+2025_2026   xg_experiment   1291  0.243142
+2025_2026 vig_free_market   1291  0.244756
+2025_2026       D_Ratings   1291  0.245648
+2025_2026 SportsDataverse   1291  0.245138
+2025_2026     xg_minus_v5   1291 -0.004558
+2026_2027     v5_baseline    556  0.235520
+2026_2027   xg_experiment    556  0.233915
+2026_2027 vig_free_market    556  0.231404
+2026_2027       D_Ratings    556  0.233572
+2026_2027 SportsDataverse    550  0.240388
+2026_2027     xg_minus_v5    556 -0.001605
+Independent xG experiment only; no production changes. Market prices benchmark only.
+[2026-12-22T04:01:59] OK 01_merge\ablate_my_probability_v8_xg.py
+independent comparison dates available: 80
+[2026-12-22T04:02:00] START 01_merge\test_repo_independent_compare.py
+INDEPENDENT COMPARISON AUTHORIZED | environment=GITHUB ACTIONS | root=G:\hockey\docs\win\hockey\nhl
+GITHUB ACTIONS preflight OK | date=2026_12_22 | all required files exist
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:191: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["drat_home_win_prob"] = cur["home_prob_moneyline"]
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:192: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["drat_exp_margin"] = pd.to_numeric(cur["home_projected_goals"], errors="coerce") - pd.to_numeric(cur["away_projected_goals"], errors="coerce")
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:193: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["drat_exp_total"] = cur["total_projected_goals"]
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:195: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["data_period"] = "2026_2027"
+G:\hockey\docs\win\hockey\nhl\scripts\01_merge\predict_my_probability.py:196: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cur["pregame_prices_verified"] = True  # Pulled_at checked against scheduled start.
+CACHE HIT xG 2022_2023: 1312 games
+xG 2022: 1293/1312
+CACHE HIT xG 2023_2024: 1312 games
+xG 2023: 1293/1312
+CACHE HIT xG 2024_2025: 1312 games
+xG 2024: 1292/1312
+CACHE HIT xG 2025_2026: 1291 games
+xG 2025: 1291/1291
+CACHE HIT xG 2026_2027: 572 games
+xG 2026: 551/572
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\test_repo_side_by_side\predictions\2026_12_22_NHL_independent.csv | rows=11
+WROTE G:\hockey\docs\win\hockey\nhl\my_probability\test_repo_side_by_side\comparisons\2026_12_22_NHL_three_market_side_by_side.csv | rows=33
+COMPARISON ONLY: original Stage 03 and Stage 04 outputs unchanged.
+[2026-12-22T04:02:08] OK 01_merge\test_repo_independent_compare.py
+Copied 80 independent prediction file(s) to final_files
+[2026-12-22T04:02:09] START 04_select\validate_markets_config.py
+NHL markets config validation complete: 0 errors.
+[2026-12-22T04:02:09] OK 04_select\validate_markets_config.py
+[2026-12-22T04:02:09] START 04_select\hockey_select_bets.py
+hockey_select_bets complete.
+[2026-12-22T04:02:19] OK 04_select\hockey_select_bets.py
+[2026-12-22T04:02:19] START 05_final_scores\transform_final_scores.py
+[2026-12-22T04:02:22] OK 05_final_scores\transform_final_scores.py
+[2026-12-22T04:02:22] START 05_final_scores\01_nhl_results_grade.py
+NHL grading complete.
+[2026-12-22T04:02:25] OK 05_final_scores\01_nhl_results_grade.py
+[2026-12-22T04:02:25] START 05_final_scores\02_nhl_results_analyze.py
+NHL analysis prep complete.
+[2026-12-22T04:02:25] OK 05_final_scores\02_nhl_results_analyze.py
+[2026-12-22T04:02:26] START 05_final_scores\03_nhl_results_reports.py
+NHL reports complete.
+[2026-12-22T04:02:29] OK 05_final_scores\03_nhl_results_reports.py
+[2026-12-22T04:02:29] START 05_final_scores\04_nhl_clv.py
+NHL CLV complete.
+[2026-12-22T04:02:35] OK 05_final_scores\04_nhl_clv.py
+[2026-12-22T04:02:35] START 05_final_scores\05_nhl_results_dashboard.py
+bets: 289 rows
+market_tally: 3 rows
+moneyline_ev: 7 rows
+moneyline_kelly: 5 rows
+moneyline_odds: 6 rows
+moneyline_win_prob: 6 rows
+puckline_ev: 4 rows
+puckline_kelly: 4 rows
+puckline_odds: 2 rows
+puckline_side: 2 rows
+puckline_win_prob: 1 rows
+total_ev: 3 rows
+total_kelly: 3 rows
+total_odds: 2 rows
+total_side: 2 rows
+total_range: 2 rows
+total_win_prob: 2 rows
+NHL dashboard data generated: frontend\data\dashboards\nhl.json (733897 bytes)
+[2026-12-22T04:02:35] OK 05_final_scores\05_nhl_results_dashboard.py
+[2026-12-22T04:02:35] START frontend.py
+[2026-12-22T04:02:35] OK frontend.py
+[2026-12-22T04:02:35] START pipeline_health.py
+NHL pipeline health: healthy
+output: docs\win\hockey\nhl\pipeline_health.json
+frontend: frontend\data\pipeline_health\nhl.json
+[2026-12-22T04:02:36] OK pipeline_health.py

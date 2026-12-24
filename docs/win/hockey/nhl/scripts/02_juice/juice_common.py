@@ -433,3 +433,30 @@ def run_input_files(
         f"{total_quarantined}"
     )
     log("STATUS: SUCCESS")
+
+
+def bounded_probability_weights(
+    away_fair: float, home_fair: float,
+    away_adjustment: float, home_adjustment: float,
+) -> tuple[float, float, float]:
+    """Return capped side weights and their sum for two-way calibration.
+
+    Apply the configured adjustment directly to the original implied weight.
+    The 99% cap is on each intermediate weight, not the final normalized
+    probability. The reciprocal of a capped weight is always a valid decimal.
+    """
+    weights = []
+    for fair, adjustment in ((away_fair, away_adjustment), (home_fair, home_adjustment)):
+        if not math.isfinite(fair) or fair <= 1 or not math.isfinite(adjustment) or adjustment >= 1:
+            raise ValueError("Invalid calibration input")
+        weight = min(0.99, (1.0 / fair) / (1.0 - adjustment))
+        if not math.isfinite(weight) or weight <= 0:
+            raise ValueError("Unrepresentable calibration weight")
+        weights.append(weight)
+    total = math.fsum(weights)
+    for weight in weights:
+        decimal = 1.0 / weight
+        normalized = weight / total
+        if not math.isfinite(decimal) or decimal <= 1 or not 0 < normalized < 1:
+            raise ValueError("Unrepresentable calibrated probability or decimal")
+    return weights[0], weights[1], total

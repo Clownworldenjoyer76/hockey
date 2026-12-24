@@ -24,8 +24,7 @@ from juice_common import (
     LINEUP_FEATURE_COLUMNS,
     LINEUP_NUMERIC_FEATURE_COLUMNS,
     TEAM_STRENGTH_FEATURE_COLUMNS,
-    calculate_juiced_probabilities_or_quarantine,
-    apply_adjustments_or_quarantine,
+    bounded_probability_weights,
     finalize_processed_file,
     load_juice_config,
     make_logger,
@@ -260,54 +259,28 @@ def process_file(
             "home",
         )
 
-        adjusted_decimals = apply_adjustments_or_quarantine(
-            original_df=original_df,
-            idx=idx,
-            path=path,
-            row_number=row_number,
-            quarantine_rows=quarantine_rows,
-            log=log,
-            away_fair=away_fair,
-            home_fair=home_fair,
-            away_adjustment=away_adjustment,
-            home_adjustment=home_adjustment,
-            diagnostic_fields={
-                "away_american": away_american,
-                "home_american": home_american,
-            },
-        )
-
-        if adjusted_decimals is None:
+        if away_adjustment is None or home_adjustment is None:
+            reason = "no_config_band"
             skipped_noband += 1
-            continue
-
-        (
-            away_juiced_decimal,
-            home_juiced_decimal,
-        ) = adjusted_decimals
-
-        probabilities = (
-            calculate_juiced_probabilities_or_quarantine(
-                original_df=original_df,
-                idx=idx,
-                path=path,
-                row_number=row_number,
-                quarantine_rows=quarantine_rows,
-                log=log,
-                first_decimal=away_juiced_decimal,
-                second_decimal=home_juiced_decimal,
+            quarantine_row(original_df, idx, reason, quarantine_rows)
+            log(
+                f"ROW QUARANTINE: {path.name} row_number={row_number} "
+                f"reason={reason} "
+                f"away_american={away_american} home_american={home_american}"
             )
-        )
-
-        if probabilities is None:
-            skipped_bad += 1
             continue
-
-        (
-            away_juiced_prob,
-            home_juiced_prob,
-            prob_total,
-        ) = probabilities
+        try:
+            away_juiced_prob, home_juiced_prob, prob_total = bounded_probability_weights(
+                away_fair, home_fair, away_adjustment, home_adjustment
+            )
+        except ValueError as exc:
+            reason = "bad_calibration_weight"
+            skipped_bad += 1
+            quarantine_row(original_df, idx, reason, quarantine_rows)
+            log(f"ROW QUARANTINE: {path.name} row_number={row_number} reason={reason} {exc}")
+            continue
+        away_juiced_decimal = 1.0 / away_juiced_prob
+        home_juiced_decimal = 1.0 / home_juiced_prob
 
         df.at[
             idx,

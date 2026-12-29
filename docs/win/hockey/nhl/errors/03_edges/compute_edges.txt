@@ -1,516 +1,522 @@
-=== compute_edges RUN 2026-12-28T14:00:08.808838+00:00 ===
-2026-12-28T14:00:08.808922+00:00 | INFO  | INPUT_DIR : /home/runner/work/hockey/hockey/docs/win/hockey/nhl/02_juice
-2026-12-28T14:00:08.808951+00:00 | INFO  | OUTPUT_DIR: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges
-2026-12-28T14:00:08.808970+00:00 | INFO  | QUARANTINE_DIR: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/errors/03_edges
-2026-12-28T14:00:08.843185+00:00 | INFO  | --- FILE: 2026_09_29_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:08.865618+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_09_29_NHL_moneyline.csv (5 accepted rows)
-2026-12-28T14:00:08.865660+00:00 | INFO  | --- FILE: 2026_09_30_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:08.880633+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_09_30_NHL_moneyline.csv (3 accepted rows)
-2026-12-28T14:00:08.880675+00:00 | INFO  | --- FILE: 2026_10_01_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:08.897796+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_01_NHL_moneyline.csv (8 accepted rows)
-2026-12-28T14:00:08.897849+00:00 | INFO  | --- FILE: 2026_10_02_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:08.914827+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_02_NHL_moneyline.csv (5 accepted rows)
-2026-12-28T14:00:08.914871+00:00 | INFO  | --- FILE: 2026_10_03_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:08.929760+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_03_NHL_moneyline.csv (13 accepted rows)
-2026-12-28T14:00:08.929804+00:00 | INFO  | --- FILE: 2026_10_04_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:08.943321+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_04_NHL_moneyline.csv (5 accepted rows)
-2026-12-28T14:00:08.943360+00:00 | INFO  | --- FILE: 2026_10_05_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:08.956479+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_05_NHL_moneyline.csv (4 accepted rows)
-2026-12-28T14:00:08.956528+00:00 | INFO  | --- FILE: 2026_10_06_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:08.969577+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_06_NHL_moneyline.csv (9 accepted rows)
-2026-12-28T14:00:08.969613+00:00 | INFO  | --- FILE: 2026_10_07_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:08.981490+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_07_NHL_moneyline.csv (3 accepted rows)
-2026-12-28T14:00:08.981526+00:00 | INFO  | --- FILE: 2026_10_08_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:08.995516+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_08_NHL_moneyline.csv (10 accepted rows)
-2026-12-28T14:00:08.995558+00:00 | INFO  | --- FILE: 2026_10_09_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.007983+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_09_NHL_moneyline.csv (4 accepted rows)
-2026-12-28T14:00:09.008016+00:00 | INFO  | --- FILE: 2026_10_10_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.020666+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_10_NHL_moneyline.csv (14 accepted rows)
-2026-12-28T14:00:09.020701+00:00 | INFO  | --- FILE: 2026_10_11_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.033224+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_11_NHL_moneyline.csv (3 accepted rows)
-2026-12-28T14:00:09.033261+00:00 | INFO  | --- FILE: 2026_10_12_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.044826+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_12_NHL_moneyline.csv (3 accepted rows)
-2026-12-28T14:00:09.044858+00:00 | INFO  | --- FILE: 2026_10_13_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.057930+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_13_NHL_moneyline.csv (16 accepted rows)
-2026-12-28T14:00:09.057968+00:00 | INFO  | --- FILE: 2026_10_14_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.069616+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_14_NHL_moneyline.csv (2 accepted rows)
-2026-12-28T14:00:09.069648+00:00 | INFO  | --- FILE: 2026_10_15_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.082045+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_15_NHL_moneyline.csv (11 accepted rows)
-2026-12-28T14:00:09.082080+00:00 | INFO  | --- FILE: 2026_10_16_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.093625+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_16_NHL_moneyline.csv (2 accepted rows)
-2026-12-28T14:00:09.093657+00:00 | INFO  | --- FILE: 2026_10_17_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.106326+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_17_NHL_moneyline.csv (14 accepted rows)
-2026-12-28T14:00:09.106359+00:00 | INFO  | --- FILE: 2026_10_18_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.118108+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_18_NHL_moneyline.csv (2 accepted rows)
-2026-12-28T14:00:09.118142+00:00 | INFO  | --- FILE: 2026_10_19_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.130562+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_19_NHL_moneyline.csv (4 accepted rows)
-2026-12-28T14:00:09.130602+00:00 | INFO  | --- FILE: 2026_10_20_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.144038+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_20_NHL_moneyline.csv (11 accepted rows)
-2026-12-28T14:00:09.144074+00:00 | INFO  | --- FILE: 2026_10_21_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.156375+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_21_NHL_moneyline.csv (2 accepted rows)
-2026-12-28T14:00:09.156409+00:00 | INFO  | --- FILE: 2026_10_22_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.170047+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_22_NHL_moneyline.csv (12 accepted rows)
-2026-12-28T14:00:09.170086+00:00 | INFO  | --- FILE: 2026_10_23_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.183759+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_23_NHL_moneyline.csv (2 accepted rows)
-2026-12-28T14:00:09.183800+00:00 | INFO  | --- FILE: 2026_10_24_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.197575+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_24_NHL_moneyline.csv (12 accepted rows)
-2026-12-28T14:00:09.197615+00:00 | INFO  | --- FILE: 2026_10_25_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.211809+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_25_NHL_moneyline.csv (5 accepted rows)
-2026-12-28T14:00:09.211854+00:00 | INFO  | --- FILE: 2026_10_26_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.224947+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_26_NHL_moneyline.csv (3 accepted rows)
-2026-12-28T14:00:09.224986+00:00 | INFO  | --- FILE: 2026_10_27_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.238793+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_27_NHL_moneyline.csv (11 accepted rows)
-2026-12-28T14:00:09.238838+00:00 | INFO  | --- FILE: 2026_10_28_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.250982+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_28_NHL_moneyline.csv (4 accepted rows)
-2026-12-28T14:00:09.251015+00:00 | INFO  | --- FILE: 2026_10_29_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.263361+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_29_NHL_moneyline.csv (11 accepted rows)
-2026-12-28T14:00:09.263391+00:00 | INFO  | --- FILE: 2026_10_30_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.274932+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_30_NHL_moneyline.csv (3 accepted rows)
-2026-12-28T14:00:09.274961+00:00 | INFO  | --- FILE: 2026_10_31_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.287108+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_31_NHL_moneyline.csv (10 accepted rows)
-2026-12-28T14:00:09.287141+00:00 | INFO  | --- FILE: 2026_11_01_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.319812+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_01_NHL_moneyline.csv (5 accepted rows)
-2026-12-28T14:00:09.319850+00:00 | INFO  | --- FILE: 2026_11_02_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.333259+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_02_NHL_moneyline.csv (4 accepted rows)
-2026-12-28T14:00:09.333298+00:00 | INFO  | --- FILE: 2026_11_03_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.346264+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_03_NHL_moneyline.csv (11 accepted rows)
-2026-12-28T14:00:09.346300+00:00 | INFO  | --- FILE: 2026_11_04_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.358533+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_04_NHL_moneyline.csv (4 accepted rows)
-2026-12-28T14:00:09.358572+00:00 | INFO  | --- FILE: 2026_11_05_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.372535+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_05_NHL_moneyline.csv (11 accepted rows)
-2026-12-28T14:00:09.372574+00:00 | INFO  | --- FILE: 2026_11_06_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.384836+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_06_NHL_moneyline.csv (3 accepted rows)
-2026-12-28T14:00:09.384869+00:00 | INFO  | --- FILE: 2026_11_07_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.398033+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_07_NHL_moneyline.csv (12 accepted rows)
-2026-12-28T14:00:09.398072+00:00 | INFO  | --- FILE: 2026_11_08_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.411327+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_08_NHL_moneyline.csv (6 accepted rows)
-2026-12-28T14:00:09.411365+00:00 | INFO  | --- FILE: 2026_11_09_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.424402+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_09_NHL_moneyline.csv (3 accepted rows)
-2026-12-28T14:00:09.424439+00:00 | INFO  | --- FILE: 2026_11_10_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.437852+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_10_NHL_moneyline.csv (7 accepted rows)
-2026-12-28T14:00:09.437889+00:00 | INFO  | --- FILE: 2026_11_11_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.450673+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_11_NHL_moneyline.csv (6 accepted rows)
-2026-12-28T14:00:09.450708+00:00 | INFO  | --- FILE: 2026_11_12_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.464849+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_12_NHL_moneyline.csv (11 accepted rows)
-2026-12-28T14:00:09.464887+00:00 | INFO  | --- FILE: 2026_11_13_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.477900+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_13_NHL_moneyline.csv (2 accepted rows)
-2026-12-28T14:00:09.477938+00:00 | INFO  | --- FILE: 2026_11_14_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.491456+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_14_NHL_moneyline.csv (14 accepted rows)
-2026-12-28T14:00:09.491491+00:00 | INFO  | --- FILE: 2026_11_15_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.503591+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_15_NHL_moneyline.csv (5 accepted rows)
-2026-12-28T14:00:09.503625+00:00 | INFO  | --- FILE: 2026_11_16_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.515261+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_16_NHL_moneyline.csv (2 accepted rows)
-2026-12-28T14:00:09.515295+00:00 | INFO  | --- FILE: 2026_11_17_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.527895+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_17_NHL_moneyline.csv (11 accepted rows)
-2026-12-28T14:00:09.527928+00:00 | INFO  | --- FILE: 2026_11_18_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.539597+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_18_NHL_moneyline.csv (3 accepted rows)
-2026-12-28T14:00:09.539639+00:00 | INFO  | --- FILE: 2026_11_19_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.552332+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_19_NHL_moneyline.csv (12 accepted rows)
-2026-12-28T14:00:09.552367+00:00 | INFO  | --- FILE: 2026_11_21_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.565274+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_21_NHL_moneyline.csv (14 accepted rows)
-2026-12-28T14:00:09.565306+00:00 | INFO  | --- FILE: 2026_11_22_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.577485+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_22_NHL_moneyline.csv (5 accepted rows)
-2026-12-28T14:00:09.577516+00:00 | INFO  | --- FILE: 2026_11_23_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.589758+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_23_NHL_moneyline.csv (7 accepted rows)
-2026-12-28T14:00:09.589793+00:00 | INFO  | --- FILE: 2026_11_24_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.601616+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_24_NHL_moneyline.csv (1 accepted rows)
-2026-12-28T14:00:09.601649+00:00 | INFO  | --- FILE: 2026_11_25_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.614473+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_25_NHL_moneyline.csv (14 accepted rows)
-2026-12-28T14:00:09.614505+00:00 | INFO  | --- FILE: 2026_11_27_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.627301+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_27_NHL_moneyline.csv (15 accepted rows)
-2026-12-28T14:00:09.627334+00:00 | INFO  | --- FILE: 2026_11_28_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.639981+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_28_NHL_moneyline.csv (13 accepted rows)
-2026-12-28T14:00:09.640014+00:00 | INFO  | --- FILE: 2026_11_29_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.651599+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_29_NHL_moneyline.csv (2 accepted rows)
-2026-12-28T14:00:09.651631+00:00 | INFO  | --- FILE: 2026_11_30_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.663636+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_30_NHL_moneyline.csv (6 accepted rows)
-2026-12-28T14:00:09.663669+00:00 | INFO  | --- FILE: 2026_12_01_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.676177+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_01_NHL_moneyline.csv (9 accepted rows)
-2026-12-28T14:00:09.676210+00:00 | INFO  | --- FILE: 2026_12_02_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.688084+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_02_NHL_moneyline.csv (3 accepted rows)
-2026-12-28T14:00:09.688117+00:00 | INFO  | --- FILE: 2026_12_03_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.700763+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_03_NHL_moneyline.csv (12 accepted rows)
-2026-12-28T14:00:09.700798+00:00 | INFO  | --- FILE: 2026_12_04_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.712526+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_04_NHL_moneyline.csv (4 accepted rows)
-2026-12-28T14:00:09.712558+00:00 | INFO  | --- FILE: 2026_12_05_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.724966+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_05_NHL_moneyline.csv (12 accepted rows)
-2026-12-28T14:00:09.724999+00:00 | INFO  | --- FILE: 2026_12_06_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.736047+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_06_NHL_moneyline.csv (6 accepted rows)
-2026-12-28T14:00:09.736078+00:00 | INFO  | --- FILE: 2026_12_07_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.747763+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_07_NHL_moneyline.csv (4 accepted rows)
-2026-12-28T14:00:09.747796+00:00 | INFO  | --- FILE: 2026_12_08_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.760157+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_08_NHL_moneyline.csv (10 accepted rows)
-2026-12-28T14:00:09.760190+00:00 | INFO  | --- FILE: 2026_12_09_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.771752+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_09_NHL_moneyline.csv (3 accepted rows)
-2026-12-28T14:00:09.771785+00:00 | INFO  | --- FILE: 2026_12_13_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.783249+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_13_NHL_moneyline.csv (4 accepted rows)
-2026-12-28T14:00:09.783281+00:00 | INFO  | --- FILE: 2026_12_14_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.795224+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_14_NHL_moneyline.csv (5 accepted rows)
-2026-12-28T14:00:09.795257+00:00 | INFO  | --- FILE: 2026_12_15_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.807920+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_15_NHL_moneyline.csv (11 accepted rows)
-2026-12-28T14:00:09.807953+00:00 | INFO  | --- FILE: 2026_12_16_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.819894+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_16_NHL_moneyline.csv (4 accepted rows)
-2026-12-28T14:00:09.819929+00:00 | INFO  | --- FILE: 2026_12_17_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.832264+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_17_NHL_moneyline.csv (8 accepted rows)
-2026-12-28T14:00:09.832297+00:00 | INFO  | --- FILE: 2026_12_18_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.844669+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_18_NHL_moneyline.csv (8 accepted rows)
-2026-12-28T14:00:09.844701+00:00 | INFO  | --- FILE: 2026_12_19_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.857312+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_19_NHL_moneyline.csv (9 accepted rows)
-2026-12-28T14:00:09.857345+00:00 | INFO  | --- FILE: 2026_12_20_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.885417+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_20_NHL_moneyline.csv (9 accepted rows)
-2026-12-28T14:00:09.885459+00:00 | INFO  | --- FILE: 2026_12_21_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.897622+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_21_NHL_moneyline.csv (5 accepted rows)
-2026-12-28T14:00:09.897652+00:00 | INFO  | --- FILE: 2026_12_22_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.910047+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_22_NHL_moneyline.csv (11 accepted rows)
-2026-12-28T14:00:09.910079+00:00 | INFO  | --- FILE: 2026_12_26_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.922551+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_26_NHL_moneyline.csv (11 accepted rows)
-2026-12-28T14:00:09.922583+00:00 | INFO  | --- FILE: 2026_12_27_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.935509+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_27_NHL_moneyline.csv (7 accepted rows)
-2026-12-28T14:00:09.935545+00:00 | INFO  | --- FILE: 2026_12_28_NHL_moneyline.csv market=moneyline
-2026-12-28T14:00:09.948132+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_28_NHL_moneyline.csv (7 accepted rows)
-2026-12-28T14:00:09.948878+00:00 | INFO  | --- FILE: 2026_09_29_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:09.961259+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_09_29_NHL_puck_line.csv (5 accepted rows)
-2026-12-28T14:00:09.961295+00:00 | INFO  | --- FILE: 2026_09_30_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:09.973847+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_09_30_NHL_puck_line.csv (3 accepted rows)
-2026-12-28T14:00:09.973883+00:00 | INFO  | --- FILE: 2026_10_01_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:09.986496+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_01_NHL_puck_line.csv (8 accepted rows)
-2026-12-28T14:00:09.986529+00:00 | INFO  | --- FILE: 2026_10_02_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:09.999249+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_02_NHL_puck_line.csv (5 accepted rows)
-2026-12-28T14:00:09.999287+00:00 | INFO  | --- FILE: 2026_10_03_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.012996+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_03_NHL_puck_line.csv (13 accepted rows)
-2026-12-28T14:00:10.013035+00:00 | INFO  | --- FILE: 2026_10_04_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.025983+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_04_NHL_puck_line.csv (5 accepted rows)
-2026-12-28T14:00:10.026017+00:00 | INFO  | --- FILE: 2026_10_05_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.039335+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_05_NHL_puck_line.csv (4 accepted rows)
-2026-12-28T14:00:10.039375+00:00 | INFO  | --- FILE: 2026_10_06_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.052909+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_06_NHL_puck_line.csv (9 accepted rows)
-2026-12-28T14:00:10.052946+00:00 | INFO  | --- FILE: 2026_10_07_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.065629+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_07_NHL_puck_line.csv (3 accepted rows)
-2026-12-28T14:00:10.065667+00:00 | INFO  | --- FILE: 2026_10_08_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.079260+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_08_NHL_puck_line.csv (10 accepted rows)
-2026-12-28T14:00:10.079300+00:00 | INFO  | --- FILE: 2026_10_09_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.091999+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_09_NHL_puck_line.csv (4 accepted rows)
-2026-12-28T14:00:10.092047+00:00 | INFO  | --- FILE: 2026_10_10_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.106230+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_10_NHL_puck_line.csv (14 accepted rows)
-2026-12-28T14:00:10.106269+00:00 | INFO  | --- FILE: 2026_10_11_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.119420+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_11_NHL_puck_line.csv (3 accepted rows)
-2026-12-28T14:00:10.119459+00:00 | INFO  | --- FILE: 2026_10_12_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.131658+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_12_NHL_puck_line.csv (3 accepted rows)
-2026-12-28T14:00:10.131693+00:00 | INFO  | --- FILE: 2026_10_13_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.145576+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_13_NHL_puck_line.csv (16 accepted rows)
-2026-12-28T14:00:10.145615+00:00 | INFO  | --- FILE: 2026_10_14_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.158385+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_14_NHL_puck_line.csv (2 accepted rows)
-2026-12-28T14:00:10.158422+00:00 | INFO  | --- FILE: 2026_10_15_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.171895+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_15_NHL_puck_line.csv (11 accepted rows)
-2026-12-28T14:00:10.171935+00:00 | INFO  | --- FILE: 2026_10_16_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.184785+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_16_NHL_puck_line.csv (2 accepted rows)
-2026-12-28T14:00:10.184822+00:00 | INFO  | --- FILE: 2026_10_17_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.198548+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_17_NHL_puck_line.csv (14 accepted rows)
-2026-12-28T14:00:10.198586+00:00 | INFO  | --- FILE: 2026_10_18_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.210968+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_18_NHL_puck_line.csv (2 accepted rows)
-2026-12-28T14:00:10.211004+00:00 | INFO  | --- FILE: 2026_10_19_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.223199+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_19_NHL_puck_line.csv (4 accepted rows)
-2026-12-28T14:00:10.223233+00:00 | INFO  | --- FILE: 2026_10_20_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.236163+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_20_NHL_puck_line.csv (11 accepted rows)
-2026-12-28T14:00:10.236197+00:00 | INFO  | --- FILE: 2026_10_21_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.249215+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_21_NHL_puck_line.csv (2 accepted rows)
-2026-12-28T14:00:10.249251+00:00 | INFO  | --- FILE: 2026_10_22_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.262562+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_22_NHL_puck_line.csv (12 accepted rows)
-2026-12-28T14:00:10.262603+00:00 | INFO  | --- FILE: 2026_10_23_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.274894+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_23_NHL_puck_line.csv (2 accepted rows)
-2026-12-28T14:00:10.274927+00:00 | INFO  | --- FILE: 2026_10_24_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.288054+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_24_NHL_puck_line.csv (12 accepted rows)
-2026-12-28T14:00:10.288093+00:00 | INFO  | --- FILE: 2026_10_25_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.300685+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_25_NHL_puck_line.csv (5 accepted rows)
-2026-12-28T14:00:10.300742+00:00 | INFO  | --- FILE: 2026_10_26_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.312985+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_26_NHL_puck_line.csv (3 accepted rows)
-2026-12-28T14:00:10.313019+00:00 | INFO  | --- FILE: 2026_10_27_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.326261+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_27_NHL_puck_line.csv (11 accepted rows)
-2026-12-28T14:00:10.326296+00:00 | INFO  | --- FILE: 2026_10_28_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.339250+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_28_NHL_puck_line.csv (4 accepted rows)
-2026-12-28T14:00:10.339288+00:00 | INFO  | --- FILE: 2026_10_29_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.352878+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_29_NHL_puck_line.csv (11 accepted rows)
-2026-12-28T14:00:10.352918+00:00 | INFO  | --- FILE: 2026_10_30_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.365334+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_30_NHL_puck_line.csv (3 accepted rows)
-2026-12-28T14:00:10.365365+00:00 | INFO  | --- FILE: 2026_10_31_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.377762+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_31_NHL_puck_line.csv (10 accepted rows)
-2026-12-28T14:00:10.377795+00:00 | INFO  | --- FILE: 2026_11_01_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.389476+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_01_NHL_puck_line.csv (5 accepted rows)
-2026-12-28T14:00:10.389506+00:00 | INFO  | --- FILE: 2026_11_02_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.401200+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_02_NHL_puck_line.csv (4 accepted rows)
-2026-12-28T14:00:10.401230+00:00 | INFO  | --- FILE: 2026_11_03_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.413609+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_03_NHL_puck_line.csv (11 accepted rows)
-2026-12-28T14:00:10.413639+00:00 | INFO  | --- FILE: 2026_11_04_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.425369+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_04_NHL_puck_line.csv (4 accepted rows)
-2026-12-28T14:00:10.425402+00:00 | INFO  | --- FILE: 2026_11_05_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.438173+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_05_NHL_puck_line.csv (11 accepted rows)
-2026-12-28T14:00:10.438204+00:00 | INFO  | --- FILE: 2026_11_06_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.450310+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_06_NHL_puck_line.csv (3 accepted rows)
-2026-12-28T14:00:10.450344+00:00 | INFO  | --- FILE: 2026_11_07_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.477359+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_07_NHL_puck_line.csv (12 accepted rows)
-2026-12-28T14:00:10.477395+00:00 | INFO  | --- FILE: 2026_11_08_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.489228+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_08_NHL_puck_line.csv (6 accepted rows)
-2026-12-28T14:00:10.489256+00:00 | INFO  | --- FILE: 2026_11_09_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.500644+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_09_NHL_puck_line.csv (3 accepted rows)
-2026-12-28T14:00:10.500673+00:00 | INFO  | --- FILE: 2026_11_10_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.512529+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_10_NHL_puck_line.csv (7 accepted rows)
-2026-12-28T14:00:10.512563+00:00 | INFO  | --- FILE: 2026_11_11_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.524283+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_11_NHL_puck_line.csv (6 accepted rows)
-2026-12-28T14:00:10.524313+00:00 | INFO  | --- FILE: 2026_11_12_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.536448+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_12_NHL_puck_line.csv (11 accepted rows)
-2026-12-28T14:00:10.536477+00:00 | INFO  | --- FILE: 2026_11_13_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.547797+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_13_NHL_puck_line.csv (2 accepted rows)
-2026-12-28T14:00:10.547827+00:00 | INFO  | --- FILE: 2026_11_14_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.560222+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_14_NHL_puck_line.csv (14 accepted rows)
-2026-12-28T14:00:10.560251+00:00 | INFO  | --- FILE: 2026_11_15_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.571959+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_15_NHL_puck_line.csv (5 accepted rows)
-2026-12-28T14:00:10.571987+00:00 | INFO  | --- FILE: 2026_11_16_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.583210+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_16_NHL_puck_line.csv (2 accepted rows)
-2026-12-28T14:00:10.583239+00:00 | INFO  | --- FILE: 2026_11_17_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.595403+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_17_NHL_puck_line.csv (11 accepted rows)
-2026-12-28T14:00:10.595433+00:00 | INFO  | --- FILE: 2026_11_18_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.606958+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_18_NHL_puck_line.csv (3 accepted rows)
-2026-12-28T14:00:10.606990+00:00 | INFO  | --- FILE: 2026_11_19_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.619264+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_19_NHL_puck_line.csv (12 accepted rows)
-2026-12-28T14:00:10.619292+00:00 | INFO  | --- FILE: 2026_11_21_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.631659+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_21_NHL_puck_line.csv (14 accepted rows)
-2026-12-28T14:00:10.631688+00:00 | INFO  | --- FILE: 2026_11_22_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.643708+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_22_NHL_puck_line.csv (5 accepted rows)
-2026-12-28T14:00:10.643767+00:00 | INFO  | --- FILE: 2026_11_23_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.656534+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_23_NHL_puck_line.csv (7 accepted rows)
-2026-12-28T14:00:10.656567+00:00 | INFO  | --- FILE: 2026_11_24_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.668647+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_24_NHL_puck_line.csv (1 accepted rows)
-2026-12-28T14:00:10.668681+00:00 | INFO  | --- FILE: 2026_11_25_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.682039+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_25_NHL_puck_line.csv (14 accepted rows)
-2026-12-28T14:00:10.682075+00:00 | INFO  | --- FILE: 2026_11_27_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.695565+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_27_NHL_puck_line.csv (15 accepted rows)
-2026-12-28T14:00:10.695599+00:00 | INFO  | --- FILE: 2026_11_28_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.708562+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_28_NHL_puck_line.csv (13 accepted rows)
-2026-12-28T14:00:10.708603+00:00 | INFO  | --- FILE: 2026_11_29_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.722401+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_29_NHL_puck_line.csv (2 accepted rows)
-2026-12-28T14:00:10.722439+00:00 | INFO  | --- FILE: 2026_11_30_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.735674+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_30_NHL_puck_line.csv (6 accepted rows)
-2026-12-28T14:00:10.735709+00:00 | INFO  | --- FILE: 2026_12_01_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.748928+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_01_NHL_puck_line.csv (9 accepted rows)
-2026-12-28T14:00:10.748964+00:00 | INFO  | --- FILE: 2026_12_02_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.760873+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_02_NHL_puck_line.csv (3 accepted rows)
-2026-12-28T14:00:10.760908+00:00 | INFO  | --- FILE: 2026_12_03_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.773801+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_03_NHL_puck_line.csv (12 accepted rows)
-2026-12-28T14:00:10.773836+00:00 | INFO  | --- FILE: 2026_12_04_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.786123+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_04_NHL_puck_line.csv (4 accepted rows)
-2026-12-28T14:00:10.786158+00:00 | INFO  | --- FILE: 2026_12_05_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.798903+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_05_NHL_puck_line.csv (12 accepted rows)
-2026-12-28T14:00:10.798937+00:00 | INFO  | --- FILE: 2026_12_06_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.810540+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_06_NHL_puck_line.csv (6 accepted rows)
-2026-12-28T14:00:10.810573+00:00 | INFO  | --- FILE: 2026_12_07_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.822441+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_07_NHL_puck_line.csv (4 accepted rows)
-2026-12-28T14:00:10.822473+00:00 | INFO  | --- FILE: 2026_12_08_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.835053+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_08_NHL_puck_line.csv (10 accepted rows)
-2026-12-28T14:00:10.835086+00:00 | INFO  | --- FILE: 2026_12_09_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.847159+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_09_NHL_puck_line.csv (3 accepted rows)
-2026-12-28T14:00:10.847192+00:00 | INFO  | --- FILE: 2026_12_13_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.859713+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_13_NHL_puck_line.csv (4 accepted rows)
-2026-12-28T14:00:10.859779+00:00 | INFO  | --- FILE: 2026_12_14_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.872512+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_14_NHL_puck_line.csv (5 accepted rows)
-2026-12-28T14:00:10.872547+00:00 | INFO  | --- FILE: 2026_12_15_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.885931+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_15_NHL_puck_line.csv (10 accepted rows)
-2026-12-28T14:00:10.885968+00:00 | INFO  | --- FILE: 2026_12_16_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.898388+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_16_NHL_puck_line.csv (4 accepted rows)
-2026-12-28T14:00:10.898422+00:00 | INFO  | --- FILE: 2026_12_17_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.911087+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_17_NHL_puck_line.csv (8 accepted rows)
-2026-12-28T14:00:10.911123+00:00 | INFO  | --- FILE: 2026_12_18_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.923811+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_18_NHL_puck_line.csv (8 accepted rows)
-2026-12-28T14:00:10.923846+00:00 | INFO  | --- FILE: 2026_12_19_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.937080+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_19_NHL_puck_line.csv (9 accepted rows)
-2026-12-28T14:00:10.937117+00:00 | INFO  | --- FILE: 2026_12_20_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.950268+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_20_NHL_puck_line.csv (9 accepted rows)
-2026-12-28T14:00:10.950304+00:00 | INFO  | --- FILE: 2026_12_21_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.962747+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_21_NHL_puck_line.csv (5 accepted rows)
-2026-12-28T14:00:10.962785+00:00 | INFO  | --- FILE: 2026_12_22_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.976919+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_22_NHL_puck_line.csv (11 accepted rows)
-2026-12-28T14:00:10.976957+00:00 | INFO  | --- FILE: 2026_12_26_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:10.990465+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_26_NHL_puck_line.csv (11 accepted rows)
-2026-12-28T14:00:10.990502+00:00 | INFO  | --- FILE: 2026_12_27_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:11.004777+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_27_NHL_puck_line.csv (7 accepted rows)
-2026-12-28T14:00:11.004816+00:00 | INFO  | --- FILE: 2026_12_28_NHL_puck_line.csv market=puck_line
-2026-12-28T14:00:11.018679+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_28_NHL_puck_line.csv (7 accepted rows)
-2026-12-28T14:00:11.019477+00:00 | INFO  | --- FILE: 2026_09_29_NHL_total.csv market=total
-2026-12-28T14:00:11.052696+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_09_29_NHL_total.csv (5 accepted rows)
-2026-12-28T14:00:11.052767+00:00 | INFO  | --- FILE: 2026_09_30_NHL_total.csv market=total
-2026-12-28T14:00:11.066177+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_09_30_NHL_total.csv (3 accepted rows)
-2026-12-28T14:00:11.066215+00:00 | INFO  | --- FILE: 2026_10_01_NHL_total.csv market=total
-2026-12-28T14:00:11.079542+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_01_NHL_total.csv (8 accepted rows)
-2026-12-28T14:00:11.079594+00:00 | INFO  | --- FILE: 2026_10_02_NHL_total.csv market=total
-2026-12-28T14:00:11.093553+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_02_NHL_total.csv (5 accepted rows)
-2026-12-28T14:00:11.093591+00:00 | INFO  | --- FILE: 2026_10_03_NHL_total.csv market=total
-2026-12-28T14:00:11.107674+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_03_NHL_total.csv (13 accepted rows)
-2026-12-28T14:00:11.107713+00:00 | INFO  | --- FILE: 2026_10_04_NHL_total.csv market=total
-2026-12-28T14:00:11.121474+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_04_NHL_total.csv (5 accepted rows)
-2026-12-28T14:00:11.121512+00:00 | INFO  | --- FILE: 2026_10_05_NHL_total.csv market=total
-2026-12-28T14:00:11.135342+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_05_NHL_total.csv (4 accepted rows)
-2026-12-28T14:00:11.135381+00:00 | INFO  | --- FILE: 2026_10_06_NHL_total.csv market=total
-2026-12-28T14:00:11.148216+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_06_NHL_total.csv (9 accepted rows)
-2026-12-28T14:00:11.148258+00:00 | INFO  | --- FILE: 2026_10_07_NHL_total.csv market=total
-2026-12-28T14:00:11.162308+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_07_NHL_total.csv (3 accepted rows)
-2026-12-28T14:00:11.162346+00:00 | INFO  | --- FILE: 2026_10_08_NHL_total.csv market=total
-2026-12-28T14:00:11.175400+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_08_NHL_total.csv (10 accepted rows)
-2026-12-28T14:00:11.175436+00:00 | INFO  | --- FILE: 2026_10_09_NHL_total.csv market=total
-2026-12-28T14:00:11.188911+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_09_NHL_total.csv (4 accepted rows)
-2026-12-28T14:00:11.188953+00:00 | INFO  | --- FILE: 2026_10_10_NHL_total.csv market=total
-2026-12-28T14:00:11.203280+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_10_NHL_total.csv (14 accepted rows)
-2026-12-28T14:00:11.203324+00:00 | INFO  | --- FILE: 2026_10_11_NHL_total.csv market=total
-2026-12-28T14:00:11.216651+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_11_NHL_total.csv (3 accepted rows)
-2026-12-28T14:00:11.216687+00:00 | INFO  | --- FILE: 2026_10_12_NHL_total.csv market=total
-2026-12-28T14:00:11.229202+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_12_NHL_total.csv (3 accepted rows)
-2026-12-28T14:00:11.229239+00:00 | INFO  | --- FILE: 2026_10_13_NHL_total.csv market=total
-2026-12-28T14:00:11.243558+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_13_NHL_total.csv (16 accepted rows)
-2026-12-28T14:00:11.243593+00:00 | INFO  | --- FILE: 2026_10_14_NHL_total.csv market=total
-2026-12-28T14:00:11.256106+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_14_NHL_total.csv (2 accepted rows)
-2026-12-28T14:00:11.256144+00:00 | INFO  | --- FILE: 2026_10_15_NHL_total.csv market=total
-2026-12-28T14:00:11.269778+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_15_NHL_total.csv (11 accepted rows)
-2026-12-28T14:00:11.269819+00:00 | INFO  | --- FILE: 2026_10_16_NHL_total.csv market=total
-2026-12-28T14:00:11.282670+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_16_NHL_total.csv (2 accepted rows)
-2026-12-28T14:00:11.282708+00:00 | INFO  | --- FILE: 2026_10_17_NHL_total.csv market=total
-2026-12-28T14:00:11.296881+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_17_NHL_total.csv (14 accepted rows)
-2026-12-28T14:00:11.296919+00:00 | INFO  | --- FILE: 2026_10_18_NHL_total.csv market=total
-2026-12-28T14:00:11.309658+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_18_NHL_total.csv (2 accepted rows)
-2026-12-28T14:00:11.309695+00:00 | INFO  | --- FILE: 2026_10_19_NHL_total.csv market=total
-2026-12-28T14:00:11.321892+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_19_NHL_total.csv (4 accepted rows)
-2026-12-28T14:00:11.321926+00:00 | INFO  | --- FILE: 2026_10_20_NHL_total.csv market=total
-2026-12-28T14:00:11.335092+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_20_NHL_total.csv (11 accepted rows)
-2026-12-28T14:00:11.335129+00:00 | INFO  | --- FILE: 2026_10_21_NHL_total.csv market=total
-2026-12-28T14:00:11.347625+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_21_NHL_total.csv (2 accepted rows)
-2026-12-28T14:00:11.347661+00:00 | INFO  | --- FILE: 2026_10_22_NHL_total.csv market=total
-2026-12-28T14:00:11.361384+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_22_NHL_total.csv (12 accepted rows)
-2026-12-28T14:00:11.361423+00:00 | INFO  | --- FILE: 2026_10_23_NHL_total.csv market=total
-2026-12-28T14:00:11.373412+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_23_NHL_total.csv (2 accepted rows)
-2026-12-28T14:00:11.373459+00:00 | INFO  | --- FILE: 2026_10_24_NHL_total.csv market=total
-2026-12-28T14:00:11.386315+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_24_NHL_total.csv (12 accepted rows)
-2026-12-28T14:00:11.386351+00:00 | INFO  | --- FILE: 2026_10_25_NHL_total.csv market=total
-2026-12-28T14:00:11.399032+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_25_NHL_total.csv (5 accepted rows)
-2026-12-28T14:00:11.399066+00:00 | INFO  | --- FILE: 2026_10_26_NHL_total.csv market=total
-2026-12-28T14:00:11.411151+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_26_NHL_total.csv (3 accepted rows)
-2026-12-28T14:00:11.411184+00:00 | INFO  | --- FILE: 2026_10_27_NHL_total.csv market=total
-2026-12-28T14:00:11.424846+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_27_NHL_total.csv (11 accepted rows)
-2026-12-28T14:00:11.424885+00:00 | INFO  | --- FILE: 2026_10_28_NHL_total.csv market=total
-2026-12-28T14:00:11.437917+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_28_NHL_total.csv (4 accepted rows)
-2026-12-28T14:00:11.437956+00:00 | INFO  | --- FILE: 2026_10_29_NHL_total.csv market=total
-2026-12-28T14:00:11.451513+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_29_NHL_total.csv (11 accepted rows)
-2026-12-28T14:00:11.451551+00:00 | INFO  | --- FILE: 2026_10_30_NHL_total.csv market=total
-2026-12-28T14:00:11.463667+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_30_NHL_total.csv (3 accepted rows)
-2026-12-28T14:00:11.463706+00:00 | INFO  | --- FILE: 2026_10_31_NHL_total.csv market=total
-2026-12-28T14:00:11.477360+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_31_NHL_total.csv (10 accepted rows)
-2026-12-28T14:00:11.477399+00:00 | INFO  | --- FILE: 2026_11_01_NHL_total.csv market=total
-2026-12-28T14:00:11.490932+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_01_NHL_total.csv (5 accepted rows)
-2026-12-28T14:00:11.490968+00:00 | INFO  | --- FILE: 2026_11_02_NHL_total.csv market=total
-2026-12-28T14:00:11.503467+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_02_NHL_total.csv (4 accepted rows)
-2026-12-28T14:00:11.503503+00:00 | INFO  | --- FILE: 2026_11_03_NHL_total.csv market=total
-2026-12-28T14:00:11.517146+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_03_NHL_total.csv (11 accepted rows)
-2026-12-28T14:00:11.517187+00:00 | INFO  | --- FILE: 2026_11_04_NHL_total.csv market=total
-2026-12-28T14:00:11.530672+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_04_NHL_total.csv (4 accepted rows)
-2026-12-28T14:00:11.530708+00:00 | INFO  | --- FILE: 2026_11_05_NHL_total.csv market=total
-2026-12-28T14:00:11.544128+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_05_NHL_total.csv (11 accepted rows)
-2026-12-28T14:00:11.544166+00:00 | INFO  | --- FILE: 2026_11_06_NHL_total.csv market=total
-2026-12-28T14:00:11.557069+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_06_NHL_total.csv (3 accepted rows)
-2026-12-28T14:00:11.557112+00:00 | INFO  | --- FILE: 2026_11_07_NHL_total.csv market=total
-2026-12-28T14:00:11.570584+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_07_NHL_total.csv (12 accepted rows)
-2026-12-28T14:00:11.570621+00:00 | INFO  | --- FILE: 2026_11_08_NHL_total.csv market=total
-2026-12-28T14:00:11.583356+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_08_NHL_total.csv (6 accepted rows)
-2026-12-28T14:00:11.583390+00:00 | INFO  | --- FILE: 2026_11_09_NHL_total.csv market=total
-2026-12-28T14:00:11.596647+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_09_NHL_total.csv (3 accepted rows)
-2026-12-28T14:00:11.596684+00:00 | INFO  | --- FILE: 2026_11_10_NHL_total.csv market=total
-2026-12-28T14:00:11.609927+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_10_NHL_total.csv (7 accepted rows)
-2026-12-28T14:00:11.609968+00:00 | INFO  | --- FILE: 2026_11_11_NHL_total.csv market=total
-2026-12-28T14:00:11.623655+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_11_NHL_total.csv (6 accepted rows)
-2026-12-28T14:00:11.623694+00:00 | INFO  | --- FILE: 2026_11_12_NHL_total.csv market=total
-2026-12-28T14:00:11.658047+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_12_NHL_total.csv (11 accepted rows)
-2026-12-28T14:00:11.658089+00:00 | INFO  | --- FILE: 2026_11_13_NHL_total.csv market=total
-2026-12-28T14:00:11.671853+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_13_NHL_total.csv (2 accepted rows)
-2026-12-28T14:00:11.671891+00:00 | INFO  | --- FILE: 2026_11_14_NHL_total.csv market=total
-2026-12-28T14:00:11.685374+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_14_NHL_total.csv (14 accepted rows)
-2026-12-28T14:00:11.685412+00:00 | INFO  | --- FILE: 2026_11_15_NHL_total.csv market=total
-2026-12-28T14:00:11.699689+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_15_NHL_total.csv (5 accepted rows)
-2026-12-28T14:00:11.699753+00:00 | INFO  | --- FILE: 2026_11_16_NHL_total.csv market=total
-2026-12-28T14:00:11.711900+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_16_NHL_total.csv (2 accepted rows)
-2026-12-28T14:00:11.711934+00:00 | INFO  | --- FILE: 2026_11_17_NHL_total.csv market=total
-2026-12-28T14:00:11.725940+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_17_NHL_total.csv (11 accepted rows)
-2026-12-28T14:00:11.725978+00:00 | INFO  | --- FILE: 2026_11_18_NHL_total.csv market=total
-2026-12-28T14:00:11.738626+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_18_NHL_total.csv (3 accepted rows)
-2026-12-28T14:00:11.738667+00:00 | INFO  | --- FILE: 2026_11_19_NHL_total.csv market=total
-2026-12-28T14:00:11.753458+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_19_NHL_total.csv (12 accepted rows)
-2026-12-28T14:00:11.753503+00:00 | INFO  | --- FILE: 2026_11_21_NHL_total.csv market=total
-2026-12-28T14:00:11.767130+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_21_NHL_total.csv (14 accepted rows)
-2026-12-28T14:00:11.767169+00:00 | INFO  | --- FILE: 2026_11_22_NHL_total.csv market=total
-2026-12-28T14:00:11.780973+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_22_NHL_total.csv (5 accepted rows)
-2026-12-28T14:00:11.781010+00:00 | INFO  | --- FILE: 2026_11_23_NHL_total.csv market=total
-2026-12-28T14:00:11.794385+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_23_NHL_total.csv (7 accepted rows)
-2026-12-28T14:00:11.794425+00:00 | INFO  | --- FILE: 2026_11_24_NHL_total.csv market=total
-2026-12-28T14:00:11.806988+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_24_NHL_total.csv (1 accepted rows)
-2026-12-28T14:00:11.807027+00:00 | INFO  | --- FILE: 2026_11_25_NHL_total.csv market=total
-2026-12-28T14:00:11.820801+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_25_NHL_total.csv (14 accepted rows)
-2026-12-28T14:00:11.820844+00:00 | INFO  | --- FILE: 2026_11_27_NHL_total.csv market=total
-2026-12-28T14:00:11.836228+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_27_NHL_total.csv (15 accepted rows)
-2026-12-28T14:00:11.836272+00:00 | INFO  | --- FILE: 2026_11_28_NHL_total.csv market=total
-2026-12-28T14:00:11.850586+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_28_NHL_total.csv (13 accepted rows)
-2026-12-28T14:00:11.850628+00:00 | INFO  | --- FILE: 2026_11_29_NHL_total.csv market=total
-2026-12-28T14:00:11.864227+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_29_NHL_total.csv (2 accepted rows)
-2026-12-28T14:00:11.864265+00:00 | INFO  | --- FILE: 2026_11_30_NHL_total.csv market=total
-2026-12-28T14:00:11.878462+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_30_NHL_total.csv (6 accepted rows)
-2026-12-28T14:00:11.878502+00:00 | INFO  | --- FILE: 2026_12_01_NHL_total.csv market=total
-2026-12-28T14:00:11.892202+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_01_NHL_total.csv (9 accepted rows)
-2026-12-28T14:00:11.892238+00:00 | INFO  | --- FILE: 2026_12_02_NHL_total.csv market=total
-2026-12-28T14:00:11.905205+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_02_NHL_total.csv (3 accepted rows)
-2026-12-28T14:00:11.905245+00:00 | INFO  | --- FILE: 2026_12_03_NHL_total.csv market=total
-2026-12-28T14:00:11.920434+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_03_NHL_total.csv (12 accepted rows)
-2026-12-28T14:00:11.920474+00:00 | INFO  | --- FILE: 2026_12_04_NHL_total.csv market=total
-2026-12-28T14:00:11.933682+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_04_NHL_total.csv (4 accepted rows)
-2026-12-28T14:00:11.933742+00:00 | INFO  | --- FILE: 2026_12_05_NHL_total.csv market=total
-2026-12-28T14:00:11.948200+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_05_NHL_total.csv (12 accepted rows)
-2026-12-28T14:00:11.948239+00:00 | INFO  | --- FILE: 2026_12_06_NHL_total.csv market=total
-2026-12-28T14:00:11.960860+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_06_NHL_total.csv (6 accepted rows)
-2026-12-28T14:00:11.960896+00:00 | INFO  | --- FILE: 2026_12_07_NHL_total.csv market=total
-2026-12-28T14:00:11.973522+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_07_NHL_total.csv (4 accepted rows)
-2026-12-28T14:00:11.973563+00:00 | INFO  | --- FILE: 2026_12_08_NHL_total.csv market=total
-2026-12-28T14:00:11.987756+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_08_NHL_total.csv (10 accepted rows)
-2026-12-28T14:00:11.987799+00:00 | INFO  | --- FILE: 2026_12_09_NHL_total.csv market=total
-2026-12-28T14:00:12.000611+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_09_NHL_total.csv (3 accepted rows)
-2026-12-28T14:00:12.000651+00:00 | INFO  | --- FILE: 2026_12_13_NHL_total.csv market=total
-2026-12-28T14:00:12.014245+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_13_NHL_total.csv (4 accepted rows)
-2026-12-28T14:00:12.014286+00:00 | INFO  | --- FILE: 2026_12_14_NHL_total.csv market=total
-2026-12-28T14:00:12.026768+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_14_NHL_total.csv (5 accepted rows)
-2026-12-28T14:00:12.026810+00:00 | INFO  | --- FILE: 2026_12_15_NHL_total.csv market=total
-2026-12-28T14:00:12.040874+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_15_NHL_total.csv (11 accepted rows)
-2026-12-28T14:00:12.040914+00:00 | INFO  | --- FILE: 2026_12_16_NHL_total.csv market=total
-2026-12-28T14:00:12.053646+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_16_NHL_total.csv (4 accepted rows)
-2026-12-28T14:00:12.053684+00:00 | INFO  | --- FILE: 2026_12_17_NHL_total.csv market=total
-2026-12-28T14:00:12.066944+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_17_NHL_total.csv (8 accepted rows)
-2026-12-28T14:00:12.066987+00:00 | INFO  | --- FILE: 2026_12_18_NHL_total.csv market=total
-2026-12-28T14:00:12.080919+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_18_NHL_total.csv (8 accepted rows)
-2026-12-28T14:00:12.080958+00:00 | INFO  | --- FILE: 2026_12_19_NHL_total.csv market=total
-2026-12-28T14:00:12.094712+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_19_NHL_total.csv (9 accepted rows)
-2026-12-28T14:00:12.094769+00:00 | INFO  | --- FILE: 2026_12_20_NHL_total.csv market=total
-2026-12-28T14:00:12.107790+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_20_NHL_total.csv (9 accepted rows)
-2026-12-28T14:00:12.107826+00:00 | INFO  | --- FILE: 2026_12_21_NHL_total.csv market=total
-2026-12-28T14:00:12.121615+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_21_NHL_total.csv (5 accepted rows)
-2026-12-28T14:00:12.121652+00:00 | INFO  | --- FILE: 2026_12_22_NHL_total.csv market=total
-2026-12-28T14:00:12.136096+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_22_NHL_total.csv (11 accepted rows)
-2026-12-28T14:00:12.136135+00:00 | INFO  | --- FILE: 2026_12_26_NHL_total.csv market=total
-2026-12-28T14:00:12.150010+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_26_NHL_total.csv (11 accepted rows)
-2026-12-28T14:00:12.150049+00:00 | INFO  | --- FILE: 2026_12_27_NHL_total.csv market=total
-2026-12-28T14:00:12.164352+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_27_NHL_total.csv (7 accepted rows)
-2026-12-28T14:00:12.164391+00:00 | INFO  | --- FILE: 2026_12_28_NHL_total.csv market=total
-2026-12-28T14:00:12.178572+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_28_NHL_total.csv (7 accepted rows)
+=== compute_edges RUN 2026-12-29T14:29:46.997495+00:00 ===
+2026-12-29T14:29:46.997560+00:00 | INFO  | INPUT_DIR : /home/runner/work/hockey/hockey/docs/win/hockey/nhl/02_juice
+2026-12-29T14:29:46.997579+00:00 | INFO  | OUTPUT_DIR: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges
+2026-12-29T14:29:46.997590+00:00 | INFO  | QUARANTINE_DIR: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/errors/03_edges
+2026-12-29T14:29:47.034395+00:00 | INFO  | --- FILE: 2026_09_29_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.054564+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_09_29_NHL_moneyline.csv (5 accepted rows)
+2026-12-29T14:29:47.054594+00:00 | INFO  | --- FILE: 2026_09_30_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.068385+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_09_30_NHL_moneyline.csv (3 accepted rows)
+2026-12-29T14:29:47.068415+00:00 | INFO  | --- FILE: 2026_10_01_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.083106+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_01_NHL_moneyline.csv (8 accepted rows)
+2026-12-29T14:29:47.083130+00:00 | INFO  | --- FILE: 2026_10_02_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.098539+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_02_NHL_moneyline.csv (5 accepted rows)
+2026-12-29T14:29:47.098565+00:00 | INFO  | --- FILE: 2026_10_03_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.113372+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_03_NHL_moneyline.csv (13 accepted rows)
+2026-12-29T14:29:47.113396+00:00 | INFO  | --- FILE: 2026_10_04_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.127120+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_04_NHL_moneyline.csv (5 accepted rows)
+2026-12-29T14:29:47.127145+00:00 | INFO  | --- FILE: 2026_10_05_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.139549+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_05_NHL_moneyline.csv (4 accepted rows)
+2026-12-29T14:29:47.139577+00:00 | INFO  | --- FILE: 2026_10_06_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.152138+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_06_NHL_moneyline.csv (9 accepted rows)
+2026-12-29T14:29:47.152163+00:00 | INFO  | --- FILE: 2026_10_07_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.163725+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_07_NHL_moneyline.csv (3 accepted rows)
+2026-12-29T14:29:47.163748+00:00 | INFO  | --- FILE: 2026_10_08_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.176198+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_08_NHL_moneyline.csv (10 accepted rows)
+2026-12-29T14:29:47.176223+00:00 | INFO  | --- FILE: 2026_10_09_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.188081+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_09_NHL_moneyline.csv (4 accepted rows)
+2026-12-29T14:29:47.188105+00:00 | INFO  | --- FILE: 2026_10_10_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.201225+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_10_NHL_moneyline.csv (14 accepted rows)
+2026-12-29T14:29:47.201257+00:00 | INFO  | --- FILE: 2026_10_11_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.213446+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_11_NHL_moneyline.csv (3 accepted rows)
+2026-12-29T14:29:47.213469+00:00 | INFO  | --- FILE: 2026_10_12_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.225520+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_12_NHL_moneyline.csv (3 accepted rows)
+2026-12-29T14:29:47.225544+00:00 | INFO  | --- FILE: 2026_10_13_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.238533+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_13_NHL_moneyline.csv (16 accepted rows)
+2026-12-29T14:29:47.238559+00:00 | INFO  | --- FILE: 2026_10_14_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.250353+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_14_NHL_moneyline.csv (2 accepted rows)
+2026-12-29T14:29:47.250376+00:00 | INFO  | --- FILE: 2026_10_15_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.262795+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_15_NHL_moneyline.csv (11 accepted rows)
+2026-12-29T14:29:47.262819+00:00 | INFO  | --- FILE: 2026_10_16_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.275151+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_16_NHL_moneyline.csv (2 accepted rows)
+2026-12-29T14:29:47.275175+00:00 | INFO  | --- FILE: 2026_10_17_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.287958+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_17_NHL_moneyline.csv (14 accepted rows)
+2026-12-29T14:29:47.287982+00:00 | INFO  | --- FILE: 2026_10_18_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.300144+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_18_NHL_moneyline.csv (2 accepted rows)
+2026-12-29T14:29:47.300167+00:00 | INFO  | --- FILE: 2026_10_19_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.312382+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_19_NHL_moneyline.csv (4 accepted rows)
+2026-12-29T14:29:47.312408+00:00 | INFO  | --- FILE: 2026_10_20_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.325427+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_20_NHL_moneyline.csv (11 accepted rows)
+2026-12-29T14:29:47.325449+00:00 | INFO  | --- FILE: 2026_10_21_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.337504+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_21_NHL_moneyline.csv (2 accepted rows)
+2026-12-29T14:29:47.337528+00:00 | INFO  | --- FILE: 2026_10_22_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.350074+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_22_NHL_moneyline.csv (12 accepted rows)
+2026-12-29T14:29:47.350097+00:00 | INFO  | --- FILE: 2026_10_23_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.362089+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_23_NHL_moneyline.csv (2 accepted rows)
+2026-12-29T14:29:47.362112+00:00 | INFO  | --- FILE: 2026_10_24_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.374708+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_24_NHL_moneyline.csv (12 accepted rows)
+2026-12-29T14:29:47.374731+00:00 | INFO  | --- FILE: 2026_10_25_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.386756+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_25_NHL_moneyline.csv (5 accepted rows)
+2026-12-29T14:29:47.386782+00:00 | INFO  | --- FILE: 2026_10_26_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.398705+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_26_NHL_moneyline.csv (3 accepted rows)
+2026-12-29T14:29:47.398728+00:00 | INFO  | --- FILE: 2026_10_27_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.411041+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_27_NHL_moneyline.csv (11 accepted rows)
+2026-12-29T14:29:47.411062+00:00 | INFO  | --- FILE: 2026_10_28_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.423005+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_28_NHL_moneyline.csv (4 accepted rows)
+2026-12-29T14:29:47.423031+00:00 | INFO  | --- FILE: 2026_10_29_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.435552+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_29_NHL_moneyline.csv (11 accepted rows)
+2026-12-29T14:29:47.435578+00:00 | INFO  | --- FILE: 2026_10_30_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.447427+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_30_NHL_moneyline.csv (3 accepted rows)
+2026-12-29T14:29:47.447450+00:00 | INFO  | --- FILE: 2026_10_31_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.459978+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_31_NHL_moneyline.csv (10 accepted rows)
+2026-12-29T14:29:47.460001+00:00 | INFO  | --- FILE: 2026_11_01_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.484919+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_01_NHL_moneyline.csv (5 accepted rows)
+2026-12-29T14:29:47.484942+00:00 | INFO  | --- FILE: 2026_11_02_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.497122+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_02_NHL_moneyline.csv (4 accepted rows)
+2026-12-29T14:29:47.497146+00:00 | INFO  | --- FILE: 2026_11_03_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.509619+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_03_NHL_moneyline.csv (11 accepted rows)
+2026-12-29T14:29:47.509644+00:00 | INFO  | --- FILE: 2026_11_04_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.521500+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_04_NHL_moneyline.csv (4 accepted rows)
+2026-12-29T14:29:47.521523+00:00 | INFO  | --- FILE: 2026_11_05_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.534155+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_05_NHL_moneyline.csv (11 accepted rows)
+2026-12-29T14:29:47.534178+00:00 | INFO  | --- FILE: 2026_11_06_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.545885+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_06_NHL_moneyline.csv (3 accepted rows)
+2026-12-29T14:29:47.545908+00:00 | INFO  | --- FILE: 2026_11_07_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.558644+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_07_NHL_moneyline.csv (12 accepted rows)
+2026-12-29T14:29:47.558667+00:00 | INFO  | --- FILE: 2026_11_08_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.570791+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_08_NHL_moneyline.csv (6 accepted rows)
+2026-12-29T14:29:47.570814+00:00 | INFO  | --- FILE: 2026_11_09_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.582832+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_09_NHL_moneyline.csv (3 accepted rows)
+2026-12-29T14:29:47.582882+00:00 | INFO  | --- FILE: 2026_11_10_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.595162+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_10_NHL_moneyline.csv (7 accepted rows)
+2026-12-29T14:29:47.595186+00:00 | INFO  | --- FILE: 2026_11_11_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.607284+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_11_NHL_moneyline.csv (6 accepted rows)
+2026-12-29T14:29:47.607306+00:00 | INFO  | --- FILE: 2026_11_12_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.620046+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_12_NHL_moneyline.csv (11 accepted rows)
+2026-12-29T14:29:47.620069+00:00 | INFO  | --- FILE: 2026_11_13_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.631953+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_13_NHL_moneyline.csv (2 accepted rows)
+2026-12-29T14:29:47.631978+00:00 | INFO  | --- FILE: 2026_11_14_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.644794+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_14_NHL_moneyline.csv (14 accepted rows)
+2026-12-29T14:29:47.644817+00:00 | INFO  | --- FILE: 2026_11_15_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.656808+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_15_NHL_moneyline.csv (5 accepted rows)
+2026-12-29T14:29:47.656854+00:00 | INFO  | --- FILE: 2026_11_16_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.668393+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_16_NHL_moneyline.csv (2 accepted rows)
+2026-12-29T14:29:47.668418+00:00 | INFO  | --- FILE: 2026_11_17_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.681159+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_17_NHL_moneyline.csv (11 accepted rows)
+2026-12-29T14:29:47.681181+00:00 | INFO  | --- FILE: 2026_11_18_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.693183+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_18_NHL_moneyline.csv (3 accepted rows)
+2026-12-29T14:29:47.693207+00:00 | INFO  | --- FILE: 2026_11_19_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.705681+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_19_NHL_moneyline.csv (12 accepted rows)
+2026-12-29T14:29:47.705705+00:00 | INFO  | --- FILE: 2026_11_21_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.718632+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_21_NHL_moneyline.csv (14 accepted rows)
+2026-12-29T14:29:47.718655+00:00 | INFO  | --- FILE: 2026_11_22_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.730877+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_22_NHL_moneyline.csv (5 accepted rows)
+2026-12-29T14:29:47.730900+00:00 | INFO  | --- FILE: 2026_11_23_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.743045+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_23_NHL_moneyline.csv (7 accepted rows)
+2026-12-29T14:29:47.743068+00:00 | INFO  | --- FILE: 2026_11_24_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.754664+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_24_NHL_moneyline.csv (1 accepted rows)
+2026-12-29T14:29:47.754687+00:00 | INFO  | --- FILE: 2026_11_25_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.767407+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_25_NHL_moneyline.csv (14 accepted rows)
+2026-12-29T14:29:47.767431+00:00 | INFO  | --- FILE: 2026_11_27_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.780594+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_27_NHL_moneyline.csv (15 accepted rows)
+2026-12-29T14:29:47.780617+00:00 | INFO  | --- FILE: 2026_11_28_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.793102+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_28_NHL_moneyline.csv (13 accepted rows)
+2026-12-29T14:29:47.793126+00:00 | INFO  | --- FILE: 2026_11_29_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.804917+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_29_NHL_moneyline.csv (2 accepted rows)
+2026-12-29T14:29:47.804940+00:00 | INFO  | --- FILE: 2026_11_30_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.818011+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_30_NHL_moneyline.csv (6 accepted rows)
+2026-12-29T14:29:47.818035+00:00 | INFO  | --- FILE: 2026_12_01_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.830544+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_01_NHL_moneyline.csv (9 accepted rows)
+2026-12-29T14:29:47.830567+00:00 | INFO  | --- FILE: 2026_12_02_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.842536+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_02_NHL_moneyline.csv (3 accepted rows)
+2026-12-29T14:29:47.842559+00:00 | INFO  | --- FILE: 2026_12_03_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.855011+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_03_NHL_moneyline.csv (12 accepted rows)
+2026-12-29T14:29:47.855034+00:00 | INFO  | --- FILE: 2026_12_04_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.866983+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_04_NHL_moneyline.csv (4 accepted rows)
+2026-12-29T14:29:47.867006+00:00 | INFO  | --- FILE: 2026_12_05_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.879929+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_05_NHL_moneyline.csv (12 accepted rows)
+2026-12-29T14:29:47.879951+00:00 | INFO  | --- FILE: 2026_12_06_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.891473+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_06_NHL_moneyline.csv (6 accepted rows)
+2026-12-29T14:29:47.891495+00:00 | INFO  | --- FILE: 2026_12_07_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.903644+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_07_NHL_moneyline.csv (4 accepted rows)
+2026-12-29T14:29:47.903668+00:00 | INFO  | --- FILE: 2026_12_08_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.916281+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_08_NHL_moneyline.csv (10 accepted rows)
+2026-12-29T14:29:47.916304+00:00 | INFO  | --- FILE: 2026_12_09_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.928171+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_09_NHL_moneyline.csv (3 accepted rows)
+2026-12-29T14:29:47.928194+00:00 | INFO  | --- FILE: 2026_12_13_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.940010+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_13_NHL_moneyline.csv (4 accepted rows)
+2026-12-29T14:29:47.940034+00:00 | INFO  | --- FILE: 2026_12_14_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.951977+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_14_NHL_moneyline.csv (5 accepted rows)
+2026-12-29T14:29:47.951999+00:00 | INFO  | --- FILE: 2026_12_15_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.964370+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_15_NHL_moneyline.csv (11 accepted rows)
+2026-12-29T14:29:47.964391+00:00 | INFO  | --- FILE: 2026_12_16_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.976199+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_16_NHL_moneyline.csv (4 accepted rows)
+2026-12-29T14:29:47.976222+00:00 | INFO  | --- FILE: 2026_12_17_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:47.988261+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_17_NHL_moneyline.csv (8 accepted rows)
+2026-12-29T14:29:47.988283+00:00 | INFO  | --- FILE: 2026_12_18_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:48.000481+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_18_NHL_moneyline.csv (8 accepted rows)
+2026-12-29T14:29:48.000503+00:00 | INFO  | --- FILE: 2026_12_19_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:48.012826+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_19_NHL_moneyline.csv (9 accepted rows)
+2026-12-29T14:29:48.012872+00:00 | INFO  | --- FILE: 2026_12_20_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:48.037864+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_20_NHL_moneyline.csv (9 accepted rows)
+2026-12-29T14:29:48.037892+00:00 | INFO  | --- FILE: 2026_12_21_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:48.050288+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_21_NHL_moneyline.csv (5 accepted rows)
+2026-12-29T14:29:48.050311+00:00 | INFO  | --- FILE: 2026_12_22_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:48.062665+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_22_NHL_moneyline.csv (11 accepted rows)
+2026-12-29T14:29:48.062688+00:00 | INFO  | --- FILE: 2026_12_26_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:48.075188+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_26_NHL_moneyline.csv (11 accepted rows)
+2026-12-29T14:29:48.075212+00:00 | INFO  | --- FILE: 2026_12_27_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:48.087518+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_27_NHL_moneyline.csv (7 accepted rows)
+2026-12-29T14:29:48.087541+00:00 | INFO  | --- FILE: 2026_12_28_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:48.099704+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_28_NHL_moneyline.csv (7 accepted rows)
+2026-12-29T14:29:48.099726+00:00 | INFO  | --- FILE: 2026_12_29_NHL_moneyline.csv market=moneyline
+2026-12-29T14:29:48.112220+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_29_NHL_moneyline.csv (11 accepted rows)
+2026-12-29T14:29:48.112901+00:00 | INFO  | --- FILE: 2026_09_29_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.124752+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_09_29_NHL_puck_line.csv (5 accepted rows)
+2026-12-29T14:29:48.124775+00:00 | INFO  | --- FILE: 2026_09_30_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.137186+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_09_30_NHL_puck_line.csv (3 accepted rows)
+2026-12-29T14:29:48.137209+00:00 | INFO  | --- FILE: 2026_10_01_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.149677+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_01_NHL_puck_line.csv (8 accepted rows)
+2026-12-29T14:29:48.149699+00:00 | INFO  | --- FILE: 2026_10_02_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.161522+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_02_NHL_puck_line.csv (5 accepted rows)
+2026-12-29T14:29:48.161546+00:00 | INFO  | --- FILE: 2026_10_03_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.174130+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_03_NHL_puck_line.csv (13 accepted rows)
+2026-12-29T14:29:48.174152+00:00 | INFO  | --- FILE: 2026_10_04_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.186346+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_04_NHL_puck_line.csv (5 accepted rows)
+2026-12-29T14:29:48.186370+00:00 | INFO  | --- FILE: 2026_10_05_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.198444+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_05_NHL_puck_line.csv (4 accepted rows)
+2026-12-29T14:29:48.198468+00:00 | INFO  | --- FILE: 2026_10_06_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.210633+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_06_NHL_puck_line.csv (9 accepted rows)
+2026-12-29T14:29:48.210656+00:00 | INFO  | --- FILE: 2026_10_07_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.222647+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_07_NHL_puck_line.csv (3 accepted rows)
+2026-12-29T14:29:48.222671+00:00 | INFO  | --- FILE: 2026_10_08_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.235540+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_08_NHL_puck_line.csv (10 accepted rows)
+2026-12-29T14:29:48.235566+00:00 | INFO  | --- FILE: 2026_10_09_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.247383+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_09_NHL_puck_line.csv (4 accepted rows)
+2026-12-29T14:29:48.247408+00:00 | INFO  | --- FILE: 2026_10_10_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.260091+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_10_NHL_puck_line.csv (14 accepted rows)
+2026-12-29T14:29:48.260114+00:00 | INFO  | --- FILE: 2026_10_11_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.272021+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_11_NHL_puck_line.csv (3 accepted rows)
+2026-12-29T14:29:48.272045+00:00 | INFO  | --- FILE: 2026_10_12_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.283871+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_12_NHL_puck_line.csv (3 accepted rows)
+2026-12-29T14:29:48.283896+00:00 | INFO  | --- FILE: 2026_10_13_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.296795+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_13_NHL_puck_line.csv (16 accepted rows)
+2026-12-29T14:29:48.296817+00:00 | INFO  | --- FILE: 2026_10_14_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.308606+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_14_NHL_puck_line.csv (2 accepted rows)
+2026-12-29T14:29:48.308628+00:00 | INFO  | --- FILE: 2026_10_15_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.321137+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_15_NHL_puck_line.csv (11 accepted rows)
+2026-12-29T14:29:48.321160+00:00 | INFO  | --- FILE: 2026_10_16_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.333259+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_16_NHL_puck_line.csv (2 accepted rows)
+2026-12-29T14:29:48.333283+00:00 | INFO  | --- FILE: 2026_10_17_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.346138+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_17_NHL_puck_line.csv (14 accepted rows)
+2026-12-29T14:29:48.346161+00:00 | INFO  | --- FILE: 2026_10_18_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.358093+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_18_NHL_puck_line.csv (2 accepted rows)
+2026-12-29T14:29:48.358118+00:00 | INFO  | --- FILE: 2026_10_19_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.370291+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_19_NHL_puck_line.csv (4 accepted rows)
+2026-12-29T14:29:48.370313+00:00 | INFO  | --- FILE: 2026_10_20_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.382975+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_20_NHL_puck_line.csv (11 accepted rows)
+2026-12-29T14:29:48.382999+00:00 | INFO  | --- FILE: 2026_10_21_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.394943+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_21_NHL_puck_line.csv (2 accepted rows)
+2026-12-29T14:29:48.394967+00:00 | INFO  | --- FILE: 2026_10_22_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.407627+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_22_NHL_puck_line.csv (12 accepted rows)
+2026-12-29T14:29:48.407650+00:00 | INFO  | --- FILE: 2026_10_23_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.419540+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_23_NHL_puck_line.csv (2 accepted rows)
+2026-12-29T14:29:48.419564+00:00 | INFO  | --- FILE: 2026_10_24_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.432473+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_24_NHL_puck_line.csv (12 accepted rows)
+2026-12-29T14:29:48.432499+00:00 | INFO  | --- FILE: 2026_10_25_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.444586+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_25_NHL_puck_line.csv (5 accepted rows)
+2026-12-29T14:29:48.444609+00:00 | INFO  | --- FILE: 2026_10_26_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.456713+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_26_NHL_puck_line.csv (3 accepted rows)
+2026-12-29T14:29:48.456737+00:00 | INFO  | --- FILE: 2026_10_27_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.469485+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_27_NHL_puck_line.csv (11 accepted rows)
+2026-12-29T14:29:48.469512+00:00 | INFO  | --- FILE: 2026_10_28_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.481430+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_28_NHL_puck_line.csv (4 accepted rows)
+2026-12-29T14:29:48.481454+00:00 | INFO  | --- FILE: 2026_10_29_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.494020+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_29_NHL_puck_line.csv (11 accepted rows)
+2026-12-29T14:29:48.494046+00:00 | INFO  | --- FILE: 2026_10_30_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.506288+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_30_NHL_puck_line.csv (3 accepted rows)
+2026-12-29T14:29:48.506312+00:00 | INFO  | --- FILE: 2026_10_31_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.518989+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_31_NHL_puck_line.csv (10 accepted rows)
+2026-12-29T14:29:48.519014+00:00 | INFO  | --- FILE: 2026_11_01_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.531972+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_01_NHL_puck_line.csv (5 accepted rows)
+2026-12-29T14:29:48.531995+00:00 | INFO  | --- FILE: 2026_11_02_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.544099+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_02_NHL_puck_line.csv (4 accepted rows)
+2026-12-29T14:29:48.544122+00:00 | INFO  | --- FILE: 2026_11_03_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.556750+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_03_NHL_puck_line.csv (11 accepted rows)
+2026-12-29T14:29:48.556774+00:00 | INFO  | --- FILE: 2026_11_04_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.568731+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_04_NHL_puck_line.csv (4 accepted rows)
+2026-12-29T14:29:48.568757+00:00 | INFO  | --- FILE: 2026_11_05_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.581676+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_05_NHL_puck_line.csv (11 accepted rows)
+2026-12-29T14:29:48.581702+00:00 | INFO  | --- FILE: 2026_11_06_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.606688+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_06_NHL_puck_line.csv (3 accepted rows)
+2026-12-29T14:29:48.606710+00:00 | INFO  | --- FILE: 2026_11_07_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.619625+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_07_NHL_puck_line.csv (12 accepted rows)
+2026-12-29T14:29:48.619651+00:00 | INFO  | --- FILE: 2026_11_08_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.631956+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_08_NHL_puck_line.csv (6 accepted rows)
+2026-12-29T14:29:48.631978+00:00 | INFO  | --- FILE: 2026_11_09_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.643902+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_09_NHL_puck_line.csv (3 accepted rows)
+2026-12-29T14:29:48.643928+00:00 | INFO  | --- FILE: 2026_11_10_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.656350+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_10_NHL_puck_line.csv (7 accepted rows)
+2026-12-29T14:29:48.656372+00:00 | INFO  | --- FILE: 2026_11_11_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.668526+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_11_NHL_puck_line.csv (6 accepted rows)
+2026-12-29T14:29:48.668550+00:00 | INFO  | --- FILE: 2026_11_12_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.681346+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_12_NHL_puck_line.csv (11 accepted rows)
+2026-12-29T14:29:48.681369+00:00 | INFO  | --- FILE: 2026_11_13_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.693370+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_13_NHL_puck_line.csv (2 accepted rows)
+2026-12-29T14:29:48.693392+00:00 | INFO  | --- FILE: 2026_11_14_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.706108+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_14_NHL_puck_line.csv (14 accepted rows)
+2026-12-29T14:29:48.706130+00:00 | INFO  | --- FILE: 2026_11_15_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.718201+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_15_NHL_puck_line.csv (5 accepted rows)
+2026-12-29T14:29:48.718224+00:00 | INFO  | --- FILE: 2026_11_16_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.730338+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_16_NHL_puck_line.csv (2 accepted rows)
+2026-12-29T14:29:48.730362+00:00 | INFO  | --- FILE: 2026_11_17_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.742955+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_17_NHL_puck_line.csv (11 accepted rows)
+2026-12-29T14:29:48.742978+00:00 | INFO  | --- FILE: 2026_11_18_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.754829+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_18_NHL_puck_line.csv (3 accepted rows)
+2026-12-29T14:29:48.754877+00:00 | INFO  | --- FILE: 2026_11_19_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.767305+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_19_NHL_puck_line.csv (12 accepted rows)
+2026-12-29T14:29:48.767327+00:00 | INFO  | --- FILE: 2026_11_21_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.780222+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_21_NHL_puck_line.csv (14 accepted rows)
+2026-12-29T14:29:48.780244+00:00 | INFO  | --- FILE: 2026_11_22_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.792118+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_22_NHL_puck_line.csv (5 accepted rows)
+2026-12-29T14:29:48.792142+00:00 | INFO  | --- FILE: 2026_11_23_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.804646+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_23_NHL_puck_line.csv (7 accepted rows)
+2026-12-29T14:29:48.804669+00:00 | INFO  | --- FILE: 2026_11_24_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.816640+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_24_NHL_puck_line.csv (1 accepted rows)
+2026-12-29T14:29:48.816670+00:00 | INFO  | --- FILE: 2026_11_25_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.830366+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_25_NHL_puck_line.csv (14 accepted rows)
+2026-12-29T14:29:48.830391+00:00 | INFO  | --- FILE: 2026_11_27_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.843220+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_27_NHL_puck_line.csv (15 accepted rows)
+2026-12-29T14:29:48.843248+00:00 | INFO  | --- FILE: 2026_11_28_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.855963+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_28_NHL_puck_line.csv (13 accepted rows)
+2026-12-29T14:29:48.855985+00:00 | INFO  | --- FILE: 2026_11_29_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.867549+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_29_NHL_puck_line.csv (2 accepted rows)
+2026-12-29T14:29:48.867572+00:00 | INFO  | --- FILE: 2026_11_30_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.879798+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_30_NHL_puck_line.csv (6 accepted rows)
+2026-12-29T14:29:48.879820+00:00 | INFO  | --- FILE: 2026_12_01_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.892313+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_01_NHL_puck_line.csv (9 accepted rows)
+2026-12-29T14:29:48.892337+00:00 | INFO  | --- FILE: 2026_12_02_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.904189+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_02_NHL_puck_line.csv (3 accepted rows)
+2026-12-29T14:29:48.904212+00:00 | INFO  | --- FILE: 2026_12_03_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.916599+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_03_NHL_puck_line.csv (12 accepted rows)
+2026-12-29T14:29:48.916620+00:00 | INFO  | --- FILE: 2026_12_04_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.928724+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_04_NHL_puck_line.csv (4 accepted rows)
+2026-12-29T14:29:48.928747+00:00 | INFO  | --- FILE: 2026_12_05_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.941803+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_05_NHL_puck_line.csv (12 accepted rows)
+2026-12-29T14:29:48.941826+00:00 | INFO  | --- FILE: 2026_12_06_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.953803+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_06_NHL_puck_line.csv (6 accepted rows)
+2026-12-29T14:29:48.953827+00:00 | INFO  | --- FILE: 2026_12_07_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.965831+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_07_NHL_puck_line.csv (4 accepted rows)
+2026-12-29T14:29:48.965881+00:00 | INFO  | --- FILE: 2026_12_08_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.978414+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_08_NHL_puck_line.csv (10 accepted rows)
+2026-12-29T14:29:48.978437+00:00 | INFO  | --- FILE: 2026_12_09_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:48.990252+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_09_NHL_puck_line.csv (3 accepted rows)
+2026-12-29T14:29:48.990275+00:00 | INFO  | --- FILE: 2026_12_13_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.002379+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_13_NHL_puck_line.csv (4 accepted rows)
+2026-12-29T14:29:49.002404+00:00 | INFO  | --- FILE: 2026_12_14_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.014615+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_14_NHL_puck_line.csv (5 accepted rows)
+2026-12-29T14:29:49.014637+00:00 | INFO  | --- FILE: 2026_12_15_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.026921+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_15_NHL_puck_line.csv (10 accepted rows)
+2026-12-29T14:29:49.026946+00:00 | INFO  | --- FILE: 2026_12_16_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.039124+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_16_NHL_puck_line.csv (4 accepted rows)
+2026-12-29T14:29:49.039153+00:00 | INFO  | --- FILE: 2026_12_17_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.051384+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_17_NHL_puck_line.csv (8 accepted rows)
+2026-12-29T14:29:49.051407+00:00 | INFO  | --- FILE: 2026_12_18_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.063770+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_18_NHL_puck_line.csv (8 accepted rows)
+2026-12-29T14:29:49.063792+00:00 | INFO  | --- FILE: 2026_12_19_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.076280+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_19_NHL_puck_line.csv (9 accepted rows)
+2026-12-29T14:29:49.076302+00:00 | INFO  | --- FILE: 2026_12_20_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.088869+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_20_NHL_puck_line.csv (9 accepted rows)
+2026-12-29T14:29:49.088895+00:00 | INFO  | --- FILE: 2026_12_21_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.101173+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_21_NHL_puck_line.csv (5 accepted rows)
+2026-12-29T14:29:49.101196+00:00 | INFO  | --- FILE: 2026_12_22_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.113595+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_22_NHL_puck_line.csv (11 accepted rows)
+2026-12-29T14:29:49.113617+00:00 | INFO  | --- FILE: 2026_12_26_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.126119+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_26_NHL_puck_line.csv (11 accepted rows)
+2026-12-29T14:29:49.126142+00:00 | INFO  | --- FILE: 2026_12_27_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.138631+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_27_NHL_puck_line.csv (7 accepted rows)
+2026-12-29T14:29:49.138654+00:00 | INFO  | --- FILE: 2026_12_28_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.163798+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_28_NHL_puck_line.csv (7 accepted rows)
+2026-12-29T14:29:49.163821+00:00 | INFO  | --- FILE: 2026_12_29_NHL_puck_line.csv market=puck_line
+2026-12-29T14:29:49.176473+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_29_NHL_puck_line.csv (11 accepted rows)
+2026-12-29T14:29:49.177129+00:00 | INFO  | --- FILE: 2026_09_29_NHL_total.csv market=total
+2026-12-29T14:29:49.189116+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_09_29_NHL_total.csv (5 accepted rows)
+2026-12-29T14:29:49.189141+00:00 | INFO  | --- FILE: 2026_09_30_NHL_total.csv market=total
+2026-12-29T14:29:49.200888+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_09_30_NHL_total.csv (3 accepted rows)
+2026-12-29T14:29:49.200912+00:00 | INFO  | --- FILE: 2026_10_01_NHL_total.csv market=total
+2026-12-29T14:29:49.213426+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_01_NHL_total.csv (8 accepted rows)
+2026-12-29T14:29:49.213447+00:00 | INFO  | --- FILE: 2026_10_02_NHL_total.csv market=total
+2026-12-29T14:29:49.225733+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_02_NHL_total.csv (5 accepted rows)
+2026-12-29T14:29:49.225756+00:00 | INFO  | --- FILE: 2026_10_03_NHL_total.csv market=total
+2026-12-29T14:29:49.238341+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_03_NHL_total.csv (13 accepted rows)
+2026-12-29T14:29:49.238363+00:00 | INFO  | --- FILE: 2026_10_04_NHL_total.csv market=total
+2026-12-29T14:29:49.250262+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_04_NHL_total.csv (5 accepted rows)
+2026-12-29T14:29:49.250286+00:00 | INFO  | --- FILE: 2026_10_05_NHL_total.csv market=total
+2026-12-29T14:29:49.262276+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_05_NHL_total.csv (4 accepted rows)
+2026-12-29T14:29:49.262299+00:00 | INFO  | --- FILE: 2026_10_06_NHL_total.csv market=total
+2026-12-29T14:29:49.274882+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_06_NHL_total.csv (9 accepted rows)
+2026-12-29T14:29:49.274906+00:00 | INFO  | --- FILE: 2026_10_07_NHL_total.csv market=total
+2026-12-29T14:29:49.286657+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_07_NHL_total.csv (3 accepted rows)
+2026-12-29T14:29:49.286680+00:00 | INFO  | --- FILE: 2026_10_08_NHL_total.csv market=total
+2026-12-29T14:29:49.299391+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_08_NHL_total.csv (10 accepted rows)
+2026-12-29T14:29:49.299414+00:00 | INFO  | --- FILE: 2026_10_09_NHL_total.csv market=total
+2026-12-29T14:29:49.311535+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_09_NHL_total.csv (4 accepted rows)
+2026-12-29T14:29:49.311558+00:00 | INFO  | --- FILE: 2026_10_10_NHL_total.csv market=total
+2026-12-29T14:29:49.324458+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_10_NHL_total.csv (14 accepted rows)
+2026-12-29T14:29:49.324481+00:00 | INFO  | --- FILE: 2026_10_11_NHL_total.csv market=total
+2026-12-29T14:29:49.336508+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_11_NHL_total.csv (3 accepted rows)
+2026-12-29T14:29:49.336530+00:00 | INFO  | --- FILE: 2026_10_12_NHL_total.csv market=total
+2026-12-29T14:29:49.348535+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_12_NHL_total.csv (3 accepted rows)
+2026-12-29T14:29:49.348557+00:00 | INFO  | --- FILE: 2026_10_13_NHL_total.csv market=total
+2026-12-29T14:29:49.361603+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_13_NHL_total.csv (16 accepted rows)
+2026-12-29T14:29:49.361626+00:00 | INFO  | --- FILE: 2026_10_14_NHL_total.csv market=total
+2026-12-29T14:29:49.373330+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_14_NHL_total.csv (2 accepted rows)
+2026-12-29T14:29:49.373357+00:00 | INFO  | --- FILE: 2026_10_15_NHL_total.csv market=total
+2026-12-29T14:29:49.385914+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_15_NHL_total.csv (11 accepted rows)
+2026-12-29T14:29:49.385938+00:00 | INFO  | --- FILE: 2026_10_16_NHL_total.csv market=total
+2026-12-29T14:29:49.397819+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_16_NHL_total.csv (2 accepted rows)
+2026-12-29T14:29:49.397867+00:00 | INFO  | --- FILE: 2026_10_17_NHL_total.csv market=total
+2026-12-29T14:29:49.410718+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_17_NHL_total.csv (14 accepted rows)
+2026-12-29T14:29:49.410743+00:00 | INFO  | --- FILE: 2026_10_18_NHL_total.csv market=total
+2026-12-29T14:29:49.422547+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_18_NHL_total.csv (2 accepted rows)
+2026-12-29T14:29:49.422570+00:00 | INFO  | --- FILE: 2026_10_19_NHL_total.csv market=total
+2026-12-29T14:29:49.434602+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_19_NHL_total.csv (4 accepted rows)
+2026-12-29T14:29:49.434625+00:00 | INFO  | --- FILE: 2026_10_20_NHL_total.csv market=total
+2026-12-29T14:29:49.447351+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_20_NHL_total.csv (11 accepted rows)
+2026-12-29T14:29:49.447374+00:00 | INFO  | --- FILE: 2026_10_21_NHL_total.csv market=total
+2026-12-29T14:29:49.459165+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_21_NHL_total.csv (2 accepted rows)
+2026-12-29T14:29:49.459190+00:00 | INFO  | --- FILE: 2026_10_22_NHL_total.csv market=total
+2026-12-29T14:29:49.471890+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_22_NHL_total.csv (12 accepted rows)
+2026-12-29T14:29:49.471914+00:00 | INFO  | --- FILE: 2026_10_23_NHL_total.csv market=total
+2026-12-29T14:29:49.483716+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_23_NHL_total.csv (2 accepted rows)
+2026-12-29T14:29:49.483739+00:00 | INFO  | --- FILE: 2026_10_24_NHL_total.csv market=total
+2026-12-29T14:29:49.496347+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_24_NHL_total.csv (12 accepted rows)
+2026-12-29T14:29:49.496372+00:00 | INFO  | --- FILE: 2026_10_25_NHL_total.csv market=total
+2026-12-29T14:29:49.508690+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_25_NHL_total.csv (5 accepted rows)
+2026-12-29T14:29:49.508713+00:00 | INFO  | --- FILE: 2026_10_26_NHL_total.csv market=total
+2026-12-29T14:29:49.520715+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_26_NHL_total.csv (3 accepted rows)
+2026-12-29T14:29:49.520739+00:00 | INFO  | --- FILE: 2026_10_27_NHL_total.csv market=total
+2026-12-29T14:29:49.533830+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_27_NHL_total.csv (11 accepted rows)
+2026-12-29T14:29:49.533877+00:00 | INFO  | --- FILE: 2026_10_28_NHL_total.csv market=total
+2026-12-29T14:29:49.546004+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_28_NHL_total.csv (4 accepted rows)
+2026-12-29T14:29:49.546030+00:00 | INFO  | --- FILE: 2026_10_29_NHL_total.csv market=total
+2026-12-29T14:29:49.559044+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_29_NHL_total.csv (11 accepted rows)
+2026-12-29T14:29:49.559067+00:00 | INFO  | --- FILE: 2026_10_30_NHL_total.csv market=total
+2026-12-29T14:29:49.571016+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_30_NHL_total.csv (3 accepted rows)
+2026-12-29T14:29:49.571040+00:00 | INFO  | --- FILE: 2026_10_31_NHL_total.csv market=total
+2026-12-29T14:29:49.583890+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_10_31_NHL_total.csv (10 accepted rows)
+2026-12-29T14:29:49.583916+00:00 | INFO  | --- FILE: 2026_11_01_NHL_total.csv market=total
+2026-12-29T14:29:49.596177+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_01_NHL_total.csv (5 accepted rows)
+2026-12-29T14:29:49.596200+00:00 | INFO  | --- FILE: 2026_11_02_NHL_total.csv market=total
+2026-12-29T14:29:49.608635+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_02_NHL_total.csv (4 accepted rows)
+2026-12-29T14:29:49.608659+00:00 | INFO  | --- FILE: 2026_11_03_NHL_total.csv market=total
+2026-12-29T14:29:49.621381+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_03_NHL_total.csv (11 accepted rows)
+2026-12-29T14:29:49.621404+00:00 | INFO  | --- FILE: 2026_11_04_NHL_total.csv market=total
+2026-12-29T14:29:49.633588+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_04_NHL_total.csv (4 accepted rows)
+2026-12-29T14:29:49.633611+00:00 | INFO  | --- FILE: 2026_11_05_NHL_total.csv market=total
+2026-12-29T14:29:49.646277+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_05_NHL_total.csv (11 accepted rows)
+2026-12-29T14:29:49.646300+00:00 | INFO  | --- FILE: 2026_11_06_NHL_total.csv market=total
+2026-12-29T14:29:49.658418+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_06_NHL_total.csv (3 accepted rows)
+2026-12-29T14:29:49.658442+00:00 | INFO  | --- FILE: 2026_11_07_NHL_total.csv market=total
+2026-12-29T14:29:49.671028+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_07_NHL_total.csv (12 accepted rows)
+2026-12-29T14:29:49.671052+00:00 | INFO  | --- FILE: 2026_11_08_NHL_total.csv market=total
+2026-12-29T14:29:49.683080+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_08_NHL_total.csv (6 accepted rows)
+2026-12-29T14:29:49.683102+00:00 | INFO  | --- FILE: 2026_11_09_NHL_total.csv market=total
+2026-12-29T14:29:49.694952+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_09_NHL_total.csv (3 accepted rows)
+2026-12-29T14:29:49.694976+00:00 | INFO  | --- FILE: 2026_11_10_NHL_total.csv market=total
+2026-12-29T14:29:49.720190+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_10_NHL_total.csv (7 accepted rows)
+2026-12-29T14:29:49.720214+00:00 | INFO  | --- FILE: 2026_11_11_NHL_total.csv market=total
+2026-12-29T14:29:49.732626+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_11_NHL_total.csv (6 accepted rows)
+2026-12-29T14:29:49.732649+00:00 | INFO  | --- FILE: 2026_11_12_NHL_total.csv market=total
+2026-12-29T14:29:49.745320+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_12_NHL_total.csv (11 accepted rows)
+2026-12-29T14:29:49.745344+00:00 | INFO  | --- FILE: 2026_11_13_NHL_total.csv market=total
+2026-12-29T14:29:49.757557+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_13_NHL_total.csv (2 accepted rows)
+2026-12-29T14:29:49.757581+00:00 | INFO  | --- FILE: 2026_11_14_NHL_total.csv market=total
+2026-12-29T14:29:49.770759+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_14_NHL_total.csv (14 accepted rows)
+2026-12-29T14:29:49.770786+00:00 | INFO  | --- FILE: 2026_11_15_NHL_total.csv market=total
+2026-12-29T14:29:49.783077+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_15_NHL_total.csv (5 accepted rows)
+2026-12-29T14:29:49.783100+00:00 | INFO  | --- FILE: 2026_11_16_NHL_total.csv market=total
+2026-12-29T14:29:49.794922+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_16_NHL_total.csv (2 accepted rows)
+2026-12-29T14:29:49.794946+00:00 | INFO  | --- FILE: 2026_11_17_NHL_total.csv market=total
+2026-12-29T14:29:49.807919+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_17_NHL_total.csv (11 accepted rows)
+2026-12-29T14:29:49.807944+00:00 | INFO  | --- FILE: 2026_11_18_NHL_total.csv market=total
+2026-12-29T14:29:49.820167+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_18_NHL_total.csv (3 accepted rows)
+2026-12-29T14:29:49.820192+00:00 | INFO  | --- FILE: 2026_11_19_NHL_total.csv market=total
+2026-12-29T14:29:49.834566+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_19_NHL_total.csv (12 accepted rows)
+2026-12-29T14:29:49.834591+00:00 | INFO  | --- FILE: 2026_11_21_NHL_total.csv market=total
+2026-12-29T14:29:49.847599+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_21_NHL_total.csv (14 accepted rows)
+2026-12-29T14:29:49.847623+00:00 | INFO  | --- FILE: 2026_11_22_NHL_total.csv market=total
+2026-12-29T14:29:49.859707+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_22_NHL_total.csv (5 accepted rows)
+2026-12-29T14:29:49.859729+00:00 | INFO  | --- FILE: 2026_11_23_NHL_total.csv market=total
+2026-12-29T14:29:49.871990+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_23_NHL_total.csv (7 accepted rows)
+2026-12-29T14:29:49.872014+00:00 | INFO  | --- FILE: 2026_11_24_NHL_total.csv market=total
+2026-12-29T14:29:49.883473+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_24_NHL_total.csv (1 accepted rows)
+2026-12-29T14:29:49.883499+00:00 | INFO  | --- FILE: 2026_11_25_NHL_total.csv market=total
+2026-12-29T14:29:49.896718+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_25_NHL_total.csv (14 accepted rows)
+2026-12-29T14:29:49.896742+00:00 | INFO  | --- FILE: 2026_11_27_NHL_total.csv market=total
+2026-12-29T14:29:49.909469+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_27_NHL_total.csv (15 accepted rows)
+2026-12-29T14:29:49.909493+00:00 | INFO  | --- FILE: 2026_11_28_NHL_total.csv market=total
+2026-12-29T14:29:49.922431+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_28_NHL_total.csv (13 accepted rows)
+2026-12-29T14:29:49.922457+00:00 | INFO  | --- FILE: 2026_11_29_NHL_total.csv market=total
+2026-12-29T14:29:49.934436+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_29_NHL_total.csv (2 accepted rows)
+2026-12-29T14:29:49.934460+00:00 | INFO  | --- FILE: 2026_11_30_NHL_total.csv market=total
+2026-12-29T14:29:49.946861+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_11_30_NHL_total.csv (6 accepted rows)
+2026-12-29T14:29:49.946887+00:00 | INFO  | --- FILE: 2026_12_01_NHL_total.csv market=total
+2026-12-29T14:29:49.959681+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_01_NHL_total.csv (9 accepted rows)
+2026-12-29T14:29:49.959709+00:00 | INFO  | --- FILE: 2026_12_02_NHL_total.csv market=total
+2026-12-29T14:29:49.971956+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_02_NHL_total.csv (3 accepted rows)
+2026-12-29T14:29:49.971979+00:00 | INFO  | --- FILE: 2026_12_03_NHL_total.csv market=total
+2026-12-29T14:29:49.984908+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_03_NHL_total.csv (12 accepted rows)
+2026-12-29T14:29:49.984933+00:00 | INFO  | --- FILE: 2026_12_04_NHL_total.csv market=total
+2026-12-29T14:29:49.997194+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_04_NHL_total.csv (4 accepted rows)
+2026-12-29T14:29:49.997217+00:00 | INFO  | --- FILE: 2026_12_05_NHL_total.csv market=total
+2026-12-29T14:29:50.010153+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_05_NHL_total.csv (12 accepted rows)
+2026-12-29T14:29:50.010179+00:00 | INFO  | --- FILE: 2026_12_06_NHL_total.csv market=total
+2026-12-29T14:29:50.022163+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_06_NHL_total.csv (6 accepted rows)
+2026-12-29T14:29:50.022186+00:00 | INFO  | --- FILE: 2026_12_07_NHL_total.csv market=total
+2026-12-29T14:29:50.034426+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_07_NHL_total.csv (4 accepted rows)
+2026-12-29T14:29:50.034451+00:00 | INFO  | --- FILE: 2026_12_08_NHL_total.csv market=total
+2026-12-29T14:29:50.047280+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_08_NHL_total.csv (10 accepted rows)
+2026-12-29T14:29:50.047304+00:00 | INFO  | --- FILE: 2026_12_09_NHL_total.csv market=total
+2026-12-29T14:29:50.059328+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_09_NHL_total.csv (3 accepted rows)
+2026-12-29T14:29:50.059353+00:00 | INFO  | --- FILE: 2026_12_13_NHL_total.csv market=total
+2026-12-29T14:29:50.071616+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_13_NHL_total.csv (4 accepted rows)
+2026-12-29T14:29:50.071641+00:00 | INFO  | --- FILE: 2026_12_14_NHL_total.csv market=total
+2026-12-29T14:29:50.083983+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_14_NHL_total.csv (5 accepted rows)
+2026-12-29T14:29:50.084007+00:00 | INFO  | --- FILE: 2026_12_15_NHL_total.csv market=total
+2026-12-29T14:29:50.096566+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_15_NHL_total.csv (11 accepted rows)
+2026-12-29T14:29:50.096593+00:00 | INFO  | --- FILE: 2026_12_16_NHL_total.csv market=total
+2026-12-29T14:29:50.108479+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_16_NHL_total.csv (4 accepted rows)
+2026-12-29T14:29:50.108502+00:00 | INFO  | --- FILE: 2026_12_17_NHL_total.csv market=total
+2026-12-29T14:29:50.121001+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_17_NHL_total.csv (8 accepted rows)
+2026-12-29T14:29:50.121025+00:00 | INFO  | --- FILE: 2026_12_18_NHL_total.csv market=total
+2026-12-29T14:29:50.133559+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_18_NHL_total.csv (8 accepted rows)
+2026-12-29T14:29:50.133584+00:00 | INFO  | --- FILE: 2026_12_19_NHL_total.csv market=total
+2026-12-29T14:29:50.146190+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_19_NHL_total.csv (9 accepted rows)
+2026-12-29T14:29:50.146214+00:00 | INFO  | --- FILE: 2026_12_20_NHL_total.csv market=total
+2026-12-29T14:29:50.158505+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_20_NHL_total.csv (9 accepted rows)
+2026-12-29T14:29:50.158529+00:00 | INFO  | --- FILE: 2026_12_21_NHL_total.csv market=total
+2026-12-29T14:29:50.170671+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_21_NHL_total.csv (5 accepted rows)
+2026-12-29T14:29:50.170694+00:00 | INFO  | --- FILE: 2026_12_22_NHL_total.csv market=total
+2026-12-29T14:29:50.183461+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_22_NHL_total.csv (11 accepted rows)
+2026-12-29T14:29:50.183485+00:00 | INFO  | --- FILE: 2026_12_26_NHL_total.csv market=total
+2026-12-29T14:29:50.196144+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_26_NHL_total.csv (11 accepted rows)
+2026-12-29T14:29:50.196168+00:00 | INFO  | --- FILE: 2026_12_27_NHL_total.csv market=total
+2026-12-29T14:29:50.208403+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_27_NHL_total.csv (7 accepted rows)
+2026-12-29T14:29:50.208426+00:00 | INFO  | --- FILE: 2026_12_28_NHL_total.csv market=total
+2026-12-29T14:29:50.220963+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_28_NHL_total.csv (7 accepted rows)
+2026-12-29T14:29:50.220987+00:00 | INFO  | --- FILE: 2026_12_29_NHL_total.csv market=total
+2026-12-29T14:29:50.233686+00:00 | INFO  | WROTE: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/03_edges/2026_12_29_NHL_total.csv (11 accepted rows)
 
 ========================================================================
-SUMMARY  2026-12-28T14:00:12.178813+00:00
+SUMMARY  2026-12-29T14:29:50.233826+00:00
 ========================================================================
-  files_processed  : 249
-  rows_processed   : 1790
-  rows_accepted    : 1790
+  files_processed  : 252
+  rows_processed   : 1823
+  rows_accepted    : 1823
   rows_quarantined : 0
-  moneyline_files  : 83
-  puck_line_files  : 83
-  total_files      : 83
+  moneyline_files  : 84
+  puck_line_files  : 84
+  total_files      : 84
   skipped          : 0
   null_edges       : 0
   schema_errors    : 0
@@ -600,6 +606,7 @@ SUMMARY  2026-12-28T14:00:12.178813+00:00
   2026_12_26_NHL_moneyline.csv               moneyline       11       11          0          0           ok
   2026_12_27_NHL_moneyline.csv               moneyline        7        7          0          0           ok
   2026_12_28_NHL_moneyline.csv               moneyline        7        7          0          0           ok
+  2026_12_29_NHL_moneyline.csv               moneyline       11       11          0          0           ok
   2026_09_29_NHL_puck_line.csv               puck_line        5        5          0          0           ok
   2026_09_30_NHL_puck_line.csv               puck_line        3        3          0          0           ok
   2026_10_01_NHL_puck_line.csv               puck_line        8        8          0          0           ok
@@ -683,6 +690,7 @@ SUMMARY  2026-12-28T14:00:12.178813+00:00
   2026_12_26_NHL_puck_line.csv               puck_line       11       11          0          0           ok
   2026_12_27_NHL_puck_line.csv               puck_line        7        7          0          0           ok
   2026_12_28_NHL_puck_line.csv               puck_line        7        7          0          0           ok
+  2026_12_29_NHL_puck_line.csv               puck_line       11       11          0          0           ok
   2026_09_29_NHL_total.csv                   total            5        5          0          0           ok
   2026_09_30_NHL_total.csv                   total            3        3          0          0           ok
   2026_10_01_NHL_total.csv                   total            8        8          0          0           ok
@@ -766,20 +774,21 @@ SUMMARY  2026-12-28T14:00:12.178813+00:00
   2026_12_26_NHL_total.csv                   total           11       11          0          0           ok
   2026_12_27_NHL_total.csv                   total            7        7          0          0           ok
   2026_12_28_NHL_total.csv                   total            7        7          0          0           ok
+  2026_12_29_NHL_total.csv                   total           11       11          0          0           ok
 
 STATUS: SUCCESS
 ========================================================================
 
 ========================================================================
-SUMMARY  2026-12-28T14:00:12.179200+00:00
+SUMMARY  2026-12-29T14:29:50.234228+00:00
 ========================================================================
-  files_processed  : 249
-  rows_processed   : 1790
-  rows_accepted    : 1790
+  files_processed  : 252
+  rows_processed   : 1823
+  rows_accepted    : 1823
   rows_quarantined : 0
-  moneyline_files  : 83
-  puck_line_files  : 83
-  total_files      : 83
+  moneyline_files  : 84
+  puck_line_files  : 84
+  total_files      : 84
   skipped          : 0
   null_edges       : 0
   schema_errors    : 0
@@ -869,6 +878,7 @@ SUMMARY  2026-12-28T14:00:12.179200+00:00
   2026_12_26_NHL_moneyline.csv               moneyline       11       11          0          0           ok
   2026_12_27_NHL_moneyline.csv               moneyline        7        7          0          0           ok
   2026_12_28_NHL_moneyline.csv               moneyline        7        7          0          0           ok
+  2026_12_29_NHL_moneyline.csv               moneyline       11       11          0          0           ok
   2026_09_29_NHL_puck_line.csv               puck_line        5        5          0          0           ok
   2026_09_30_NHL_puck_line.csv               puck_line        3        3          0          0           ok
   2026_10_01_NHL_puck_line.csv               puck_line        8        8          0          0           ok
@@ -952,6 +962,7 @@ SUMMARY  2026-12-28T14:00:12.179200+00:00
   2026_12_26_NHL_puck_line.csv               puck_line       11       11          0          0           ok
   2026_12_27_NHL_puck_line.csv               puck_line        7        7          0          0           ok
   2026_12_28_NHL_puck_line.csv               puck_line        7        7          0          0           ok
+  2026_12_29_NHL_puck_line.csv               puck_line       11       11          0          0           ok
   2026_09_29_NHL_total.csv                   total            5        5          0          0           ok
   2026_09_30_NHL_total.csv                   total            3        3          0          0           ok
   2026_10_01_NHL_total.csv                   total            8        8          0          0           ok
@@ -1035,6 +1046,7 @@ SUMMARY  2026-12-28T14:00:12.179200+00:00
   2026_12_26_NHL_total.csv                   total           11       11          0          0           ok
   2026_12_27_NHL_total.csv                   total            7        7          0          0           ok
   2026_12_28_NHL_total.csv                   total            7        7          0          0           ok
+  2026_12_29_NHL_total.csv                   total           11       11          0          0           ok
 
 STATUS: SUCCESS
 ========================================================================

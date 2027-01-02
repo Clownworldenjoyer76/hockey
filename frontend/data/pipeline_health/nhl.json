@@ -1,166 +1,166 @@
 {
   "counts": {
-    "game_rows": 5,
+    "game_rows": 14,
     "graded_bets": 0,
-    "merged_games": 5,
-    "prediction_games": 5,
-    "scheduled_games": 5,
-    "selected_bets": 3,
-    "sportsbook_games": 5
+    "merged_games": 14,
+    "prediction_games": 14,
+    "scheduled_games": 14,
+    "selected_bets": 11,
+    "sportsbook_games": 14
   },
   "fatal_errors": [],
-  "game_date_new_york": "2027_01_01",
-  "generated_at_utc": "2027-01-01T15:09:01.367345+00:00",
+  "game_date_new_york": "2027_01_02",
+  "generated_at_utc": "2027-01-02T09:29:14.218720+00:00",
   "paths": {
     "games": [
-      "docs/win/hockey/nhl/00_intake/games/2027_01_01_nhl_games.csv"
+      "docs\\win\\hockey\\nhl\\00_intake\\games\\2027_01_02_nhl_games.csv"
     ],
     "graded": [],
     "merged": [
-      "docs/win/hockey/nhl/01_merge/01_merguiced/2027_01_01_NHL_moneyline.csv",
-      "docs/win/hockey/nhl/01_merge/01_merguiced/2027_01_01_NHL_puck_line.csv",
-      "docs/win/hockey/nhl/01_merge/01_merguiced/2027_01_01_NHL_total.csv",
-      "docs/win/hockey/nhl/01_merge/2027_01_01_NHL_merged.csv",
-      "docs/win/hockey/nhl/01_merge/audit/2027_01_01_NHL_merge_audit.csv",
-      "docs/win/hockey/nhl/01_merge/audit/2027_01_01_NHL_rejected_predictions.csv",
-      "docs/win/hockey/nhl/01_merge/audit/2027_01_01_NHL_rejected_sportsbook.csv"
+      "docs\\win\\hockey\\nhl\\01_merge\\01_merguiced\\2027_01_02_NHL_moneyline.csv",
+      "docs\\win\\hockey\\nhl\\01_merge\\01_merguiced\\2027_01_02_NHL_puck_line.csv",
+      "docs\\win\\hockey\\nhl\\01_merge\\01_merguiced\\2027_01_02_NHL_total.csv",
+      "docs\\win\\hockey\\nhl\\01_merge\\2027_01_02_NHL_merged.csv",
+      "docs\\win\\hockey\\nhl\\01_merge\\audit\\2027_01_02_NHL_merge_audit.csv",
+      "docs\\win\\hockey\\nhl\\01_merge\\audit\\2027_01_02_NHL_rejected_predictions.csv",
+      "docs\\win\\hockey\\nhl\\01_merge\\audit\\2027_01_02_NHL_rejected_sportsbook.csv"
     ],
     "predictions": [
-      "docs/win/hockey/nhl/00_intake/predictions/hockey_2027_01_01.csv",
-      "docs/win/hockey/nhl/00_intake/predictions/scraper/2027_01_01_nhl_predictions.csv"
+      "docs\\win\\hockey\\nhl\\00_intake\\predictions\\hockey_2027_01_02.csv",
+      "docs\\win\\hockey\\nhl\\00_intake\\predictions\\scraper\\2027_01_02_nhl_predictions.csv"
     ],
     "schedule": [
-      "docs/win/hockey/nhl/00_intake/nhl_schedule/NHL_2027_01_01.csv"
+      "docs\\win\\hockey\\nhl\\00_intake\\nhl_schedule\\NHL_2027_01_02.csv"
     ],
     "selected": [
-      "docs/win/hockey/nhl/04_select/2027_01_01_NHL.csv"
+      "docs\\win\\hockey\\nhl\\04_select\\2027_01_02_NHL.csv"
     ],
     "sportsbook": [
-      "docs/win/hockey/nhl/00_intake/sportsbook/NHL_2027_01_01.csv"
+      "docs\\win\\hockey\\nhl\\00_intake\\sportsbook\\NHL_2027_01_02.csv"
     ]
   },
-  "report_date": "2027_01_01",
+  "report_date": "2027_01_02",
   "schema_version": 1,
   "sport": "nhl",
   "stage_status": [
     {
       "exists": true,
       "name": "Pipeline Tests",
-      "path": "docs/win/hockey/nhl/errors/nhl_pipeline_tests.txt",
+      "path": "docs\\win\\hockey\\nhl\\errors\\nhl_pipeline_tests.txt",
       "status": "STATUS: LOG PRESENT"
     },
     {
       "exists": true,
       "name": "Transform Final Scores",
-      "path": "docs/win/hockey/nhl/errors/05_final_scores/transform_final_scores.txt",
-      "status": "2027-01-01T15:08:53.871575+00:00 | WROTE OFFICIAL NHL GAME STATUS: /home/runner/work/hockey/hockey/docs/win/hockey/nhl/05_final_scores/intermediate/nhl_game_status.csv | rows=902"
+      "path": "docs\\win\\hockey\\nhl\\errors\\05_final_scores\\transform_final_scores.txt",
+      "status": "2027-01-02T09:29:01.031639+00:00 | WROTE OFFICIAL NHL GAME STATUS: G:\\hockey\\docs\\win\\hockey\\nhl\\05_final_scores\\intermediate\\nhl_game_status.csv | rows=916"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs/win/hockey/nhl/00_intake/nhl_schedule/NHL_2027_01_01.csv"
+        "docs\\win\\hockey\\nhl\\00_intake\\nhl_schedule\\NHL_2027_01_02.csv"
       ],
       "name": "Official Schedule",
-      "path": "docs/win/hockey/nhl/00_intake/nhl_schedule/NHL_2027_01_01.csv",
+      "path": "docs\\win\\hockey\\nhl\\00_intake\\nhl_schedule\\NHL_2027_01_02.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs/win/hockey/nhl/00_intake/predictions/hockey_2027_01_01.csv",
-        "docs/win/hockey/nhl/00_intake/predictions/scraper/2027_01_01_nhl_predictions.csv"
+        "docs\\win\\hockey\\nhl\\00_intake\\predictions\\hockey_2027_01_02.csv",
+        "docs\\win\\hockey\\nhl\\00_intake\\predictions\\scraper\\2027_01_02_nhl_predictions.csv"
       ],
       "name": "Predictions",
-      "path": "docs/win/hockey/nhl/00_intake/predictions/**/*2027_01_01*.csv",
+      "path": "docs\\win\\hockey\\nhl\\00_intake\\predictions\\**\\*2027_01_02*.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs/win/hockey/nhl/00_intake/sportsbook/NHL_2027_01_01.csv"
+        "docs\\win\\hockey\\nhl\\00_intake\\sportsbook\\NHL_2027_01_02.csv"
       ],
       "name": "Sportsbook",
-      "path": "docs/win/hockey/nhl/00_intake/sportsbook/**/*2027_01_01*.csv",
+      "path": "docs\\win\\hockey\\nhl\\00_intake\\sportsbook\\**\\*2027_01_02*.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs/win/hockey/nhl/00_intake/games/2027_01_01_nhl_games.csv"
+        "docs\\win\\hockey\\nhl\\00_intake\\games\\2027_01_02_nhl_games.csv"
       ],
       "name": "Games",
-      "path": "docs/win/hockey/nhl/00_intake/games/**/*2027_01_01*.csv",
+      "path": "docs\\win\\hockey\\nhl\\00_intake\\games\\**\\*2027_01_02*.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs/win/hockey/nhl/01_merge/01_merguiced/2027_01_01_NHL_moneyline.csv",
-        "docs/win/hockey/nhl/01_merge/01_merguiced/2027_01_01_NHL_puck_line.csv",
-        "docs/win/hockey/nhl/01_merge/01_merguiced/2027_01_01_NHL_total.csv",
-        "docs/win/hockey/nhl/01_merge/2027_01_01_NHL_merged.csv",
-        "docs/win/hockey/nhl/01_merge/audit/2027_01_01_NHL_merge_audit.csv",
-        "docs/win/hockey/nhl/01_merge/audit/2027_01_01_NHL_rejected_predictions.csv",
-        "docs/win/hockey/nhl/01_merge/audit/2027_01_01_NHL_rejected_sportsbook.csv"
+        "docs\\win\\hockey\\nhl\\01_merge\\01_merguiced\\2027_01_02_NHL_moneyline.csv",
+        "docs\\win\\hockey\\nhl\\01_merge\\01_merguiced\\2027_01_02_NHL_puck_line.csv",
+        "docs\\win\\hockey\\nhl\\01_merge\\01_merguiced\\2027_01_02_NHL_total.csv",
+        "docs\\win\\hockey\\nhl\\01_merge\\2027_01_02_NHL_merged.csv",
+        "docs\\win\\hockey\\nhl\\01_merge\\audit\\2027_01_02_NHL_merge_audit.csv",
+        "docs\\win\\hockey\\nhl\\01_merge\\audit\\2027_01_02_NHL_rejected_predictions.csv",
+        "docs\\win\\hockey\\nhl\\01_merge\\audit\\2027_01_02_NHL_rejected_sportsbook.csv"
       ],
       "name": "Merge",
-      "path": "docs/win/hockey/nhl/01_merge/**/*2027_01_01*.csv",
+      "path": "docs\\win\\hockey\\nhl\\01_merge\\**\\*2027_01_02*.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs/win/hockey/nhl/02_juice/2027_01_01_NHL_moneyline.csv",
-        "docs/win/hockey/nhl/02_juice/2027_01_01_NHL_puck_line.csv",
-        "docs/win/hockey/nhl/02_juice/2027_01_01_NHL_total.csv"
+        "docs\\win\\hockey\\nhl\\02_juice\\2027_01_02_NHL_moneyline.csv",
+        "docs\\win\\hockey\\nhl\\02_juice\\2027_01_02_NHL_puck_line.csv",
+        "docs\\win\\hockey\\nhl\\02_juice\\2027_01_02_NHL_total.csv"
       ],
       "name": "Juice",
-      "path": "docs/win/hockey/nhl/02_juice/**/*2027_01_01*.csv",
+      "path": "docs\\win\\hockey\\nhl\\02_juice\\**\\*2027_01_02*.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs/win/hockey/nhl/03_edges/ev_kelly/2027_01_01_NHL_moneyline.csv",
-        "docs/win/hockey/nhl/03_edges/ev_kelly/2027_01_01_NHL_puck_line.csv",
-        "docs/win/hockey/nhl/03_edges/ev_kelly/2027_01_01_NHL_total.csv"
+        "docs\\win\\hockey\\nhl\\03_edges\\ev_kelly\\2027_01_02_NHL_moneyline.csv",
+        "docs\\win\\hockey\\nhl\\03_edges\\ev_kelly\\2027_01_02_NHL_puck_line.csv",
+        "docs\\win\\hockey\\nhl\\03_edges\\ev_kelly\\2027_01_02_NHL_total.csv"
       ],
       "name": "EV Kelly",
-      "path": "docs/win/hockey/nhl/03_edges/ev_kelly/**/*2027_01_01*.csv",
+      "path": "docs\\win\\hockey\\nhl\\03_edges\\ev_kelly\\**\\*2027_01_02*.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs/win/hockey/nhl/03_edges/secondary_signals/2027_01_01_NHL_moneyline.csv",
-        "docs/win/hockey/nhl/03_edges/secondary_signals/2027_01_01_NHL_puck_line.csv",
-        "docs/win/hockey/nhl/03_edges/secondary_signals/2027_01_01_NHL_total.csv"
+        "docs\\win\\hockey\\nhl\\03_edges\\secondary_signals\\2027_01_02_NHL_moneyline.csv",
+        "docs\\win\\hockey\\nhl\\03_edges\\secondary_signals\\2027_01_02_NHL_puck_line.csv",
+        "docs\\win\\hockey\\nhl\\03_edges\\secondary_signals\\2027_01_02_NHL_total.csv"
       ],
       "name": "Secondary Signals",
-      "path": "docs/win/hockey/nhl/03_edges/secondary_signals/**/*2027_01_01*.csv",
+      "path": "docs\\win\\hockey\\nhl\\03_edges\\secondary_signals\\**\\*2027_01_02*.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": true,
       "matched_files": [
-        "docs/win/hockey/nhl/04_select/2027_01_01_NHL.csv"
+        "docs\\win\\hockey\\nhl\\04_select\\2027_01_02_NHL.csv"
       ],
       "name": "Select",
-      "path": "docs/win/hockey/nhl/04_select/*2027_01_01*.csv",
+      "path": "docs\\win\\hockey\\nhl\\04_select\\*2027_01_02*.csv",
       "status": "STATUS: OUTPUT PRESENT"
     },
     {
       "exists": false,
       "matched_files": [],
       "name": "Final Scores",
-      "path": "docs/win/hockey/nhl/05_final_scores/final_scores/*2027_01_01*.csv",
+      "path": "docs\\win\\hockey\\nhl\\05_final_scores\\final_scores\\*2027_01_02*.csv",
       "status": "STATUS: NO OUTPUT"
     },
     {
       "exists": false,
       "matched_files": [],
       "name": "Graded",
-      "path": "docs/win/hockey/nhl/05_final_scores/graded/*2027_01_01*.csv",
+      "path": "docs\\win\\hockey\\nhl\\05_final_scores\\graded\\*2027_01_02*.csv",
       "status": "STATUS: NO OUTPUT"
     }
   ],
@@ -168,10 +168,10 @@
   "warnings": [],
   "workflow": {
     "name": "NHL Pipeline",
-    "ref_name": "main",
-    "run_attempt": "1",
-    "run_id": "53156092228",
-    "sha": "d1c7e8464de42ad167bb7e97e8f3ff9ad5bc2ac0",
+    "ref_name": "",
+    "run_attempt": "",
+    "run_id": "",
+    "sha": "",
     "status": "success"
   }
 }
